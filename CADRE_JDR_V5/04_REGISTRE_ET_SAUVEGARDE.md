@@ -42,6 +42,7 @@ Retour du joueur (17/12/2026) : « j'veux pas attendre 5min après avoir dis "je
 3. **Vérifier seulement ce qui décide.** Rouvrir un fichier uniquement si une règle précise, un chiffre ou un secret décide du résultat : jet, combat, butin, PNJ significatif, condition de progression, objet important. Le reste se joue sans délai.
 4. **Écrire par lots** (§2) : notes et commits en fin de scène, sauf faits critiques.
 5. **Dire quand on vérifie**, en une ligne, et continuer la scène si possible.
+6. **Mémoire perdue = relire le dépôt.** Si la conversation a été résumée ou qu'un fait manque (objet, condition, PNJ, lieu préparé), relire `main` (SEANCE.md, dossier secret, registre) avant de demander quoi que ce soit au joueur. Ne jamais lui demander une sauvegarde. Si la conversation commence à oublier, proposer /save puis /transfert.
 
 Le /save garde tous ses contrôles (§3 et §4). Si une approximation revient (règle fausse, PNJ incohérent, objet oublié), elle est notée dans le RETEX et la règle est resserrée à cet endroit.
 

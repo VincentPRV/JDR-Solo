@@ -95,3 +95,8 @@ Tests avant déclaration de validation : cas de la question sur une procédure s
 Statut : récidive constatée, correction ponctuelle appliquée; amélioration d'exécution proposée, pas validée en jeu.
 
 Ajustements validés par le joueur le 17/12/2026 (« corrige ce que tu semble justifier et pertinent ») : le verrou s'appuie sur la fiche PNJ existante (01 §1) plutôt que sur une liste parallèle ; un PNJ significatif sans fiche ne décide rien d'important ; « /ooc fade » sert de contrôle visible ; le jeu fluide ne dispense pas du verrou. Écrit dans 01 §3 et 00 (jeu fluide). Statut : à l'essai, validation après les tests ci-dessus. Aucun changement de règle D&D ni de référentiel validé effectué par cette proposition.
+
+### RETEX-007 — Mitza, oubli du jeton à la Tour du Corbeau (17/12/2026)
+| Constat | Cause probable | Correction (fichier) | Statut |
+|---|---|---|---|
+| Le MJ ne retrouvait plus les effets du jeton OBJ-122 et a demandé au joueur « la dernière sauvegarde » ; réponse du joueur : « de quoi ? j'ai pas de sauvegarde » | Conversation résumée ; le MJ n'a pas relu le dépôt, où la préparation (29ef17d) et le jeton (49c753a) étaient poussés | Mémoire perdue = relire le dépôt ; jamais de sauvegarde demandée au joueur ; /save puis /transfert quand la conversation oublie (00, 04 §2 bis point 6) | Écrite |
