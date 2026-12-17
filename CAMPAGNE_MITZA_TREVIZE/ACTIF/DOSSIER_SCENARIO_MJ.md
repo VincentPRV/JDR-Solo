@@ -183,3 +183,11 @@ Vote de 11 h (Mitza écoute sans intervenir) : indécis d20 = 16, 5, 13 → 2 li
 **Butin (02 : richesses transportées ≤ XP/10 ; ici biens réels déjà fixés).** Dorel : clavette OBJ-023 (dans son sac, 2 kg, bronze ; 10 po d'avis si rendue à la chancellerie ; 12 po de valeur pour la commune), épargne OBJ-036 (15 po − 3 pa de pain = 14 po 7 pa), couteau. Niles : marteau léger. Tess : OBJ-053 à 057 (cimeterre, cuir, arbalète, 10 carreaux, 2 po). Aucune magie.
 **Issues.** Clavette rapportée (10 po de l'avis ; réparation définitive par Olven ; 25 PX du défi de la vanne déjà attribués hier, pas de doublon) ; capture livrée à la garde (Sercan : aucune prime de capture prévue au-delà de l'avis ; 2 po pour le renseignement si Mitza ne fait que dénoncer l'emplacement) ; accord avec Dorel (achat de la pièce, fuite des Étais) ; échec ou abandon (départ le 21 à 5 h, pièce perdue).
 **Trajet.** Mérival → écluse 1 h (deux fantassins de garde, Mitza peut passer à l'écart par la rive) ; écluse → lisière 20 min ; Bois Fauve → ru 30 min si piste retrouvée ; ru → ferme 15 min ; ferme → moulin 25 min par le sentier du ru.
+
+### Moulin Bréhal, 20 Lin vers 14 h 10 : conversation au coin du feu (fixée avant le jet de Mitza)
+Si Mitza atteint la brèche sans être repérée, elle entend (Dorel parle en chiffres, Niles vite) :
+- Niles : celui qui les a frappés n'était pas un soldat ; il leur a pris armes, armures et bourses ; « on n'a même pas vu sa tête ».
+- Dorel : « Un voleur qui vole des voleurs. Quatre pièces d'or et trois armures, il a fait sa journée. »
+- Niles : et si la commune payait finalement ? Dorel : « Sercan ? Il compte les clous. Il paiera pas soixante. Il paiera même pas six. »
+- Dorel : départ demain à cinq heures, chemin du nord, Chante-Quille ; un fondeur paiera la pièce au poids, « deux, trois pièces d'or, et c'est déjà ça de pris sur eux ». Ou on la revend plus tard « par un batelier ».
+- Niles : Tess veut sa part et partir de son côté ; Dorel : « Elle aura sa part quand on aura vendu. » La pièce est « dans mon sac, et le sac ne me quitte pas ».
