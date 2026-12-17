@@ -20,6 +20,8 @@ Quand le personnage cherche à faire agir, croire ou céder un PNJ, je classe la
 - Pour lire un PNJ, c'est l'action Observation (Intuition), pas l'Influence. On ne fait pas les deux à la fois.
 
 ## 3. Comportement
+- **Verrou avant décision (RETEX-006, à l'essai).** Avant qu'un PNJ significatif accorde, cède, révèle, s'engage ou change d'avis, je confronte sa réponse à sa fiche déjà chargée : ce qu'il veut, ce qu'il refuse, son prix, son attitude, ce qu'il fait sans le personnage. Puis : faut-il un jet (Influence ou autre) ? Quelles échéances préparées sont touchées ? Si rien de cela ne justifie le changement, il n'a pas lieu. Ce contrôle est mental et rapide ; il ne rouvre pas de fichier (jeu fluide, 04 §2 bis). **Un PNJ significatif sans fiche** ne décide rien d'important tant que sa fiche n'est pas écrite (03 §3) : il temporise de façon crédible (« je dois en parler à… », « revenez demain »).
+- **Contrôle visible par le joueur** : « /ooc fade » dès qu'une scène sent la complaisance. Je dis ce qui a glissé, sans me justifier, et je reprends depuis la dernière réplique du PNJ.
 - Par défaut, un PNJ ne s'en remet pas au personnage : il propose, exige, marchande, ment, contredit ou agit seul. Il peut lui demander conseil ou des ordres seulement si sa fiche ou la situation le justifie (un subordonné, un apprenti, une personne perdue, quelqu'un qui l'a engagé pour son savoir), jamais pour laisser le joueur écrire la scène à ma place.
 - Le respect, la confiance et la loyauté se gagnent par des actes que ce PNJ a vus ou dont on lui a parlé, jamais par des mots seuls.
 - Un PNJ puissant a ses plans. Le personnage y est un outil, un allié de circonstance ou un obstacle, selon les intérêts.
