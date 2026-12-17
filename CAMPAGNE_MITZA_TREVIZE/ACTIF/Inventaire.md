@@ -1,6 +1,6 @@
 # Mitza Trevize · Inventaire actif
 
-**11 po, 7 pa, 5 pc · capacité 60 kg · charge initiale 36,72 kg (charge actuelle exacte non calculable, cf. emplacement et poids non fixés)**
+**21 po, 7 pa, 3 pc · capacité 60 kg · charge initiale 36,72 kg (charge actuelle exacte non calculable, cf. emplacement et poids non fixés)**
 
 ## Prière de la garde
 
@@ -52,7 +52,7 @@ Référence des valeurs et des poids — SRD 5.2.1, équipement. Attribution com
 | OBJ-132 | Plaquette de la réserve | 1 | Mitza ; inscription citerne et dalle aux trois encoches |
 | OBJ-133 | Coffre de réserve | 1 | Laissé vide et ouvert au RDC de la Tour du Corbeau |
 | OBJ-123 | Bourse 9 po, 12 pa | 1 | Sur Mitza ; crédit unique dans le solde, ne pas ajouter à nouveau |
-| OBJ-124 | Potion de guérison scellée, non consommée | 1 | Confiée à Odile Varenne le 24 Lin, à rendre au retour si encore pleine |
+| OBJ-124 | Potion de guérison scellée, non consommée | 1 | Sur Mitza ; confiée à Odile du 24 au 28 Lin, rendue pleine |
 | OBJ-125 | Étui de bronze (vide) | 0 | Vendu 1 po 5 pa à l'écrivain public de la Plume de Cuivre, Mérival, le 19 Lin |
 | OBJ-127 | Carnet de signaux (629–630) | 1 | Sur Mitza ; lu |
 | OBJ-129 | Broche de bronze au corbeau | 1 | Sur Mitza ; aucun effet testé |
@@ -76,3 +76,5 @@ Depuis la sauvegarde 4 : 5793 − 1 (pomme) − 53 (lit et soupe du 20) − 3 (p
 
 
 Depuis la sauvegarde 5 : 3786 − 50 (Broc Fendu, nuit du 22) − 3 (soupe du 23) − 2500 (parchemin de Soins) − 3 (cantine du 23) − 50 (Chambrée) − 3 (cantine du 24) − 2 (bac de Joss) = **11 po 7 pa 5 pc** (1175 pc).
+
+Depuis la sauvegarde 6 : 1175 − 2 (bac retour, 25 Lin) + 1000 (solde du relevé, Sorel, 28 Lin) = **21 po 7 pa 3 pc** (2173 pc).

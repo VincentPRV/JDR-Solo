@@ -1,6 +1,6 @@
 # Mitza Trevize
-**Fiche active · PJ-001 · 25 Lin 643, 15 h 35**  
-Elfe drow • Roublarde 1 / Clerc 1 (niveau 2) • 325 / 900 PX
+**Fiche active · PJ-001 · 28 Lin 643, vers 12 h 30**  
+Elfe drow • Roublarde 1 / Clerc 1 (niveau 2) • 400 / 900 PX
 
 ## Ce que tu as établi
 
@@ -70,7 +70,7 @@ Action bonus, portée 18 m. Une créature au choix, y compris toi, gagne +2 à l
 
 ### Effets personnels · [Inventaire détaillé](Inventaire.md)
 
-Roublarde, option B. Sur 100 po, cimeterre (25) et épée courte (10), armure de cuir (10), outils de voleur (25). Reste 30 po. Acolyte, option A. Matériel de calligraphe, livre de prières, symbole sacré, dix feuilles de parchemin dont une portant une prière lunaire, robe et 8 po. Achat du paquetage de cambrioleur pour 16 po. **Solde de création : 22 po. Solde actuel : 11 po, 7 pa, 5 pc.**
+Roublarde, option B. Sur 100 po, cimeterre (25) et épée courte (10), armure de cuir (10), outils de voleur (25). Reste 30 po. Acolyte, option A. Matériel de calligraphe, livre de prières, symbole sacré, dix feuilles de parchemin dont une portant une prière lunaire, robe et 8 po. Achat du paquetage de cambrioleur pour 16 po. **Solde de création : 22 po. Solde actuel : 21 po, 7 pa, 3 pc.**
 
 Dans le paquetage, sac à dos, billes, boîte à amadou, dix bougies, cloche, corde, sept flasques d’huile, lanterne à capote, outre, pied-de-biche et cinq jours de rations. Phosphore et prière à portée de main. Charge initiale d’environ 36,72 kg sur 60 kg. Charge actuelle exacte à vérifier : corde déployée, coffre et contenus déposés au RDC lors du dernier état attesté; monnaie et acquisitions détaillées dans Inventaire.md.
 
@@ -83,4 +83,8 @@ Cette œuvre inclut du matériel issu du System Reference Document 5.2.1 (« SRD
 
 ## État au point de reprise
 
-Niveau 2 (Roublarde 1 / Clerc 1), 325/900 PX, 17/17 PV, CA 14 (cuir clouté), DV 2/2, Bouclier de la foi 1/1, emplacements 2/2, aucun épuisement. Dernier repos long : nuit du 24 au 25 Lin, au bivouac de la borne B3. 25 Lin 643, 15 h 35, rive nord de la Saulaie, à quinze minutes en aval du bac du Gué des Saules, devant Firmin le pêcheur. Relevé des bornes en cours avec Odile Varenne et Hugo Brac (B1 à B5 conformes) ; mesure de B6 le 26. Parchemin de Soins écrit le 23 (sur Mitza) ; potion de guérison confiée à Odile jusqu'au retour. 4 rations, 20 flèches.
+Niveau 2 (Roublarde 1 / Clerc 1), 400/900 PX, 17/17 PV, CA 14 (cuir clouté), DV 2/2, Bouclier de la foi 1/1, emplacements 2/2, aucun épuisement. Dernier repos long : nuit du 27 au 28 Lin, bivouac de B3. 28 Lin 643 vers 12 h 30, place du bastion de Rouillegrève : relevé des bornes terminé et payé (10 po), nom inscrit au registre des auxiliaires de confiance de la garnison. Potion de guérison rendue par Odile ; parchemin de Soins sur Mitza. 4 rations, 20 flèches. Aucun engagement en cours.
+
+**Routine d'attaque à deux lames (choix du joueur, 26 Lin)** : épée courte d'abord (attaque principale, 1d6+2, botte Ouverture : Avantage à l'attaque suivante contre la cible), puis cimeterre en attaque supplémentaire Légère dans l'action Attaque grâce à Coup double (1d6, sans modificateur).
+
+**Formules liturgiques** : *Thael'vaen Ithra* (« Que mes lames servent la Lune ») ; *Ithra'lys sehn, aen dhaor* (« À la lumière de la Lune, nul ne ment »).

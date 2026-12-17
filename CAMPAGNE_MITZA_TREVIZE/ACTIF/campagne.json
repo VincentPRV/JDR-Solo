@@ -12,15 +12,15 @@
     "reference_git": "885aa2a5adf1a8274698f133bfff943432b9153e"
   },
   "etat": {
-    "date": "25 Lin 643",
-    "heure": "15 h 35",
-    "lieu_id": "L-026",
+    "date": "28 Lin 643",
+    "heure": "vers 12 h 30",
+    "lieu_id": "L-009",
     "chapitre_id": "CH-001",
     "combat_id": null,
-    "dernier_evenement": "EV-000120",
-    "dernier_rp": "RP-000052",
-    "action_en_attente": "Rive nord de la Saulaie, en aval du bac : Firmin le pêcheur (chien Mousse) vient de demander à Mitza si elle vient de Brumevaux ou si elle a traversé chez Joss. Odile mesure B6 le 26 ; Ilan Mérac attendu le 26 au soir. 17/17 PV, 325 PX, 1175 pc ; potion confiée à Odile ; parchemin de Soins sur Mitza.",
-    "temps_ecoule_depuis_creation": "Du 18 Lin 07:10 au 25 Lin 15 h 35, environ 176 h 25"
+    "dernier_evenement": "EV-000135",
+    "dernier_rp": "RP-000060",
+    "action_en_attente": "Place du bastion de Rouillegrève, après la paie de Sorel et le retour de la potion. Hugo propose d'aller boire. Aucun engagement en cours ; réunion de bornage le 30 Lin sans Mitza. 17/17 PV, 400 PX, 2173 pc.",
+    "temps_ecoule_depuis_creation": "Du 18 Lin 07:10 au 28 Lin vers 12 h 30, environ 245 h"
   },
   "pj": [
     {
@@ -38,7 +38,7 @@
         "ca": 14,
         "pv_max": 17,
         "pv_actuels": 17,
-        "xp": 325,
+        "xp": 400,
         "prochain_niveau": 900,
         "initiative": 2,
         "caracteristiques": {
@@ -106,7 +106,7 @@
         ],
         "etat": "17/17 PV, CA 14 (cuir clouté). 22 Lin 643 vers 16 h 30, bastion de Rouillegrève, engagée pour le relevé des bornes (départ 24 Lin 6 h)."
       },
-      "dernier_evenement_etat": "EV-000120"
+      "dernier_evenement_etat": "EV-000135"
     }
   ],
   "pnj": [
@@ -1033,13 +1033,14 @@
       "histoire": "34 ans, précis, débordé, honnête.",
       "motivation": "Relevé neutre et signé avant la réunion de bornage du 30 Lin ; solde fixe ; ne règle rien par la force.",
       "connaissances": "Plainte de Brumevaux (cent pas), droit du bac en jeu ; escorte de Mitza avec Brac (constat de Morvan).",
-      "attitude": "Indifférent",
+      "attitude": "Indifférent, estime professionnelle",
       "lieu_id": "L-009",
-      "interaction": "22 Lin : engage Mitza comme seconde auxiliaire.",
+      "interaction": "28 Lin : reçoit relevé et prisonniers ; paie 10 po ; inscrit Mitza au registre des auxiliaires de confiance.",
       "prochaine_action": {
-        "date": "24 Lin 643 06:00",
-        "action": "Départ du relevé, porte nord."
-      }
+        "date": "30 Lin 643",
+        "action": "Réunion de bornage avec Brumevaux ; juge l'affaire Tarrant."
+      },
+      "dernier_evenement_etat": "EV-000135"
     },
     {
       "id": "NPC-052",
@@ -1051,89 +1052,90 @@
       "histoire": "51 ans, sèche, asthmatique, exacte, aime expliquer.",
       "motivation": "Relevé juste ; ne signe que ce qu'elle mesure ; refuse les cadeaux.",
       "connaissances": "Méthode des témoins ; carnet de 628 ; découvertes de Mitza au Gué-Brun et au Gué des Saules ; la Tour du Corbeau et son carnet.",
-      "attitude": "Indifférente",
+      "attitude": "Amicale (actes vus : refus du pot-de-vin, protection du carnet)",
       "lieu_id": "L-009",
-      "interaction": "23 Lin : billets sur le Gué-Brun ; 24 Lin : lit le carnet de signaux, reçoit en garde la potion OBJ-124 ; 25 Lin : informée en privé de la dépression et de la traîne, plan de mesure saule–B6 le 26, secret demandé.",
+      "interaction": "26–28 Lin : témoins trouvés, procès-verbal signé, échange de chambres accepté, potion rendue pleine ; invite Mitza à apprendre la chaîne.",
       "prochaine_action": {
-        "date": "26 Lin 643 matin",
-        "action": "Mesure grand saule – B6 ; creuser si concordance."
+        "date": "30 Lin 643",
+        "action": "Présente son relevé à la réunion de bornage."
       },
-      "dernier_evenement_etat": "EV-000118"
+      "dernier_evenement_etat": "EV-000135"
     },
     {
       "id": "NPC-053",
       "source_event": "EV-000115",
       "source": "Dossier MJ, Q-010",
-      "statut": "actif",
+      "statut": "prisonnier",
       "nom": "Joss Tarrant",
       "role": "Passeur du bac des Saules",
       "histoire": "Voir dossier MJ Q-010.",
       "motivation": "Voir dossier MJ Q-010.",
-      "connaissances": "Mitza voyageuse auxiliaire du bastion ; l'a vue arpenter la berge sud pendant qu'il parlait à Odile ; ignore ce qu'elle a trouvé.",
-      "attitude": "Indifférent",
-      "lieu_id": "L-026",
-      "interaction": "25 Lin : accueille l'expédition ; fait traverser Mitza (2 pc, gratuité refusée), parle du bac neuf et de Brumevaux, la questionne sur son origine.",
+      "connaissances": "Mitza voyageuse auxiliaire du bastion ; l'a vue arpenter la berge sud pendant qu'il parlait à Odile ; ignore ce qu'elle a trouvé. Sait que Mitza l'a entendu et l'a arrêté.",
+      "attitude": "Vaincu, résigné",
+      "lieu_id": "L-009",
+      "interaction": "27 Lin : arrêté par Mitza sur la berge ; avoue le vol commandé du carnet ; propose le partage du droit de bac. 28 Lin : corps de garde du bastion.",
       "prochaine_action": {
-        "date": "25 Lin 643",
-        "action": "Voir dossier MJ Q-010."
+        "date": "30 Lin 643",
+        "action": "Son offre de partage lue à la réunion de bornage ; sort décidé par Sorel."
       },
-      "dernier_evenement_etat": "EV-000119"
+      "dernier_evenement_etat": "EV-000135"
     },
     {
       "id": "NPC-054",
       "source_event": "EV-000118",
       "source": "Dossier MJ, Q-010",
-      "statut": "actif",
+      "statut": "prisonnier",
       "nom": "Gaut",
       "role": "Aide de Joss",
-      "histoire": "Voir dossier MJ Q-010.",
+      "histoire": "Voir dossier MJ Q-010. A une fille à Brumevaux ; Joss lui doit trois mois de gages.",
       "motivation": "Voir dossier MJ Q-010.",
       "connaissances": "Rien de Mitza.",
-      "attitude": "Indifférent",
-      "lieu_id": "L-026",
-      "interaction": "25 Lin : vus au treuil et à l'amarre du bac.",
+      "attitude": "Vaincu",
+      "lieu_id": "L-009",
+      "interaction": "27 Lin : assommé par Mitza pendant le vol du carnet ; 28 Lin : corps de garde.",
       "prochaine_action": {
-        "date": "25 Lin 643",
-        "action": "Voir dossier MJ Q-010."
+        "date": "30 Lin 643",
+        "action": "Sort décidé par Sorel."
       },
-      "dernier_evenement_etat": "EV-000119"
+      "dernier_evenement_etat": "EV-000135"
     },
     {
       "id": "NPC-055",
       "source_event": "EV-000118",
       "source": "Dossier MJ, Q-010",
-      "statut": "actif",
+      "statut": "prisonnier",
       "nom": "Pierrot",
       "role": "Aide de Joss",
       "histoire": "Voir dossier MJ Q-010.",
       "motivation": "Voir dossier MJ Q-010.",
       "connaissances": "Rien de Mitza.",
-      "attitude": "Indifférent",
-      "lieu_id": "L-026",
-      "interaction": "25 Lin : vus au treuil et à l'amarre du bac.",
+      "attitude": "Vaincu",
+      "lieu_id": "L-009",
+      "interaction": "27 Lin : assommé par Mitza pendant le vol du carnet ; 28 Lin : corps de garde.",
       "prochaine_action": {
-        "date": "25 Lin 643",
-        "action": "Voir dossier MJ Q-010."
+        "date": "30 Lin 643",
+        "action": "Sort décidé par Sorel."
       },
-      "dernier_evenement_etat": "EV-000119"
+      "dernier_evenement_etat": "EV-000135"
     },
     {
       "id": "NPC-056",
-      "source_event": null,
+      "source_event": "EV-000128",
       "source": "Dossier MJ, Q-010",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Ilan Mérac",
       "role": "Arpenteur de Brumevaux",
-      "histoire": "Voir dossier MJ Q-010.",
-      "motivation": "Voir dossier MJ Q-010.",
-      "connaissances": "Rien de Mitza.",
+      "histoire": "28 ans, ambitieux, honnête mais partisan, manteau bleu de la ville.",
+      "motivation": "B6 déclarée déplacée ; refuse qu'on mesure sans lui.",
+      "connaissances": "A mesuré lui-même 74 m ; a vu l'embuscade et ses suites.",
       "attitude": "Indifférent",
       "lieu_id": "L-026",
-      "interaction": "Aucune.",
+      "interaction": "26–27 Lin : arrive, mesure, signe le procès-verbal avec Odile.",
       "prochaine_action": {
-        "date": "25 Lin 643",
-        "action": "Voir dossier MJ Q-010."
-      }
+        "date": "30 Lin 643",
+        "action": "Présente le relevé au conseil de Brumevaux puis à la réunion de bornage."
+      },
+      "dernier_evenement_etat": "EV-000133"
     },
     {
       "id": "NPC-057",
@@ -1146,13 +1148,13 @@
       "motivation": "Gagner sa vie ; bière correcte.",
       "connaissances": "A escorté le convoi du 22 avec Mitza.",
       "attitude": "Indifférent",
-      "lieu_id": "L-026",
-      "interaction": "23 Lin : cantine ; 24–25 Lin : relevé, mule, garde 21 h – 1 h.",
+      "lieu_id": "L-009",
+      "interaction": "24–28 Lin : relevé, garde, tient Joss sous sa lance ; baptise la mule Pervenche.",
       "prochaine_action": {
         "date": "24 Lin 643 06:00",
         "action": "Départ du relevé."
       },
-      "dernier_evenement_etat": "EV-000115"
+      "dernier_evenement_etat": "EV-000135"
     },
     {
       "id": "NPC-058",
@@ -1239,11 +1241,12 @@
       "connaissances": "Voir dossier MJ Q-010.",
       "attitude": "Indifférente",
       "lieu_id": "L-026",
-      "interaction": "25 Lin : accueille l'expédition.",
+      "interaction": "27 Lin : témoigne avoir vu Joss remuer la pierre au printemps ; tient le bac.",
       "prochaine_action": {
-        "date": "26 Lin 643",
-        "action": "Vaque à ses affaires."
-      }
+        "date": "28 Lin 643",
+        "action": "Tient le bac et l'auberge."
+      },
+      "dernier_evenement_etat": "EV-000132"
     },
     {
       "id": "NPC-063",
@@ -1261,7 +1264,27 @@
       "prochaine_action": {
         "date": "26 Lin 643",
         "action": "Vaque à ses affaires."
-      }
+      },
+      "dernier_evenement_etat": "EV-000121"
+    },
+    {
+      "id": "NPC-064",
+      "source_event": "EV-000128",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "nom": "Brune Hallard",
+      "role": "Sergente de la garde de Brumevaux",
+      "histoire": "42 ans, carrée, cicatrice au sourcil gauche, laconique. Profil Fantassin.",
+      "motivation": "Ramener Mérac entier ; ne prend pas parti dans les mesures ; refuse de se battre contre le bastion.",
+      "connaissances": "A vu Mitza combattre et tenir Joss ; ignore son passé (« il n'y en a plus »).",
+      "attitude": "Indifférente, respect professionnel",
+      "lieu_id": "L-026",
+      "interaction": "26–27 Lin : présentation, garde du couloir la nuit de l'embuscade, refuse d'emmener Joss (rive sud).",
+      "prochaine_action": {
+        "date": "27 Lin 643",
+        "action": "Rentre à Brumevaux avec Mérac, rapport à sa garde."
+      },
+      "dernier_evenement_etat": "EV-000133"
     }
   ],
   "factions": [
@@ -3398,19 +3421,19 @@
       "id": "OBJ-124",
       "source_event": "EV-000030",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "confie",
+      "statut": "porte",
       "nom": "Potion de guérison",
-      "description": "Flacon scellé marqué SOINS, non consommé ; confié à Odile Varenne le 24 Lin, à rendre au retour s'il est encore plein.",
+      "description": "Flacon scellé marqué SOINS, non consommé ; confié à Odile du 24 au 28 Lin, rendu plein.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Cache de secours LOT-106",
       "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
-      "lieu_id": "L-026",
-      "porteur_id": "NPC-052",
+      "lieu_id": "L-009",
+      "porteur_id": "PJ-001",
       "valeur": 5000,
       "poids_kg": null,
-      "detenteur": "NPC-052",
-      "dernier_evenement_etat": "EV-000114"
+      "detenteur": "PJ-001",
+      "dernier_evenement_etat": "EV-000135"
     },
     {
       "id": "OBJ-125",
@@ -3456,7 +3479,7 @@
       "unite": "unité",
       "provenance": "Préparation Q-008",
       "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
-      "lieu_id": "L-026",
+      "lieu_id": "L-009",
       "porteur_id": "PJ-001",
       "valeur": 400,
       "poids_kg": 0.5,
@@ -3594,10 +3617,11 @@
       "provenance": "Garnison",
       "proprietaire": "NPC-052",
       "porteur_id": "NPC-052",
-      "lieu_id": "L-026",
+      "lieu_id": "L-009",
       "valeur": 0,
       "poids_kg": 0.3,
-      "emplacement": "Sacoche d'Odile"
+      "emplacement": "Sacoche d'Odile",
+      "dernier_evenement_etat": "EV-000135"
     },
     {
       "id": "OBJ-143",
@@ -3611,7 +3635,7 @@
       "provenance": "Armurerie de la garnison, 25 po",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-026",
+      "lieu_id": "L-009",
       "valeur": 2500,
       "poids_kg": 1.0,
       "emplacement": "Sur soi"
@@ -3628,7 +3652,7 @@
       "provenance": "Armurerie de la garnison, 1 po",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-026",
+      "lieu_id": "L-009",
       "valeur": 100,
       "poids_kg": 0.5,
       "emplacement": "Sac"
@@ -3645,10 +3669,42 @@
       "provenance": "Écrit par Mitza au Broc Fendu le 23 Lin, 25 po",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-026",
+      "lieu_id": "L-009",
       "valeur": 5000,
       "poids_kg": 0,
       "emplacement": "Livre de prières"
+    },
+    {
+      "id": "OBJ-146",
+      "source_event": "EV-000130",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "remis",
+      "nom": "Gourdins de Gaut et Pierrot",
+      "description": "Deux gourdins de bateliers ; pièces remises au lieutenant Sorel.",
+      "quantite": 2,
+      "unite": "gourdin",
+      "provenance": "LOT-110/111",
+      "proprietaire": "NPC-054 / NPC-055 (saisis)",
+      "porteur_id": "NPC-051",
+      "lieu_id": "L-009",
+      "valeur": 20,
+      "poids_kg": 2
+    },
+    {
+      "id": "OBJ-147",
+      "source_event": "EV-000130",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "remis",
+      "nom": "Arbalète légère et 10 carreaux de Gaut",
+      "description": "Pièce remise au lieutenant Sorel.",
+      "quantite": 1,
+      "unite": "arbalète",
+      "provenance": "LOT-110",
+      "proprietaire": "NPC-054 (saisie)",
+      "porteur_id": "NPC-051",
+      "lieu_id": "L-009",
+      "valeur": 2600,
+      "poids_kg": 2.75
     }
   ],
   "lots": [
@@ -4091,6 +4147,33 @@
       "objet_ids": [
         "OBJ-131"
       ]
+    },
+    {
+      "id": "LOT-110",
+      "source_event": "EV-000130",
+      "source": "Dossier MJ, Q-010 (fixé avant la rencontre)",
+      "statut": "saisi",
+      "nom": "Effets de Gaut",
+      "provenance": "REN-014",
+      "acces": "Prisonnier ; arme remise à Sorel, 3 pa laissés sur lui",
+      "proprietaire": "NPC-054",
+      "objet_ids": [
+        "OBJ-146",
+        "OBJ-147"
+      ]
+    },
+    {
+      "id": "LOT-111",
+      "source_event": "EV-000130",
+      "source": "Dossier MJ, Q-010 (fixé avant la rencontre)",
+      "statut": "saisi",
+      "nom": "Effets de Pierrot",
+      "provenance": "REN-014",
+      "acces": "Prisonnier ; gourdin remis à Sorel, 1 pa laissé sur lui",
+      "proprietaire": "NPC-055",
+      "objet_ids": [
+        "OBJ-146"
+      ]
     }
   ],
   "comptes": [
@@ -4100,15 +4183,15 @@
       "source": "CREATION/ (consolidation de départ)",
       "statut": "actif",
       "nom": "Bourse Mitza, cuivre équivalent",
-      "solde_pc": 1175,
+      "solde_pc": 2173,
       "proprietaire": "PJ-001",
       "detail": {
-        "po": 11,
+        "po": 21,
         "pa": 7,
-        "pc": 5
+        "pc": 3
       },
-      "calcul": "3786 − 50 (Broc Fendu 22) − 3 (soupe 23) − 2500 (parchemin) − 3 (cantine 23) − 50 (Chambrée) − 3 (cantine 24) − 2 (bac) = 1175 pc",
-      "dernier_evenement_etat": "EV-000120"
+      "calcul": "1175 − 2 (bac retour 25 Lin) + 1000 (solde du relevé, Sorel) = 2173 pc",
+      "dernier_evenement_etat": "EV-000135"
     }
   ],
   "canon": [
@@ -5002,6 +5085,105 @@
       "description": "Dix ans de bac, moitié au bastion, bac neuf après la crue.",
       "visibilite": "public",
       "rp_id": "RP-000052"
+    },
+    {
+      "id": "CAN-075",
+      "source_event": "EV-000124",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Témoins de B6 retrouvés",
+      "type": "revelation",
+      "description": "Trois tessons à 74 m de la borne actuelle.",
+      "visibilite": "public",
+      "rp_id": "RP-000053"
+    },
+    {
+      "id": "CAN-076",
+      "source_event": "EV-000125",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Aucun témoin sous la borne actuelle",
+      "type": "revelation",
+      "description": "Terre brassée, aucun tesson.",
+      "visibilite": "public",
+      "rp_id": "RP-000054"
+    },
+    {
+      "id": "CAN-077",
+      "source_event": "EV-000126",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Offre de Joss refusée",
+      "type": "promesse",
+      "description": "5 po refusées par Odile et Mitza.",
+      "visibilite": "public",
+      "rp_id": "RP-000055"
+    },
+    {
+      "id": "CAN-078",
+      "source_event": "EV-000128",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Brune Hallard",
+      "type": "revelation",
+      "description": "Garde de Brumevaux, escorte de Mérac.",
+      "visibilite": "public",
+      "rp_id": "RP-000056"
+    },
+    {
+      "id": "CAN-079",
+      "source_event": "EV-000131",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Ithra'lys sehn, aen dhaor",
+      "type": "revelation",
+      "description": "Formule récurrente ; signifie : À la lumière de la Lune, nul ne ment.",
+      "visibilite": "public",
+      "rp_id": "RP-000057"
+    },
+    {
+      "id": "CAN-080",
+      "source_event": "EV-000131",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Aveux de Joss",
+      "type": "revelation",
+      "description": "Vol du carnet commandé ; partage du droit proposé.",
+      "visibilite": "public",
+      "rp_id": "RP-000057"
+    },
+    {
+      "id": "CAN-081",
+      "source_event": "EV-000132",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Témoignage de Mabeline",
+      "type": "revelation",
+      "description": "Joss et des bœufs ont remué la pierre au printemps.",
+      "visibilite": "public",
+      "rp_id": "RP-000058"
+    },
+    {
+      "id": "CAN-082",
+      "source_event": "EV-000133",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Procès-verbal signé",
+      "type": "condition",
+      "description": "B6 déplacée de 74 m ; piquet rouge ; réunion du 30.",
+      "visibilite": "public",
+      "rp_id": "RP-000059"
+    },
+    {
+      "id": "CAN-083",
+      "source_event": "EV-000135",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Retour au bastion",
+      "type": "promesse",
+      "description": "10 po ; registre des auxiliaires de confiance ; potion rendue.",
+      "visibilite": "public",
+      "rp_id": "RP-000060"
     }
   ],
   "quetes": [
@@ -5176,10 +5358,10 @@
       "id": "Q-010",
       "source_event": "EV-000099",
       "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
-      "statut": "en_cours",
+      "statut": "terminee",
       "titre": "Relevé des bornes de la route nord",
       "objectif": "Accompagner et protéger l'arpenteuse Odile Varenne cinq jours ; ne prendre parti pour personne.",
-      "prochaine_etape": "26 Lin : mesure saule–B6 par Odile, creuser à la dépression si concordance ; Ilan Mérac attendu le soir. Paie 10 po au retour.",
+      "prochaine_etape": "Relevé signé par les deux arpenteurs, 10 po reçues. Réunion de bornage le 30 Lin (sans engagement de Mitza) ; affaire Tarrant jugée par Sorel.",
       "canon_ids": [
         "CAN-063",
         "CAN-065",
@@ -5187,13 +5369,20 @@
         "CAN-071",
         "CAN-072",
         "CAN-073",
-        "CAN-074"
+        "CAN-074",
+        "CAN-075",
+        "CAN-076",
+        "CAN-077",
+        "CAN-080",
+        "CAN-081",
+        "CAN-082",
+        "CAN-083"
       ],
       "dependance_ids": [
         "DEP-006"
       ],
       "visible": true,
-      "dernier_evenement_etat": "EV-000118"
+      "dernier_evenement_etat": "EV-000135"
     }
   ],
   "dependances": [
@@ -5312,7 +5501,7 @@
       "id": "DEP-006",
       "source_event": "EV-000117",
       "source": "Dossier MJ, Q-010",
-      "statut": "en_cours",
+      "statut": "accomplie",
       "nom": "Borne B6 replacée",
       "condition": "Prouver le déplacement de B6 (témoins absents sous la borne actuelle, anciens témoins 75 m au sud) et la faire replacer par l'arpenteuse",
       "cible": "Relevé juste de B6",
@@ -5327,7 +5516,7 @@
       "canon_ids": [
         "CAN-066"
       ],
-      "prochaine_etape": "Ancien emplacement repéré (dépression à 75 m au sud, traîne) ; reste la mesure d'Odile et les témoins à déterrer."
+      "prochaine_etape": "Ancien emplacement prouvé et marqué d'un piquet rouge (procès-verbal du 27 Lin) ; la pierre attend la réunion du 30."
     }
   ],
   "relations": [
@@ -5900,9 +6089,9 @@
     },
     {
       "id": "ECH-051",
-      "source_event": null,
+      "source_event": "EV-000128",
       "source": "Dossier MJ, Q-010",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Ilan Mérac et une sergente de Brumevaux arrivent au gué pour vérifier le relevé.",
       "responsable": "NPC-056",
       "date_prevue": "26 Lin 643 soir"
@@ -5911,10 +6100,19 @@
       "id": "ECH-052",
       "source_event": "EV-000118",
       "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Odile reprend la mesure grand saule – B6 et fait creuser si elle concorde.",
       "responsable": "NPC-052",
       "date_prevue": "26 Lin 643 matin"
+    },
+    {
+      "id": "ECH-053",
+      "source_event": "EV-000135",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "prepare",
+      "titre": "Réunion de bornage bastion – Brumevaux : relevé signé, offre de partage de Tarrant ; sort de la borne et du droit de bac.",
+      "responsable": "NPC-051",
+      "date_prevue": "30 Lin 643"
     }
   ],
   "profils": [
@@ -7891,6 +8089,107 @@
         "sens": "Vision aveugle 18m, PP6, aucune langue",
         "xp": 200
       }
+    },
+    {
+      "id": "PROF-054",
+      "source_event": "EV-000130",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "vaincu",
+      "acteur_id": "NPC-054",
+      "source_bloc": "SRD p.275 Bandit (gourdin et arbalète, Q-010)",
+      "fiche": {
+        "ca": 12,
+        "pv_max": 11,
+        "pv_actuels": 1,
+        "caracteristiques": {
+          "FOR": 11,
+          "DEX": 12,
+          "CON": 12,
+          "INT": 10,
+          "SAG": 10,
+          "CHA": 10
+        },
+        "js": {
+          "FOR": 0,
+          "DEX": 1,
+          "CON": 1,
+          "INT": 0,
+          "SAG": 0,
+          "CHA": 0
+        },
+        "attaques": [
+          "Gourdin +3, 1,5 m, 1d4+1 contondants",
+          "Arbalète légère +3, 24/96 m, 1d8+1 perforants"
+        ],
+        "actions": [
+          "Gourdin",
+          "Arbalète légère",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD"
+        ],
+        "capacites": [
+          "Discrétion +2 (préparation Q-010)"
+        ],
+        "ressources": {
+          "initiative": 1,
+          "maitrise": 2,
+          "carreaux": 10
+        },
+        "vitesse": "9 m",
+        "sens": "PP10",
+        "xp": 25
+      }
+    },
+    {
+      "id": "PROF-055",
+      "source_event": "EV-000130",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "vaincu",
+      "acteur_id": "NPC-055",
+      "source_bloc": "SRD p.275 Bandit (gourdin, Q-010)",
+      "fiche": {
+        "ca": 12,
+        "pv_max": 11,
+        "pv_actuels": 1,
+        "caracteristiques": {
+          "FOR": 11,
+          "DEX": 12,
+          "CON": 12,
+          "INT": 10,
+          "SAG": 10,
+          "CHA": 10
+        },
+        "js": {
+          "FOR": 0,
+          "DEX": 1,
+          "CON": 1,
+          "INT": 0,
+          "SAG": 0,
+          "CHA": 0
+        },
+        "attaques": [
+          "Gourdin +3, 1,5 m, 1d4+1 contondants"
+        ],
+        "actions": [
+          "Gourdin",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD"
+        ],
+        "capacites": [
+          "Discrétion +2 (préparation Q-010)"
+        ],
+        "ressources": {
+          "initiative": 1,
+          "maitrise": 2
+        },
+        "vitesse": "9 m",
+        "sens": "PP10",
+        "xp": 25
+      }
     }
   ],
   "rencontres": [
@@ -8210,6 +8509,30 @@
       "xp": 25,
       "xp_attribues": 25,
       "resultat": "Dorel assommé, Niles et Tess rendus ; 25 PX pour Tess seulement."
+    },
+    {
+      "id": "REN-014",
+      "source_event": "EV-000130",
+      "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
+      "statut": "resolue",
+      "objectif": "Voler le carnet OBJ-142 dans la chambre d'Odile",
+      "terrain": "Auberge du Gué des Saules, étage et berge",
+      "participant_ids": [
+        "PJ-001",
+        "NPC-054",
+        "NPC-055"
+      ],
+      "profil_ids": [
+        "PROF-054",
+        "PROF-055"
+      ],
+      "lot_ids": [
+        "LOT-110",
+        "LOT-111"
+      ],
+      "xp": 50,
+      "xp_attribues": 50,
+      "resultat": "Embuscade ; Gaut et Pierrot assommés ; 50 PX."
     }
   ],
   "chapitres": [

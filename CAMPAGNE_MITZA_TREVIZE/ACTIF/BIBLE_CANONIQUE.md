@@ -304,3 +304,41 @@ RP-000051 : « Demain, nous reprendrons cette mesure. Si elle nous conduit à vo
 ## CAN-074 — Ce que dit Joss du bac
 Joss Tarrant tient le bac depuis dix ans et verse la moitié de ses recettes au bastion. La crue lui a pris l'ancien bac, le nouveau lui a coûté cher, et Brumevaux réclame sa part.
 RP-000052 : « Dix ans que je verse la moitié de mes recettes au bastion et personne n'y trouvait rien à redire. »
+
+## CAN-075 — Les témoins de B6 retrouvés
+Le 26 Lin, le chaînage d'Odile depuis le grand saule (relevé de 628) a conduit à la dépression, à 74 m de la borne actuelle ; trois tessons de tuile qui se raccordent y étaient enterrés.
+RP-000053 : « Les témoins sont restés. La pierre, elle, est partie. »
+
+## CAN-076 — Aucun témoin sous la borne actuelle
+Mitza a fouillé le pied de la borne actuelle : terre brassée, galets, racine coupée, aucun témoin. Joss dit l'avoir remise debout après la crue.
+RP-000054 : « Sous cette borne, il n'y a aucun témoin. »
+
+## CAN-077 — L'offre de Joss refusée
+Joss a offert cinq pièces d'or à Odile puis à Mitza pour que le relevé ne retienne pas les témoins ; toutes deux ont refusé et Odile l'a consigné.
+RP-000055 : « Un dédommagement de route, c'est tout. »
+
+## CAN-078 — Brune Hallard
+Brune Hallard, garde de Brumevaux, escorte l'arpenteur Ilan Mérac ; elle ne prend pas parti dans les mesures.
+RP-000056 : « Le reste, je compte les gens, pas les pas. »
+
+## CAN-079 — Ithra'lys sehn, aen dhaor
+Formule elfique liturgique de Sélithre, créée à la demande du joueur et récurrente ; elle signifie : À la lumière de la Lune, nul ne ment. Même racine qu'Ithra dans Thael'vaen Ithra. Sans effet magique.
+RP-000057 : « Ithra'lys sehn, aen dhaor. »
+
+## CAN-080 — Les aveux de Joss
+Surpris sur la berge, Joss a reconnu avoir envoyé Gaut et Pierrot voler le carnet d'Odile ; il dit avoir relevé la borne « là où le bac pouvait vivre » et propose de partager le droit de bac avec Brumevaux.
+RP-000057 : « Le carnet, oui. C'est moi qui les ai envoyés. »
+RP-000057 : « Je partage le droit de bac avec Brumevaux, moitié moitié, et le bastion garde sa part sur la mienne. »
+
+## CAN-081 — Le témoignage de Mabeline
+Mabeline a vu Joss, ses deux aides et des bœufs remuer la pierre au printemps, et s'est tue jusque-là. Odile décide de conduire les trois hommes au bastion, devant le lieutenant Sorel.
+RP-000058 : « Je l'ai vu, au printemps, avec ses deux gars et des bœufs. Remuer la pierre. »
+
+## CAN-082 — Le procès-verbal signé
+Le 27 Lin, Odile et Ilan Mérac ont signé ensemble : B6 déplacée de 74 m vers le nord après la crue, emplacement d'origine attesté par les témoins, berge reculée ; un piquet rouge marque l'ancien trou ; la réunion du 30 statuera.
+RP-000059 : « Un piquet officiel, peint en rouge, est planté dans l'ancien trou. »
+
+## CAN-083 — Le retour au bastion
+Le 28 Lin, Sorel a reçu le relevé et les trois prisonniers, payé 10 po et inscrit Mitza au registre des auxiliaires de confiance de la garnison. Odile a rendu la potion intacte.
+RP-000060 : « j'inscris votre nom au registre des auxiliaires de confiance de la garnison »
+RP-000060 : « Encore plein, comme promis. »

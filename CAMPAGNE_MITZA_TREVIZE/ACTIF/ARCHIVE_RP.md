@@ -458,3 +458,93 @@ Une chose apparaît désormais clairement : si la borne se trouvait autrefois da
 — Maintenant, voilà que les gens de Brumevaux viennent réclamer leur part. Dix ans que je verse la moitié de mes recettes au bastion et personne n'y trouvait rien à redire.
 
 — Enfin, vous me direz que c'est une affaire de puissants. Nous autres, on essaie juste de gagner notre croûte.
+
+## RP-000053 — Les témoins dans l'ancien trou
+
+Ton jalon se plante dans l'herbe, à moins d'un pas du bord de la dépression que tu as trouvée hier.
+
+— Soixante-quatorze mètres de la borne actuelle, dit-elle enfin. Ma borne de 628 était ici.
+
+Odile s'agenouille malgré son genou et les pose côte à côte sur son mouchoir. Elle les fait tourner, puis les rapproche. Les trois morceaux se raccordent exactement et reforment une tuile entière, fendue en trois.
+
+— Voilà, souffle-t-elle. Les témoins sont restés. La pierre, elle, est partie.
+
+## RP-000054 — Sous la borne actuelle
+
+Il n'y a rien : pas un tesson, pas un éclat de tuile. Seulement des galets, de la terre remuée, et une vieille ferrure tordue qui ressemble à un morceau d'anneau de bât.
+
+Tu en es sûre. Sous cette borne, il n'y a aucun témoin.
+
+— Faut pas trop la déranger, cette pierre. C'est moi qui l'ai remise debout après la crue, vous savez. Elle était couchée dans la boue, et personne d'autre ne s'en souciait.
+
+## RP-000055 — L'offre de Joss
+
+— Elle est têtue, votre patronne. Écoutez, demoiselle, je vais pas vous faire un dessin. Si cette borne bouge, je perds la moitié de ce que je gagne, et j'ai un bac neuf à payer. Ça, la rivière s'en fiche, et le bastion aussi.
+
+— Un dédommagement de route, c'est tout. Pour vos bottes. Vous lui dites que les témoins, là-haut, ça peut venir de n'importe quelle vieille tuile, qu'il y en avait partout après la crue. Ou alors vous dites rien. Vous savez rien, vous me l'avez dit vous-même.
+
+— Comme vous voudrez, dit-il doucement.
+
+— Ça aussi, je l'écris. Je n'ajoute pas de commentaire, juste les faits : il a offert, nous avons refusé, l'heure et les témoins. C'est au lieutenant d'en faire ce qu'il veut, pas à moi.
+
+## RP-000056 — Brune Hallard
+
+— Brune Hallard. Garde de Brumevaux.
+
+— Mon travail, c'est de le ramener entier. Le reste, je compte les gens, pas les pas.
+
+— Des comme moi… il n'y en a plus.
+
+— J'ai vu des villages entiers où il n'y avait plus personne, après la fièvre de trente-six. On ne demande pas aux gens qui en reviennent de raconter.
+
+— On dort à l'auberge aussi, lui et moi. Si vous voyez des choses la nuit, avec ces yeux-là… je dors d'une oreille.
+
+## RP-000057 — À la lumière de la Lune
+
+— Bande d'abrutis… je vous avais dit de prendre le carnet, pas de…
+
+— Arrête-toi là… et prie la Lune.
+
+— **Ithra'lys sehn, aen dhaor.**
+
+— Personne ne ment à la lumière de la Lune.
+
+*Formule nouvelle, inventée à ta demande, et qui reviendra désormais. **Ithra'lys sehn, aen dhaor** veut dire « À la lumière de la Lune, nul ne ment ». Elle a la même racine que **Thael'vaen Ithra** : *Ithra*, la Lune. C'est une parole liturgique, sans effet magique.*
+
+— Le carnet, oui. C'est moi qui les ai envoyés. Vous m'avez entendu, je vais pas dire le contraire.
+
+— La borne… Je l'ai remise debout. Là où le bac pouvait vivre.
+
+— Écoutez. Je sais que c'est fini. Mais il y a un arrangement possible. Je partage le droit de bac avec Brumevaux, moitié moitié, et le bastion garde sa part sur la mienne. Personne ne perd tout.
+
+## RP-000058 — Mabeline et la décision d'Odile
+
+— Je l'ai vu, au printemps, avec ses deux gars et des bœufs. Remuer la pierre. Je me suis tue. Il me fait crédit sur le poisson depuis dix ans…
+
+— Non, coupe Brune depuis la porte, sans élever la voix. L'auberge est sur la rive sud. Ça s'est passé chez eux, pas chez nous.
+
+— Alors c'est moi qui décide, puisque je commande cette expédition. Les trois viennent avec nous au bastion. Le lieutenant Sorel jugera de ce qu'il faut en faire.
+
+## RP-000059 — Le procès-verbal du Gué des Saules
+
+— Soixante-quatorze mètres, dit-il, pâle et un peu déçu, comme quelqu'un qui aurait voulu avoir raison tout seul. Même chiffre que vous, maîtresse.
+
+- la borne B6 a été déplacée de 74 mètres vers le nord après la crue de Germe ;
+- son emplacement d'origine est attesté par trois témoins de tuile, retrouvés en place ;
+- la berge a reculé, et c'est la réunion de bornage du 30 Lin qui statuera.
+
+Un piquet officiel, peint en rouge, est planté dans l'ancien trou.
+
+— Gaut a une fille à Brumevaux. Il a fait ça parce que je lui devais trois mois de gages.
+
+## RP-000060 — Le retour au bastion
+
+— Votre version et celle de maîtresse Varenne disent la même chose. C'est rare.
+
+— Cinq jours, deux pièces par jour, sur rapport de maîtresse Varenne. Dix pièces d'or.
+
+— Je ne peux pas payer plus que le rôle, la solde est fixe. Mais j'inscris votre nom au registre des auxiliaires de confiance de la garnison. La prochaine fois que j'ai besoin de quelqu'un qui sait se taire et voir dans le noir, c'est vous que je ferai chercher.
+
+— Encore plein, comme promis.
+
+— Vous avez de bons yeux, Mitza. Et vous ne parlez pas pour rien dire. Si un jour vous voulez apprendre à tenir une chaîne pour de vrai, vous savez où je loge.
