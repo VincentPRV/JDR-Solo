@@ -400,3 +400,8 @@ Mitza les libère tous et ne prend rien : leurs biens, leurs armes, le grain et 
 - **Prime** : aucune, puisque personne n'est livré. **PX** : les 100 PX restent acquis, l'opposition a bien été surmontée.
 - La plainte d'Aubin reste sans suite, sauf si Mitza en parle.
 - **Tirage** (code) : d20 = 4. La bande quitte la vallée avant l'aube du 30, vers Brumevaux. Le convoi du Bourdon n'est pas attaqué par elle, et l'oracle d'activité du 30 est sans objet. Rime passe par Hautes-Tresses.
+
+## 30 Lin 643, relais du km 7 (fixé avant la narration)
+- **Nuit de Mitza.** Elle s'installe dans le bosquet au nord du relais (L-019, terrain difficile, couvert), à environ 25 m de la route, avec vue sur la route et sur le tronc couché. Météo : les nuages se déchirent après 1 h, puis le ciel se couvre de nouveau à l'aube, sec et froid. Le dernier croissant de lune se lève vers 3 h. Transe : pas de nouveau repos long possible avant 18 h 30 le 30 (moins de 24 h depuis le précédent). Un repos court est possible.
+- **La bande** (oracle 4) part de la carrière vers 4 h, vers le nord-ouest par le bois, en direction de Brumevaux, sans passer par le relais. Mitza ne la voit ni ne l'entend (plus de 600 m).
+- **Convoi du Bourdon du 30.** Il part de la cour du Bourdon à 6 h 45 : trois chariots, avec Bering Sault (C1, grain), Lio Carme (C2, sel et grain) et Marn Dussel (C3, ferrures). Guides : le vieux Mathurin (figurant, 60 ans, œil gauche voilé, arbalète) et **Hugo** (NPC-057). Hugo est arrivé à Mérival le 29 à midi et s'est inscrit au comptoir le soir même : il l'avait annoncé à Mitza le 28, et Lambert cherchait un second guide. Passage au relais vers 8 h 30, sans incident (la bande est partie). Hugo reconnaît Mitza s'il la voit.
