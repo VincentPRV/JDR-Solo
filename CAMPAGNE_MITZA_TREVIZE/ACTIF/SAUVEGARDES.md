@@ -9,3 +9,4 @@ Une ligne par /save réussi, la plus récente en bas (cadre V5, fichier 04 §3).
 | 3 | 17/12/2026 | 19 Lin 643 vers midi | Écluse des Deux Mains, chambre de vannage | EV-000069 | fb9ea0bc8d46 | e9106de4c27f88336250c10e493ee4393bae9f11 |
 | 4 | 17/12/2026 | 20 Lin 643 vers 17 h 05 | Écluse des Deux Mains (digue vers Mérival) | EV-000088 | 5e6701be5bd5 | b2ad5ec08e65167725acb8acaf9a03b8d7649661 |
 | 5 | 17/12/2026 | 22 Lin 643 vers 16 h 30 | Bastion de Rouillegrève, intendance | EV-000101 | 90fccbc84e75 | 46efffcaf24809ea7500cae762c308b75abd8dc0 |
+| 6 | 17/12/2026 | 25 Lin 643 15 h 35 | Gué des Saules, rive nord (Firmin) | EV-000120 | cf40cedf9776 | 4b2031417c6ffe01d79ccf21b0559eba8446aa50 |
