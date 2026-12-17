@@ -35,6 +35,16 @@ GitHub est la mémoire durable, non le moteur de jeu. Au lancement et au /resume
 - Le tampon peut être perdu si la session ou la conversation est interrompue avant sa synchronisation : compromis validé par le joueur. Toute donnée déjà poussée reste durable. Synchroniser avant une pause, une fin de séance, un changement de chapitre ou /transfert, et proposer /save. En cas d'interruption ou erreur, rechercher les faits dans la conversation et le dernier commit avant de jouer; ne rien inventer.
 - La préparation confidentielle structurante reste écrite avant les scènes. Les sources déjà chargées évitent les lectures distantes répétitives. Les contrôles /save et /resume restent obligatoires.
 
+## 2 bis. Jeu fluide (à l'essai depuis le 17/12/2026)
+Retour du joueur (17/12/2026) : « j'veux pas attendre 5min après avoir dis "je me balade" ». La rigueur ne doit pas coûter la fluidité du chat.
+1. **Lire une fois.** Au /resume ou au début de séance : 00, la fiche, la préparation de la zone et des scènes proches. Ensuite, jouer de mémoire.
+2. **Préparer avant.** Quand le personnage approche d'un lieu, d'une rencontre ou d'une scène importante, préparer la suite en une fois, pendant une pause naturelle (repos, voyage résumé, fin de scène).
+3. **Vérifier seulement ce qui décide.** Rouvrir un fichier uniquement si une règle précise, un chiffre ou un secret décide du résultat : jet, combat, butin, PNJ significatif, condition de progression, objet important. Le reste se joue sans délai.
+4. **Écrire par lots** (§2) : notes et commits en fin de scène, sauf faits critiques.
+5. **Dire quand on vérifie**, en une ligne, et continuer la scène si possible.
+
+Le /save garde tous ses contrôles (§3 et §4). Si une approximation revient (règle fausse, PNJ incohérent, objet oublié), elle est notée dans le RETEX et la règle est resserrée à cet endroit.
+
 ## 3. /save : la procédure
 1. Synchroniser les faits en attente du tampon dans `SEANCE.md`, puis lire `SEANCE.md` et la conversation depuis le dernier /save.
 2. Journaliser tous les événements (intention, résultat, dés, PV, ressources, XP, argent, objets, informations, décisions).
