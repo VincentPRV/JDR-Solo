@@ -1,0 +1,3 @@
+# Archive RP — campagne vierge
+
+Append les passages réellement joués, texte fidèle du MJ et paroles/actions significatives du PJ. Ne pas remplacer un passage important par une étiquette ni écrire de secrets dans cette archive. Un fragment prêt à être envoyé est écrit et lié à un événement avant la publication si possible. En cas de correction : conserver l'original, ajouter la rectification. Utiliser un en-tête `## RP-000001` (ID unique) pour chaque fragment réel, avec date/lieu/QID, puis texte. Aucun fragment fictif dans ce modèle vierge. Le journal JSONL associe chaque RP-ID à son événement. Un volume historique demeure sauvegardé ; le validateur peut lire les fichiers `ARCHIVE_RP*.md` du dossier actif.

@@ -1,0 +1,69 @@
+# 06 — Retour d'expérience (RETEX)
+
+Le RETEX améliore **le cadre**, jamais le monde : aucun nom, lieu ou fait d'une ancienne campagne n'entre dans une nouvelle. Il se lit avant chaque préparation de chapitre.
+
+## 1. Procédure
+**Quand** : à la fin de chaque chapitre, chaque fois que le joueur exprime une frustration ou un plaisir net, et à l'arrêt d'une campagne.
+
+**Comment**, pour chaque point :
+1. **Le retour du joueur, mot pour mot**, avec la date. Je ne le reformule pas à mon avantage.
+2. **Mon analyse de la cause**, présentée comme une hypothèse.
+3. **La correction** : quel fichier du cadre, quelle règle.
+4. **Le test** : comment on saura, en jeu, que la correction marche.
+5. **Le statut** : écrite (pas encore testée), validée en jeu, à affiner, ou échec.
+
+À la fin d'un chapitre, je demande au joueur une note sur 5 et une ou deux choses qu'il a aimées ou détestées. Je ne lui fais pas faire l'audit à ma place. Une correction n'est « validée » qu'après une vraie séance où le problème ne s'est pas reproduit ; un échec reste écrit, on ne l'efface pas.
+
+## 2. Ce qui marche et qu'il faut garder
+| Constat | Source | Leçon |
+|---|---|---|
+| Le combat où il fallait **tenir dix tours** | Khardûm, retour du joueur | Les combats à objectif (tenir, escorter, fuir, protéger, empêcher un rituel) créent de vraies décisions. À varier, pas à répéter. |
+| Une victoire locale qui **ouvre une suite** (reconquête) | Khardûm, retour du joueur | Une victoire peut élargir l'horizon sans cliffhanger forcé. |
+| Une cité ancrée dans une culture (enjeux nains, forgeron, savoir) | Khardûm, analyse du MJ | Des lieux avec une histoire et des gens singuliers donnent de la matière à long terme. |
+| Ce qui a plu dans Vaudîme | **À demander au joueur** | — |
+
+## 3. Problèmes rencontrés et corrections
+### RETEX-001 — Khardûm (note du joueur : 3,5/5 ; campagne arrêtée ensuite)
+| Retour du joueur | Cause probable | Correction (fichier) | Statut |
+|---|---|---|---|
+| Beaucoup trop de butin pour les adversaires vaincus | Butin non fixé avant, non relié à la difficulté | Butin fixé avant, indicateurs selon l'XP (02) | Écrite |
+| Une cité de ~2 000 habitants, mais 9 ennemis affrontés | Aucun modèle de population ni de répartition | Population et zones vides justifiées (03 §2) | Écrite |
+| Le grand méchant bloqué par une porte scellée, alors qu'une autre ouverture existait | Carte non vérifiée, contournements non testés | Liste des contournements par type de créature (03 §2) | Écrite |
+| L'archère rendue inutile par l'obscurité | Rencontres non pensées pour le groupe | Le personnage doit pouvoir y briller (03 §2 bis et §4) | Écrite |
+| Les 600 m supplémentaires étaient très fades | Distance remplie sans enjeu | Trajet sans fonction résumé (03 §2, 05 §6) | Écrite |
+| Le forgeron important était trop facile à atteindre | Accès non relié à l'importance | Accès aux objectifs clés (03 §2) | Écrite |
+| Le joueur a dû rappeler des noms, des objectifs et des fils | État non tenu, synthèses trop locales | Registre, /save vérifié (04) | Écrite |
+| La fiche d'un PNJ allié contestée en cours de jeu | Profils non préparés avant le combat | Profils avant l'Initiative (03 §4) | Écrite |
+| Le lore et des artefacts perdus (la main de momie aux trois bagues) | Pas d'archive du récit réellement raconté | Archive RP mot pour mot, bible reliée (04) | Écrite |
+| **Les six anneaux** : la condition d'accès et les trois anneaux vendus oubliés ; campagne déclarée morte | Lien entre lore, objets, quête et lieu jamais écrit | Une condition = un identifiant, chaque objet le sien, avec son détenteur (00 §19, 03 §1, validateur) | Écrite ; le validateur la détecte (test synthétique réussi) |
+
+### RETEX-002 — Vaudîme, chapitre 1 (17/12/2026 ; campagne en pause)
+| Retour du joueur | Cause probable | Correction (fichier) | Statut |
+|---|---|---|---|
+| « tous sont d'accord avec moi, tous me demandent quoi faire, tous disent oui à ce que je dis… plusieurs actions, 0 jet… c'est fade » | Penchant du MJ à suivre le joueur ; déclarations du personnage traitées comme des faits ; PNJ sans buts écrits ; peur des « engagements implicites » transformée en passivité | Tentative ≠ résultat (00 §2), fiche PNJ avant la scène, Influence du SRD avec refus sans jet, compteurs au /save (01), personnage pas au centre (00 §6, 05 §2) | Écrite |
+| « je fais que me répéter » | Le MJ ne retenait pas ce que le joueur avait déjà dit | Ce que le joueur a dit une fois est acquis (00 §15) | Écrite |
+| Pas d'expérience reçue depuis le début (le passage de niveau n'avait pas été donné) | Progression non suivie | XP du SRD, passage de niveau annoncé par le MJ (00 §23, 02 §6) | Écrite |
+| Le déplacement fractionné non rappelé pendant le combat contre le hibours | Options du tour non rappelées | Rappel des options du tour (00 §12) | Écrite |
+| (Sessions précédentes) le MJ révélait des choses inconnues du personnage, sautait son tour, des PNJ savaient sans canal, des engagements étaient pris à sa place, les mises à jour de fichiers ralentissaient le jeu | Règles connues mais pas appliquées | 00 §1, §4, §12, §14, §20 | Écrite |
+
+**Erreurs relevées par le MJ lui-même dans Vaudîme** (sans retour explicite du joueur) : rappel tardif de la marche forcée ; affirmation fausse que le personnage n'avait pas d'outils de voleur ; un PNJ de la préparation contredit par un PNJ joué. Corrections : 00 §10 (vérifier la fiche et la règle avant d'affirmer), 00 §11 (rappeler les règles qui s'appliquent), 03 §1 (relecture du canon).
+
+### RETEX-003 — Le cadre lui-même (17/12/2026)
+| Constat | Cause probable | Correction | Statut |
+|---|---|---|---|
+| Le pack V4 contenait déjà la plupart des bons principes, et ils n'ont pas été appliqués | Trop de texte : les règles importantes se noient | Noyau court (00) relu à chaque /resume, détails dans les fichiers 01 à 06, références à part | Écrite |
+| Le kit V4.5 (233 Ko) et son validateur n'ont jamais été testés dans une vraie campagne ni lors d'un vrai changement de conversation | Validation seulement synthétique | Test de reprise à froid (04 §6), à faire dès la première séance | Écrite |
+| Le test TECH-05 : le validateur répond OK alors que la bible contredit l'archive et qu'un prix (le tabouret) n'est enregistré nulle part | Le script vérifie la structure, pas le sens | Contrôles manuels obligatoires au /save (04 §4) | Écrite |
+
+### RETEX-004 — Relecture du cadre V5 par un autre assistant (17/12/2026)
+Verdict de la relecture : meilleure architecture que la V4.5, mais une régression sur la sauvegarde. Points retenus :
+| Remarque | Correction (fichier) | Statut |
+|---|---|---|
+| La règle 20 (tout écrire au /save) recrée le risque de perte si la conversation est résumée avant | Journal de séance `SEANCE.md`, écrit tout de suite pour les faits importants (00 §20, 04 §2) | Écrite |
+| « Les fichiers restent dans le projet » est trop optimiste ; pas de moyen d'identifier la dernière sauvegarde | Empreinte affichée par le validateur, index `SAUVEGARDES.md`, vérification au /resume (04 §3, §5, §6) | Écrite |
+| Le SRD n'était pas inclus dans le cadre | SRD dans `REGLES/` | Fait |
+| Plafond de butin faux pour l'équipement (un bandit porte 60 po d'équipement pour 2,5 po de plafond) | Équipement porté hors plafond, revente à moitié prix (SRD) ; plafonds devenus des indicateurs avec raison écrite (02 §2) | Écrite |
+| Les compteurs risquent de pousser à inventer de l'opposition | Compteurs = diagnostic ; vrai contrôle = respect des fiches (01 §4, 00 §9) | Écrite |
+| Rigidités : PNJ qui ne demandent jamais conseil, deux factions par donjon, nouvel essai d'Influence, fiche pour chaque PNJ | Exceptions justifiées (01 §3), grands donjons habités seulement (03 §2 bis), délai de 24 h du SRD (01 §2), fiche pour les PNJ significatifs (01 §1, 03 §3) | Écrite |
+| Le dossier TECH-05 défectueux passait toujours le validateur | Le validateur exige une citation exacte de l'archive pour chaque renvoi RP de la bible ; TECH-05 est maintenant refusé (17 tests sur 17 réussis) | Testée (essais synthétiques) |
+| Le partage de l'XP avec les alliés diffère entre le cadre et le scénario déjà préparé pour Mitza (ce scénario sera refait sur le cadre V5) | Choix du joueur : partage seulement avec les compagnons construits comme des personnages, qui montent de niveau ; aucun partage avec les alliés à profil de PNJ (02 §6) | Écrite |

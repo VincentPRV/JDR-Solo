@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "meta": {
+    "id": "",
+    "nom": "",
+    "statut": "VIERGE",
+    "systeme": "D&D 2024 / SRD 5.2.1",
+    "regles_maison": [],
+    "version_mj": "V5"
+  },
+  "etat": {
+    "date": "",
+    "heure": "",
+    "lieu_id": null,
+    "chapitre_id": null,
+    "combat_id": null,
+    "dernier_evenement": null,
+    "dernier_rp": null,
+    "action_en_attente": ""
+  },
+  "pj": [],
+  "pnj": [],
+  "factions": [],
+  "lieux": [],
+  "connexions": [],
+  "objets": [],
+  "lots": [],
+  "comptes": [],
+  "canon": [],
+  "quetes": [],
+  "dependances": [],
+  "relations": [],
+  "echeances": [],
+  "profils": [],
+  "rencontres": [],
+  "chapitres": []
+}
