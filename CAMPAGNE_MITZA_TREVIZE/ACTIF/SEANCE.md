@@ -24,3 +24,4 @@ _(vide : consolidé dans la sauvegarde 7)_
 - [29 Lin, vers 22 h 25, bord du front] SCÈNE : Perception (ouïe) DD 13, résultat 20, réussite. Par le conduit de cheminée, Mitza compte trois dormeurs dans la loge. Une quatrième personne veille, assise à l'entrée de la carrière.
 - [28 Lin, 13 h, cantine du bastion] CORRECTION (fait raconté mais omis du journal) : sur l'affiche de prime de Merce, quelqu'un avait griffonné au charbon « 4 dont 1 femme ».
 - [29 Lin, 22 h 35, bord du front] SCÈNE : Mitza cherche un cinquième membre de la bande. Elle ne voit ni autre abri ni autre feu.
+- [29 Lin, 22 h 35] CORRECTION : le joueur n'a pas cherché de cinquième membre (« Non »). Mitza cherche plutôt un chemin pour surprendre le guetteur. La ligne précédente sur la recherche est annulée.
