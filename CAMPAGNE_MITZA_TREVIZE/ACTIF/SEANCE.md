@@ -30,3 +30,5 @@ _(vide : consolidé dans la sauvegarde 4)_
 - [21 Lin 643, vers 20 h, Broc Fendu] ARGENT / REPOS : lit 5 pa. Solde 5736 − 50 = 5686 pc (56 po 8 pa 6 pc). Transe de 4 h, nuit calme, réveil vers 5 h 15 le 22 Lin ; ressources pleines.
 - [22 Lin 643, 6 h → 8 h, route de Rouillegrève km 0 → 7] SCÈNE : convoi parti à 6 h. Mitza marche sur le flanc nord, au niveau du deuxième chariot ; Hugo Brac (choix de son personnage : ouvrir la route) marche en tête. Ciel clair, route sèche, allure régulière. Vers 8 h, arrivée au vieux relais (km 7) : personne. Traces visibles sans jet : cendres froides, douelles de tonneau, arêtes de poisson salé, piste de pas partant vers le nord.
 - [22 Lin 643, vers 8 h, relais L-019] JET ANNONCÉ : Mitza examine les lieux. Sans jet : carrière de la Chaux-Rousse visible au nord. Sagesse (Survie) +3, DD 10, pour lire les traces. En attente du dé.
+- [22 Lin 643, vers 8 h, relais] JET : Survie simulée, d20 = 3, +3, total 6 contre DD 10.
+- [22 Lin 643, vers 8 h 05, relais] RÉSULTAT : échec. Traces mêlées, au moins trois personnes, vers le nord (carrière), âge incertain. Le convoi repart.
