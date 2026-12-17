@@ -1,5 +1,5 @@
 # Mitza Trevize
-**Fiche active · PJ-001 · 20 Lin 643, vers 17 h 05**  
+**Fiche active · PJ-001 · 22 Lin 643, vers 16 h 30**  
 Elfe drow • Roublarde 1 / Clerc 1 (niveau 2) • 325 / 900 PX
 
 ## Ce que tu as établi
@@ -66,7 +66,7 @@ Multiclassage SRD : PV fixes 5 + 2 (17 PV max). Formation aux armures intermédi
 ### Sort de niveau 1 validé · Initié à la magie (Clerc)
 
 **Bouclier de la foi · 1/1 par repos long · Inactif**  
-Action bonus, portée 18 m. Une créature au choix, y compris toi, gagne +2 à la CA (13 → 15 sur toi en cuir). Concentration jusqu’à 10 minutes, incompatible avec Assistance et Lumières dansantes. Voix, gestes et parchemin de prière non consommé. Garder une main libre pour l’incantation, puis dégainer la seconde lame lors de l’action Attaque.
+Action bonus, portée 18 m. Une créature au choix, y compris toi, gagne +2 à la CA (14 → 16 sur toi en cuir clouté ; correction du 17/12/2026, l’ancienne valeur datait de l’armure de cuir). Concentration jusqu’à 10 minutes, incompatible avec Assistance et Lumières dansantes. Voix, gestes et parchemin de prière non consommé. Garder une main libre pour l’incantation, puis dégainer la seconde lame lors de l’action Attaque.
 
 ### Effets personnels · [Inventaire détaillé](Inventaire.md)
 
