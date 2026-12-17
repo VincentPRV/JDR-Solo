@@ -7,3 +7,4 @@ Format : `- [date en jeu, heure, lieu] TYPE : fait`, où TYPE vaut RÉVÉLATION,
 ## Faits en attente
 
 _(vide : consolidé dans la sauvegarde 4)_
+- [20 Lin 643, 17 h 05 → 18 h 15, digue puis Mérival] SCÈNE : Mitza rentre à pied vers le greffe. Vers 17 h 20 elle croise sur la digue Olven et son aide en route pour l'inspection du soir ; oracle annoncé (reconnaissance sur 11+), d20 = 16 : Olven la reconnaît et la salue sans s'arrêter. Arrivée devant la Chancellerie du Pont vers 18 h 15 : guichet fermé, fenêtre de l'étage éclairée. Une marchande remballe des pommes à 1 pc.
