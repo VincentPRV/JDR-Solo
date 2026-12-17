@@ -12,15 +12,15 @@
     "reference_git": "885aa2a5adf1a8274698f133bfff943432b9153e"
   },
   "etat": {
-    "date": "20 Lin 643",
-    "heure": "vers 17 h 05",
-    "lieu_id": "L-005",
+    "date": "22 Lin 643",
+    "heure": "vers 16 h 30",
+    "lieu_id": "L-009",
     "chapitre_id": "CH-001",
     "combat_id": null,
-    "dernier_evenement": "EV-000088",
-    "dernier_rp": "RP-000034",
-    "action_en_attente": "Mitza vient de remettre la clavette au garde Corwin et repart encapuchonnée sur la digue vers Mérival, sans avoir donné son nom. Prochaine décision libre. 17/17 PV, 325 PX, 5793 pc.",
-    "temps_ecoule_depuis_creation": "Du 18 Lin 07:10 au 20 Lin vers 17 h 05, environ 58 h"
+    "dernier_evenement": "EV-000101",
+    "dernier_rp": "RP-000044",
+    "action_en_attente": "Mitza sort de chez Odile Varenne, dans l'escalier de l'intendance du bastion. Soirée du 22 et journée du 23 libres ; départ du relevé le 24 Lin à 6 h, porte nord. Prochaine décision libre. 17/17 PV, 325 PX, 3786 pc.",
+    "temps_ecoule_depuis_creation": "Du 18 Lin 07:10 au 22 Lin vers 16 h 30, environ 105 h"
   },
   "pj": [
     {
@@ -104,9 +104,9 @@
           "Acolyte : Assistance, Thaumaturgie ; Lumières dansantes ; Bouclier de la foi 1/repos long",
           "Clerc 1 (Thaumaturge) : sorts mineurs flamme sacrée, lumière, résistance, stabilisation ; préparés soins, mot de guérison, rayon traçant, sanctuaire ; DD 13, attaque +5 ; armures intermédiaires et boucliers ; Religion et Arcanes +3 (Ordre)"
         ],
-        "etat": "17/17 PV, CA 14 (cuir clouté). 20 Lin 643 vers 17 h 05, sur la digue de l'écluse vers Mérival, encapuchonnée, après avoir rendu la clavette."
+        "etat": "17/17 PV, CA 14 (cuir clouté). 22 Lin 643 vers 16 h 30, bastion de Rouillegrève, engagée pour le relevé des bornes (départ 24 Lin 6 h)."
       },
-      "dernier_evenement_etat": "EV-000088"
+      "dernier_evenement_etat": "EV-000101"
     }
   ],
   "pnj": [
@@ -179,12 +179,12 @@
       "connaissances": "Connaît prénom Mitza et son engagement d’escorte, sans son passé.",
       "attitude": "Indifférent",
       "lieu_id": "L-015",
-      "interaction": "20 Lin : entend le « fantôme » (Mitza), promet de la citer comme témoin sans nom, reçoit les noms Dorel, Niles, Darsen ; préside les votes avec le conseil.",
+      "interaction": "20 Lin soir : Dorel en resserre ; prime de 10 po gardée au registre ; Mitza dit que personne ne la réclamera ; affectée à la pièce neuve.",
       "prochaine_action": {
         "date": "19 Lin 643 09:00",
         "action": "Saisir artisans si aucune nouvelle selon plan."
       },
-      "dernier_evenement_etat": "EV-000015"
+      "dernier_evenement_etat": "EV-000091"
     },
     {
       "id": "NPC-005",
@@ -207,9 +207,9 @@
     },
     {
       "id": "NPC-006",
-      "source_event": null,
+      "source_event": "EV-000094",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Varrik Lanse",
       "role": "intendant du Bourdon",
       "histoire": "Petit noble ruiné, vit du crédit; sincère sur approvisionnement, indifférent monopole",
@@ -217,11 +217,12 @@
       "connaissances": "A lu chiffres sur trafic; rumeur non vérifiée sur Étais. Ne commandite pas vol.",
       "attitude": "Indifférent",
       "lieu_id": "L-012",
-      "interaction": "aucune",
+      "interaction": "21 Lin : engage Mitza et Hugo Brac comme guides du convoi du 22 (6 po chacun).",
       "prochaine_action": {
-        "date": "18 Lin 643 14:00",
-        "action": "Dépose offre de bail et embauche guides si refus."
-      }
+        "date": "après 22 Lin 643",
+        "action": "Autres convois par la route."
+      },
+      "dernier_evenement_etat": "EV-000094"
     },
     {
       "id": "NPC-007",
@@ -234,12 +235,13 @@
       "motivation": "60 po et départ avant patrouille; refuse mourir pour pièce, négocie (15 po puis 10 si pression), se rend devant saisie crédible. Voix en chiffres.",
       "connaissances": "A démonté clavette OBJ-023 avec Niles, sait où elle est; ignore projet garnison. N'a pas vu qui l'a frappé (pris par surprise).",
       "attitude": "Hostile mais résigné",
-      "lieu_id": "L-005",
-      "interaction": "Assommé deux fois par Mitza (19 et 20 Lin), ligoté, remis aux gardes de l'écluse le 20 vers 17 h ; ignore qui est Mitza.",
+      "lieu_id": "L-003",
+      "interaction": "Remis par Olven au greffe le 20 au soir ; accuse Mitza ; transféré à la maison de justice le 21.",
       "prochaine_action": {
-        "date": "20 Lin 643 soir",
-        "action": "Conduit au greffe de Mérival par Olven ; sort décidé par le conseil."
-      }
+        "date": "27 Lin 643",
+        "action": "Jugé au conseil."
+      },
+      "dernier_evenement_etat": "EV-000093"
     },
     {
       "id": "NPC-008",
@@ -506,11 +508,12 @@
       "connaissances": "Route, tentative racontée par Bering; pas passé de Mitza.",
       "lieu_id": "L-003",
       "attitude": "indifférent",
-      "interaction": "Mitza engagée, contrat terminé et payé.",
+      "interaction": "18 Lin : contrat de Mitza ; 21 Lin : confirme sa livraison à Varrik.",
       "prochaine_action": {
         "date": "18 Lin 643 après 12:00",
         "action": "Reste à Mérival et suit compte de livraison ; réception constatée à Rouillegrève."
-      }
+      },
+      "dernier_evenement_etat": "EV-000094"
     },
     {
       "id": "NPC-023",
@@ -578,11 +581,12 @@
       "connaissances": "Témoin tentative de vol 14 Lin",
       "lieu_id": "L-009",
       "attitude": "indifférent",
-      "interaction": "Aucun échange personnel établi.",
+      "interaction": "22 Lin : premier attelage du convoi, paie les guides au bastion.",
       "prochaine_action": {
         "date": "18 Lin 643 après 16:10",
         "action": "Livraison intacte; fin du trajet."
-      }
+      },
+      "dernier_evenement_etat": "EV-000096"
     },
     {
       "id": "NPC-027",
@@ -902,11 +906,12 @@
       "connaissances": "Mécanismes selon bureau, pas origine PJ",
       "lieu_id": "L-015",
       "attitude": "indifférent",
-      "interaction": "19 Lin : croit Mitza (« rien fait ») ; rouvre la vanne au levier. 20 Lin : inspections ; le soir, reçoit la clavette et Dorel des gardes.",
+      "interaction": "20 Lin soir : ramène Dorel ; doute devant le démenti de Mitza (Tromperie réussie) ; ne nomme personne.",
       "prochaine_action": {
         "date": "18 Lin 643 11:00",
         "action": "Fin présence au bureau"
-      }
+      },
+      "dernier_evenement_etat": "EV-000089"
     },
     {
       "id": "NPC-045",
@@ -955,11 +960,210 @@
       "motivation": "Tenir son poste et la consigne du sergent ; ne quitte pas l'écluse.",
       "connaissances": "A reçu Dorel et la clavette d'une femme encapuchonnée à deux lames, sans nom ni visage.",
       "attitude": "Indifférent",
-      "lieu_id": "L-005",
+      "lieu_id": "L-009",
       "interaction": "20 Lin vers 17 h : prend Dorel en garde et reçoit la clavette.",
       "prochaine_action": {
-        "date": "20 Lin 643 17:40",
-        "action": "Remet clavette et prisonnier à Olven, signale « une femme à deux lames »."
+        "date": "21 Lin 643 14:00",
+        "action": "Rentré au bastion avec la patrouille."
+      },
+      "dernier_evenement_etat": "EV-000093"
+    },
+    {
+      "id": "NPC-048",
+      "source_event": "EV-000095",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "nom": "Hulda Corroy",
+      "role": "Tanneuse, rive basse de Mérival",
+      "histoire": "52 ans, bras épais, parle fort et court.",
+      "motivation": "Finir les harnais du Bourdon ; paiement d'avance, pas de crédit.",
+      "connaissances": "Rien de Mitza.",
+      "attitude": "Indifférente",
+      "lieu_id": "L-003",
+      "interaction": "21 Lin : propose deux masques, refusés.",
+      "prochaine_action": {
+        "date": "21 Lin 643",
+        "action": "Harnais du Bourdon."
+      }
+    },
+    {
+      "id": "NPC-049",
+      "source_event": "EV-000098",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "nom": "Ivane",
+      "role": "Apothicaire, ruelle des Fourniers, bastion",
+      "histoire": "60 ans, myope, curieuse, aimable.",
+      "motivation": "Identifier ses plantes ; paie après le travail.",
+      "connaissances": "Mitza lit l'elfique ; masque pour une cérémonie.",
+      "attitude": "Amicale",
+      "lieu_id": "L-009",
+      "interaction": "22 Lin : étiquette traduite, 1 po payée ; indique Tobie et la poudre de nacre.",
+      "prochaine_action": {
+        "date": "22 Lin 643",
+        "action": "Corrige ses tisanes."
+      }
+    },
+    {
+      "id": "NPC-050",
+      "source_event": null,
+      "source": "Dossier MJ, Q-010",
+      "statut": "prepare",
+      "nom": "Tobie Vannier",
+      "role": "Sellier civil de la garnison",
+      "histoire": "40 ans, lent, minutieux.",
+      "motivation": "Être payé moitié d'avance ; ne bâcle pas.",
+      "connaissances": "Rien de Mitza.",
+      "attitude": "Indifférent",
+      "lieu_id": "L-009",
+      "interaction": "Aucune (nommé par Ivane).",
+      "prochaine_action": {
+        "date": "23 Lin 643",
+        "action": "Finit ses selles."
+      }
+    },
+    {
+      "id": "NPC-051",
+      "source_event": "EV-000099",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "nom": "Mathis Sorel",
+      "role": "Lieutenant d'intendance, bastion de Rouillegrève",
+      "histoire": "34 ans, précis, débordé, honnête.",
+      "motivation": "Relevé neutre et signé avant la réunion de bornage du 30 Lin ; solde fixe ; ne règle rien par la force.",
+      "connaissances": "Plainte de Brumevaux (cent pas), droit du bac en jeu ; escorte de Mitza avec Brac (constat de Morvan).",
+      "attitude": "Indifférent",
+      "lieu_id": "L-009",
+      "interaction": "22 Lin : engage Mitza comme seconde auxiliaire.",
+      "prochaine_action": {
+        "date": "24 Lin 643 06:00",
+        "action": "Départ du relevé, porte nord."
+      }
+    },
+    {
+      "id": "NPC-052",
+      "source_event": "EV-000101",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "nom": "Odile Varenne",
+      "role": "Arpenteuse de la garnison",
+      "histoire": "51 ans, sèche, asthmatique, exacte, aime expliquer.",
+      "motivation": "Relevé juste ; ne signe que ce qu'elle mesure ; refuse les cadeaux.",
+      "connaissances": "Méthode des témoins ; carnet de 628 ; Mitza sait lire et compter.",
+      "attitude": "Indifférente",
+      "lieu_id": "L-009",
+      "interaction": "22 Lin 16 h : thé, méthode, trois règles.",
+      "prochaine_action": {
+        "date": "24 Lin 643 06:00",
+        "action": "Part pour le relevé."
+      }
+    },
+    {
+      "id": "NPC-053",
+      "source_event": null,
+      "source": "Dossier MJ, Q-010",
+      "statut": "prepare",
+      "nom": "Joss Tarrant",
+      "role": "Passeur du bac des Saules",
+      "histoire": "Voir dossier MJ Q-010.",
+      "motivation": "Voir dossier MJ Q-010.",
+      "connaissances": "Rien de Mitza.",
+      "attitude": "Indifférent",
+      "lieu_id": "L-026",
+      "interaction": "Aucune.",
+      "prochaine_action": {
+        "date": "25 Lin 643",
+        "action": "Voir dossier MJ Q-010."
+      }
+    },
+    {
+      "id": "NPC-054",
+      "source_event": null,
+      "source": "Dossier MJ, Q-010",
+      "statut": "prepare",
+      "nom": "Gaut",
+      "role": "Aide de Joss",
+      "histoire": "Voir dossier MJ Q-010.",
+      "motivation": "Voir dossier MJ Q-010.",
+      "connaissances": "Rien de Mitza.",
+      "attitude": "Indifférent",
+      "lieu_id": "L-026",
+      "interaction": "Aucune.",
+      "prochaine_action": {
+        "date": "25 Lin 643",
+        "action": "Voir dossier MJ Q-010."
+      }
+    },
+    {
+      "id": "NPC-055",
+      "source_event": null,
+      "source": "Dossier MJ, Q-010",
+      "statut": "prepare",
+      "nom": "Pierrot",
+      "role": "Aide de Joss",
+      "histoire": "Voir dossier MJ Q-010.",
+      "motivation": "Voir dossier MJ Q-010.",
+      "connaissances": "Rien de Mitza.",
+      "attitude": "Indifférent",
+      "lieu_id": "L-026",
+      "interaction": "Aucune.",
+      "prochaine_action": {
+        "date": "25 Lin 643",
+        "action": "Voir dossier MJ Q-010."
+      }
+    },
+    {
+      "id": "NPC-056",
+      "source_event": null,
+      "source": "Dossier MJ, Q-010",
+      "statut": "prepare",
+      "nom": "Ilan Mérac",
+      "role": "Arpenteur de Brumevaux",
+      "histoire": "Voir dossier MJ Q-010.",
+      "motivation": "Voir dossier MJ Q-010.",
+      "connaissances": "Rien de Mitza.",
+      "attitude": "Indifférent",
+      "lieu_id": "L-026",
+      "interaction": "Aucune.",
+      "prochaine_action": {
+        "date": "25 Lin 643",
+        "action": "Voir dossier MJ Q-010."
+      }
+    },
+    {
+      "id": "NPC-057",
+      "source_event": "EV-000094",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "nom": "Hugo Brac",
+      "role": "Ancien milicien, guide puis auxiliaire",
+      "histoire": "35 ans environ, moustache grise, lance, vieille chemise de mailles ; profil Fantassin.",
+      "motivation": "Gagner sa vie ; bière correcte.",
+      "connaissances": "A escorté le convoi du 22 avec Mitza.",
+      "attitude": "Indifférent",
+      "lieu_id": "L-009",
+      "interaction": "21–22 Lin : convoi du Bourdon en tête ; engagé pour le relevé.",
+      "prochaine_action": {
+        "date": "24 Lin 643 06:00",
+        "action": "Départ du relevé."
+      }
+    },
+    {
+      "id": "NPC-058",
+      "source_event": "EV-000094",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "nom": "Aubin Fol",
+      "role": "Marchand de sel de Hautes-Tresses",
+      "histoire": "Petit homme rougeaud.",
+      "motivation": "Récupérer son tonneau et 3 po.",
+      "connaissances": "Volé au relais le 20 au soir par quatre, dont une femme qui voulait son cheval.",
+      "attitude": "Indifférent",
+      "lieu_id": "L-003",
+      "interaction": "21 Lin : plainte au Bourdon et au greffe.",
+      "prochaine_action": {
+        "date": "27 Lin 643",
+        "action": "Attend le conseil."
       }
     }
   ],
@@ -1229,6 +1433,30 @@
       "statut": "visite",
       "nom": "Moulin Bréhal",
       "description": "Moulin de pierre abandonné 1,5 km en amont de la ferme Bréhal ; RDC à meule, étage au plancher pourri côté sud, roue à aubes à l'ouest, brèche à l'est, clairière de 30 m. Armes de Tess reprises par elle ; armes de Dorel et Niles laissées sur place."
+    },
+    {
+      "id": "L-024",
+      "source_event": "EV-000094",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "visite",
+      "nom": "Comptoir du Bourdon",
+      "description": "Entrepôt et cour de chargement sur le quai de Mérival, à 200 pas du pont ; Varrik Lanse et Garen Fersaule."
+    },
+    {
+      "id": "L-025",
+      "source_event": "EV-000099",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Route caravanière nord",
+      "description": "Route de 20 km du bastion de Rouillegrève au Gué des Saules, jalonnée de six bornes (B1 à B6)."
+    },
+    {
+      "id": "L-026",
+      "source_event": "EV-000099",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Gué des Saules",
+      "description": "Gué et bac sur la Saulaie, ruisseau-frontière avec Brumevaux ; auberge du gué ; borne B6 contestée."
     }
   ],
   "connexions": [
@@ -1811,16 +2039,16 @@
       "statut": "porte",
       "nom": "Rations",
       "description": "Une journée de nourriture par unité.",
-      "quantite": 5,
+      "quantite": 4,
       "unite": "unité",
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
       "lieu_id": "L-020",
-      "valeur": 50,
+      "valeur": 40,
       "poids_kg": 1.0,
       "emplacement": "Sac",
-      "dernier_evenement_etat": "EV-000031"
+      "dernier_evenement_etat": "EV-000095"
     },
     {
       "id": "OBJ-022",
@@ -1844,18 +2072,18 @@
       "id": "OBJ-023",
       "source_event": "EV-000088",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "restitue",
+      "statut": "en_place",
       "nom": "Clavette d’engrenage",
-      "description": "Bronze en U, 32 cm ; remise par Mitza au garde Corwin le 20 Lin vers 17 h ; remise en place prévue par Olven.",
+      "description": "Bronze en U, 32 cm ; reposée par Olven ; vanne B réparée (affiche du 21 Lin).",
       "quantite": 1,
       "unite": "unité",
       "proprietaire": "Chambre des Rives",
       "lieu_id": "L-005",
-      "porteur_id": "NPC-047",
+      "porteur_id": null,
       "valeur": 1200,
       "poids_kg": 2,
       "provenance": "Démontée le 17 Lin, sac de Dorel dans atelier",
-      "dernier_evenement_etat": "EV-000088"
+      "dernier_evenement_etat": "EV-000093"
     },
     {
       "id": "OBJ-024",
@@ -3231,6 +3459,74 @@
       "valeur": 4500,
       "poids_kg": 6.5,
       "emplacement": "Sur soi"
+    },
+    {
+      "id": "OBJ-141",
+      "source_event": "EV-000094",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Copie du contrat du Bourdon (convoi du 22 Lin)",
+      "description": "Contrat de guide, 6 po à la remise ; rempli et payé.",
+      "quantite": 1,
+      "unite": "feuille",
+      "provenance": "Varrik Lanse",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-009",
+      "valeur": 0,
+      "poids_kg": 0,
+      "emplacement": "Sac"
+    },
+    {
+      "id": "OBJ-142",
+      "source_event": "EV-000101",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "detenu",
+      "nom": "Carnet de relevé de 628 d'Odile",
+      "description": "Carnet de cuir d'Odile Varenne, relevé de 628 : distances et repères des bornes.",
+      "quantite": 1,
+      "unite": "carnet",
+      "provenance": "Garnison",
+      "proprietaire": "NPC-052",
+      "porteur_id": "NPC-052",
+      "lieu_id": "L-009",
+      "valeur": 0,
+      "poids_kg": 0.3,
+      "emplacement": "Chambre d'Odile"
+    },
+    {
+      "id": "OBJ-143",
+      "source_event": "EV-000100",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Arc court",
+      "description": "Frêne huilé. Arme courante à distance, 1d6 perforants, Deux mains, Munitions 24/96 m, botte Ouverture.",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Armurerie de la garnison, 25 po",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-009",
+      "valeur": 2500,
+      "poids_kg": 1.0,
+      "emplacement": "Sur soi"
+    },
+    {
+      "id": "OBJ-144",
+      "source_event": "EV-000100",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Flèches",
+      "description": "Empennées de gris ; sans carquois.",
+      "quantite": 20,
+      "unite": "flèche",
+      "provenance": "Armurerie de la garnison, 1 po",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-009",
+      "valeur": 100,
+      "poids_kg": 0.5,
+      "emplacement": "Sac"
     }
   ],
   "lots": [
@@ -3682,15 +3978,15 @@
       "source": "CREATION/ (consolidation de départ)",
       "statut": "actif",
       "nom": "Bourse Mitza, cuivre équivalent",
-      "solde_pc": 5793,
+      "solde_pc": 3786,
       "proprietaire": "PJ-001",
       "detail": {
-        "po": 57,
-        "pa": 9,
-        "pc": 3
+        "po": 37,
+        "pa": 8,
+        "pc": 6
       },
-      "calcul": "4286 + 400 (bourses) + 6050 (vente Nera) − 4500 (cuir clouté) + 500 (ancien cuir) − 53 (lit + soupe) − 30 − 30 (deux repas) + 1670 (bourses Dorel et Tess) − 2500 (dons Tess 18 po, Niles 7 po) = 5793 pc",
-      "dernier_evenement_etat": "EV-000088"
+      "calcul": "5793 − 1 (pomme) − 53 (lit + soupe 20 Lin) − 3 (petit déjeuner 21 Lin) − 50 (lit 21 Lin) + 600 (Bourdon) + 100 (Ivane) − 2600 (arc et flèches) = 3786 pc",
+      "dernier_evenement_etat": "EV-000101"
     }
   ],
   "canon": [
@@ -4386,6 +4682,116 @@
       "description": "Mitza a remis la clavette au garde Corwin à l'écluse sans donner son nom ; la prime n'a pas été perçue.",
       "visibilite": "public",
       "rp_id": "RP-000034"
+    },
+    {
+      "id": "CAN-057",
+      "source_event": "EV-000089",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Olven doute",
+      "type": "revelation",
+      "description": "Dorel accuse Mitza devant le greffe ; elle nie et Olven ne l'accuse pas.",
+      "visibilite": "public",
+      "rp_id": "RP-000035"
+    },
+    {
+      "id": "CAN-058",
+      "source_event": "EV-000090",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Dorel en resserre, prime au registre",
+      "type": "revelation",
+      "description": "Fraude de Dorel chiffrée ; prime gardée au registre pour qui prouvera.",
+      "visibilite": "public",
+      "rp_id": "RP-000036"
+    },
+    {
+      "id": "CAN-059",
+      "source_event": "EV-000091",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Personne ne réclamera la prime",
+      "type": "promesse",
+      "description": "Mitza dit que personne ne prendra la prime ; Sercan l'affecte à la pièce neuve.",
+      "visibilite": "public",
+      "rp_id": "RP-000037"
+    },
+    {
+      "id": "CAN-060",
+      "source_event": "EV-000093",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Dorel jugé le 27 Lin",
+      "type": "revelation",
+      "description": "Avis clos, Dorel à la maison de justice, jugé le 27 ; vanne B réparée.",
+      "visibilite": "public",
+      "rp_id": "RP-000038"
+    },
+    {
+      "id": "CAN-061",
+      "source_event": "EV-000094",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Contrat du Bourdon",
+      "type": "promesse",
+      "description": "Convoi vers le bastion, 6 po à la remise.",
+      "visibilite": "public",
+      "rp_id": "RP-000039"
+    },
+    {
+      "id": "CAN-062",
+      "source_event": "EV-000096",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Convoi livré",
+      "type": "objet",
+      "description": "Relais vide ; livraison au bastion, 6 po payées.",
+      "visibilite": "public",
+      "rp_id": "RP-000040"
+    },
+    {
+      "id": "CAN-063",
+      "source_event": "EV-000097",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Relevé des bornes de la route nord",
+      "type": "legende",
+      "description": "Auxiliaires engagés 5 jours à 2 po ; rumeur de la borne du gué déplacée de cent pas.",
+      "visibilite": "public",
+      "rp_id": "RP-000041"
+    },
+    {
+      "id": "CAN-064",
+      "source_event": "EV-000098",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Étiquette de l'herbier",
+      "type": "revelation",
+      "description": "Brume-des-saules en infusion ; argent-de-rive en cataplasme seulement.",
+      "visibilite": "public",
+      "rp_id": "RP-000042"
+    },
+    {
+      "id": "CAN-065",
+      "source_event": "EV-000099",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Engagement auprès de Sorel",
+      "type": "promesse",
+      "description": "Mitza inscrite au rôle ; départ 24 Lin 6 h ; réunion de bornage le 30.",
+      "visibilite": "public",
+      "rp_id": "RP-000043"
+    },
+    {
+      "id": "CAN-066",
+      "source_event": "EV-000101",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Les témoins sous les bornes",
+      "type": "revelation",
+      "description": "Trois témoins de tuile cassée sous chaque borne bien posée.",
+      "visibilite": "public",
+      "rp_id": "RP-000044"
     }
   ],
   "quetes": [
@@ -4411,7 +4817,7 @@
       "statut": "resolue",
       "titre": "La Deuxième Main",
       "objectif": "Rétablir écoulement ou éclaircir interruption, choisir à qui transmettre preuves.",
-      "prochaine_etape": "Clavette rendue (via Corwin) ; Dorel prisonnier ; Tess et Niles libres. Prime de 10 po non réclamée : Mitza peut se présenter au greffe, au jugement de Sercan.",
+      "prochaine_etape": "Résolue. Dorel jugé au conseil du 27 Lin ; prime de 10 po affectée à la pièce neuve (Mitza a dit que personne ne la réclamerait).",
       "canon_ids": [
         "CAN-102",
         "CAN-104",
@@ -4536,14 +4942,47 @@
         "DEP-005"
       ],
       "visible": true
+    },
+    {
+      "id": "Q-009",
+      "source_event": "EV-000094",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "terminee",
+      "titre": "Convoi du Bourdon du 22 Lin",
+      "objectif": "Escorter trois chariots jusqu'au bastion.",
+      "prochaine_etape": "Livré et payé 6 po. Bande de la Chaux-Rousse toujours active (relais, carrière au nord) ; aucun engagement.",
+      "canon_ids": [
+        "CAN-061",
+        "CAN-062"
+      ],
+      "dependance_ids": [],
+      "visible": true
+    },
+    {
+      "id": "Q-010",
+      "source_event": "EV-000099",
+      "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
+      "statut": "acceptee",
+      "titre": "Relevé des bornes de la route nord",
+      "objectif": "Accompagner et protéger l'arpenteuse Odile Varenne cinq jours ; ne prendre parti pour personne.",
+      "prochaine_etape": "Départ 24 Lin 6 h, porte nord ; paie 10 po au retour sur rapport d'Odile.",
+      "canon_ids": [
+        "CAN-063",
+        "CAN-065",
+        "CAN-066"
+      ],
+      "dependance_ids": [
+        "DEP-006"
+      ],
+      "visible": true
     }
   ],
   "dependances": [
     {
       "id": "DEP-001",
-      "source_event": "EV-000088",
+      "source_event": "EV-000093",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "en_cours",
+      "statut": "accomplie",
       "nom": "Réparer axe",
       "condition": "Insérer clavette OBJ-023 vanne B à l’arrêt; ouvrir progressivement",
       "cible": "Réparation durable B",
@@ -4559,7 +4998,7 @@
         "CAN-104",
         "CAN-102"
       ],
-      "prochaine_etape": "Clavette remise à Corwin ; remise en place par Olven prévue le 20 au soir (hors champ)."
+      "prochaine_etape": "Clavette reposée par Olven ; affiche « Vanne B réparée. Inspections ordinaires reprises. » (21 Lin)."
     },
     {
       "id": "DEP-003",
@@ -4649,6 +5088,27 @@
         "CAN-032"
       ],
       "prochaine_etape": "Coffre ouvert, dernière disposition connue au RDC; récupérer ou laisser selon choix PJ."
+    },
+    {
+      "id": "DEP-006",
+      "source_event": null,
+      "source": "Dossier MJ, Q-010",
+      "statut": "prepare",
+      "nom": "Borne B6 replacée",
+      "condition": "Prouver le déplacement de B6 (témoins absents sous la borne actuelle, anciens témoins 75 m au sud) et la faire replacer par l'arpenteuse",
+      "cible": "Relevé juste de B6",
+      "mode": "autre",
+      "requis_objets": null,
+      "objet_ids": [
+        "OBJ-142"
+      ],
+      "quete_ids": [
+        "Q-010"
+      ],
+      "canon_ids": [
+        "CAN-066"
+      ],
+      "prochaine_etape": "Atteindre le Gué des Saules le 25 Lin."
     }
   ],
   "relations": [

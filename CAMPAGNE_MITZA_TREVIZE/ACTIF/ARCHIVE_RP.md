@@ -289,3 +289,90 @@ Tu comptes les pièces dans ta paume. **Dix-huit pièces d'or** dans la main de 
 Tu sors la clavette de ton sac et tu la poses dans les mains de Corwin. Le bronze est froid, et plus lourd qu'il ne s'y attendait.
 
 — Hé ! — crie-t-il dans ton dos. — Ton nom ! Pour la prime, il faut passer au greffe ! Dix pièces d'or, ma belle, on ne crache pas dessus !
+
+## RP-000035 — Olven doute, devant la Chancellerie
+
+« Tiens, la voilà. » Il parle assez fort pour que ça résonne sur la place. « C'est elle, maître Olven. Elle nous est tombée dessus au moulin, deux lames, sans un mot. Et les deux autres, elle les a laissés filer, hein ? Avec de l'argent, en plus ! »
+
+« Je vous ai croisée sur la digue tout à l'heure. » Sa voix est calme, celle d'un homme qui ne fait que constater. « Les gardes m'ont dit qu'une personne encapuchonnée avait ramené cet homme et la clavette. C'est vous ? »
+
+— Je ne sais pas de quoi vous parlez...et il est tard.
+
+« Il y a du monde qui porte une capuche, le soir, sur cette digue », finit-il par dire, plus pour lui-même que pour toi. « Bonne soirée. »
+
+« Ce que tu dis, tu le diras au greffier », coupe Olven sans se retourner.
+
+## RP-000036 — Sous la fenêtre du greffe
+
+« …neuf pièces d'or de suif et de cordages, Dorel. Neuf. Les quatre de ton dernier mois, je les ai retenues, et tu le sais… »
+
+« …la resserre du bas pour cette nuit. Les échevins de garde t'entendront demain matin. »
+
+« …non, je ne peux pas vous dire qui. Une capuche, deux lames. Je ne jurerai pas ce que je n'ai pas vu. »
+
+« Dix pièces d'or étaient promises pour cette clavette. Personne n'est venu les réclamer… Elles restent au registre pour qui prouvera l'avoir rendue. »
+
+« Notre fantôme, peut-être. »
+
+## RP-000037 — Sercan et le fantôme
+
+« Encore vous. » Il glisse ses clés dans sa poche. « La journée a été chargée en fantômes. »
+
+« Si vous en croisez un, dites-lui que dix pièces d'or l'attendent au registre. Je ne paie pas les histoires. Je paie ce qui est prouvé. Qu'il vienne au guichet à sept heures et quart, avec un des gardes de l'écluse qui pourra dire : c'est lui. » Il remonte son col. « Bonne nuit. »
+
+— Vous qui êtes sous le regard de la Lune..sachez que personne ne viendra prendre ses pièces d'or.
+
+« Alors elles iront à la pièce neuve. » Il hoche la tête une fois. « Les comptes s'en porteront mieux. »
+
+## RP-000038 — Le tableau de la Chancellerie, 21 Lin
+
+*« Clos le 20 Lin au soir. Clavette restituée. D. Mainsèches détenu. »*
+
+*« Le Bourdon engage deux guides armés pour ses convois Mérival – Rouillegrève. Départ le 22 Lin à l'aube. Gages selon expérience. S'adresser à maître Varrik Lanse, comptoir du Bourdon, dès 8 h. »*
+
+*« D. Mainsèches, ancien contremaître, détenu à la maison de justice. Jugé à la séance du 27 Lin. »*
+
+*« Vanne B réparée. Inspections ordinaires reprises. »*
+
+## RP-000039 — L'offre de Varrik
+
+« Varrik Lanse, intendant du Bourdon. Vous venez pour l'affiche, je présume. » Il pose sa plume. « Mes conditions sont simples. Trois chariots, départ demain à six heures de cette cour, livraison au bastion de Rouillegrève. Six pièces d'or à la remise, nourriture comprise, pas de retour. Vous protégez les chariots, rien d'autre : pas de chasse aux brigands hors de la route. Qui quitte le convoi ne touche rien. » Il attend une seconde. « Vous avez entendu maître Fol. La route n'est plus aussi sûre que le 18. »
+
+## RP-000040 — Le relais vide et la livraison
+
+En approchant, tu vois les restes d'un feu derrière le mur, des cendres froides et grises. Autour traînent des douelles de tonneau brisées, et des arêtes de poisson salé que les mouches ont trouvées avant toi.
+
+— Les loups sont des enfants de la lune...eux non.
+
+« Six pour vous, et six pour toi, le grand. Comme c'est écrit. »
+
+## RP-000041 — Le tableau du bastion
+
+*« La garnison engage deux auxiliaires pour accompagner l'arpenteur de la garnison dans le relevé des bornes caravanières de la route nord. Cinq jours, départ le 24 Lin. Deux pièces d'or par jour, vivres fournis. Se présenter au lieutenant Sorel, à l'intendance, avant le 23 au soir. »*
+
+« …et ceux d'en face jurent que la borne du gué a été déplacée de cent pas. Cent pas, tu te rends compte ? Sur toute la longueur, ça fait des champs entiers.
+— Ça fait surtout des péages », répond l'autre, la bouche pleine.
+
+## RP-000042 — L'herbier d'Ivane
+
+*« Brume-des-saules : en infusion, abat la fièvre des marais. Argent-de-rive : en cataplasme seulement. Jamais en boisson. »*
+
+« Jamais en boisson… » Elle soupire. « Il y a deux ans, j'en ai vendu en tisane à un sergent qui toussait. Il a été malade trois jours. Je croyais que c'était la toux. »
+
+## RP-000043 — Le lieutenant Sorel
+
+« Six bornes sur vingt kilomètres, jusqu'au Gué des Saules. Les gens de Brumevaux, de l'autre côté du ruisseau, prétendent que la dernière a été déplacée de cent pas. Le droit du bac en dépend, donc de l'argent, donc de la mauvaise humeur. Réunion de bornage le 30. D'ici là, je veux un relevé que personne ne pourra contester. »
+
+« Vous ne prenez parti pour personne : ni pour nous, ni pour Brumevaux, ni pour le passeur. »
+
+« Le vieux poste de signaux, là-haut, a été bâti en six cent deux justement à cause d'une querelle de bornes. »
+
+« Rôle des auxiliaires. Vous signez ici. Cinq jours, deux pièces d'or par jour, payées au retour sur le rapport de maîtresse Varenne. Le 24, six heures, porte nord. Ne soyez pas en retard : l'arpenteuse ne l'est jamais. »
+
+## RP-000044 — Odile Varenne et les témoins
+
+« Et sous chaque borne bien posée, on enterre trois témoins. » Elle te montre du bout des doigts un geste de cassure. « Une tuile cassée en trois. Les morceaux se raccordent. Une borne qu'on déplace sans les témoins… c'est une borne qui ment. »
+
+« Trois règles. On marche à mon pas, et mon pas n'est pas rapide. »
+
+« Et là-bas, on n'accepte rien de personne. Ni un verre, ni un service, ni un cadeau. Un relevé, ça doit sentir le propre. »

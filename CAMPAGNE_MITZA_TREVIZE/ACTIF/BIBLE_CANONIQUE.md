@@ -231,3 +231,43 @@ RP-000033 : « Un coup sec, et les liens de Tess tombent. Puis ceux de Niles. Do
 ## CAN-056 — Clavette rendue
 Le 20 Lin vers 17 h, Mitza a remis Dorel et la clavette au garde Corwin, à l'écluse, et est repartie sans donner son nom. La prime de 10 po n'a pas été perçue.
 RP-000034 : « Tu sors la clavette de ton sac et tu la poses dans les mains de Corwin. »
+
+## CAN-057 — Olven doute
+Le 20 Lin vers 19 h 25, Dorel, ramené par Olven, accuse Mitza devant le greffe ; elle nie et Olven, sans certitude, ne l'accuse pas.
+RP-000035 : « Il y a du monde qui porte une capuche, le soir, sur cette digue »
+
+## CAN-058 — Dorel en resserre, prime au registre
+Sercan oppose à Dorel neuf pièces d'or de fraude et quatre de gages retenus ; Dorel passe la nuit en resserre ; les dix pièces de l'avis restent au registre pour qui prouvera avoir rendu la clavette.
+RP-000036 : « Elles restent au registre pour qui prouvera l'avoir rendue. »
+
+## CAN-059 — Personne ne réclamera la prime
+Sercan dit au fantôme que la prime l'attend contre la parole d'un garde de l'écluse ; Mitza répond que personne ne viendra la prendre ; Sercan l'affecte à la pièce neuve.
+RP-000037 : « Alors elles iront à la pièce neuve. »
+
+## CAN-060 — Dorel jugé le 27 Lin
+L'avis du greffe est clos ; Dorel est détenu à la maison de justice et sera jugé à la séance du 27 Lin ; la vanne B est réparée.
+RP-000038 : « Jugé à la séance du 27 Lin. »
+
+## CAN-061 — Contrat du Bourdon
+Varrik engage Mitza pour trois chariots vers Rouillegrève, six pièces d'or à la remise, sans poursuite hors de la route.
+RP-000039 : « Six pièces d'or à la remise, nourriture comprise, pas de retour. »
+
+## CAN-062 — Convoi livré
+Le 22 Lin, le relais est vide (restes du poisson volé à Aubin Fol) ; le convoi arrive au bastion vers 10 h et Bering paie six pièces d'or à chaque guide.
+RP-000040 : « Six pour vous, et six pour toi, le grand. »
+
+## CAN-063 — Relevé des bornes de la route nord
+La garnison engage deux auxiliaires pour le relevé des bornes de la route nord, cinq jours à deux pièces d'or par jour ; des soldats disent que la borne du gué aurait été déplacée de cent pas.
+RP-000041 : « Deux pièces d'or par jour, vivres fournis. »
+
+## CAN-064 — Étiquette de l'herbier
+Mitza a lu pour Ivane l'étiquette elfique d'un herbier : la brume-des-saules en infusion contre la fièvre, l'argent-de-rive en cataplasme seulement.
+RP-000042 : « Argent-de-rive : en cataplasme seulement. Jamais en boisson. »
+
+## CAN-065 — Engagement auprès de Sorel
+Mitza est inscrite au rôle des auxiliaires : départ le 24 Lin à 6 h, porte nord ; le litige porte sur la dernière borne avant le Gué des Saules, que Brumevaux dit déplacée ; réunion de bornage le 30.
+RP-000043 : « Le 24, six heures, porte nord. »
+
+## CAN-066 — Les témoins sous les bornes
+Selon Odile Varenne, chaque borne bien posée a trois témoins enterrés dessous, une tuile cassée en trois ; elle interdit d'accepter quoi que ce soit sur place.
+RP-000044 : « Une tuile cassée en trois. Les morceaux se raccordent. »

@@ -45,6 +45,7 @@ Achat de 27 points (0 + 9 + 7 + 2 + 9 + 0). Acolyte ne permet pas de renforcer l
 |---|---|---|---|
 | Cimeterre | Coup double | 1d6 tranchants | +4 |
 | Épée courte | Ouverture | 1d6 perforants | +4 |
+| Arc court (sans botte tant que l'épée courte la garde) | — | 1d6 perforants, 24/96 m, deux mains | +4 |
 
 Attaque sournoise — une fois par tour, +1d6 sur une touche avec une arme à distance ou de finesse, avec Avantage ou si un allié non neutralisé est à 1,50 m ou moins de la cible et que tu n’as pas le Désavantage. En solitaire, surprendre sa cible depuis une cachette peut donc faire toute la différence.
 
@@ -69,7 +70,7 @@ Action bonus, portée 18 m. Une créature au choix, y compris toi, gagne +2 à l
 
 ### Effets personnels · [Inventaire détaillé](Inventaire.md)
 
-Roublarde, option B. Sur 100 po, cimeterre (25) et épée courte (10), armure de cuir (10), outils de voleur (25). Reste 30 po. Acolyte, option A. Matériel de calligraphe, livre de prières, symbole sacré, dix feuilles de parchemin dont une portant une prière lunaire, robe et 8 po. Achat du paquetage de cambrioleur pour 16 po. **Solde de création : 22 po. Solde actuel : 57 po, 9 pa, 3 pc.**
+Roublarde, option B. Sur 100 po, cimeterre (25) et épée courte (10), armure de cuir (10), outils de voleur (25). Reste 30 po. Acolyte, option A. Matériel de calligraphe, livre de prières, symbole sacré, dix feuilles de parchemin dont une portant une prière lunaire, robe et 8 po. Achat du paquetage de cambrioleur pour 16 po. **Solde de création : 22 po. Solde actuel : 37 po, 8 pa, 6 pc.**
 
 Dans le paquetage, sac à dos, billes, boîte à amadou, dix bougies, cloche, corde, sept flasques d’huile, lanterne à capote, outre, pied-de-biche et cinq jours de rations. Phosphore et prière à portée de main. Charge initiale d’environ 36,72 kg sur 60 kg. Charge actuelle exacte à vérifier : corde déployée, coffre et contenus déposés au RDC lors du dernier état attesté; monnaie et acquisitions détaillées dans Inventaire.md.
 
@@ -82,4 +83,4 @@ Cette œuvre inclut du matériel issu du System Reference Document 5.2.1 (« SRD
 
 ## État au point de reprise
 
-Niveau 2 (Roublarde 1 / Clerc 1), 325/900 PX, 17/17 PV, CA 14 (cuir clouté), DV 2/2, Bouclier de la foi 1/1, emplacements 2/2. Repos long pris la nuit du 19 au 20 Lin au Broc Fendu. 20 Lin 643 vers 17 h 05, sur la digue de l'écluse vers Mérival, encapuchonnée : elle vient de remettre Dorel et la clavette au garde Corwin sans donner son nom. Prochaine décision libre.
+Niveau 2 (Roublarde 1 / Clerc 1), 325/900 PX, 17/17 PV, CA 14 (cuir clouté), DV 2/2, Bouclier de la foi 1/1, emplacements 2/2. Dernier repos long : nuit du 21 au 22 Lin au Broc Fendu. Arc court et 20 flèches achetés (+4, 1d6+2). 22 Lin 643 vers 16 h 30, au bastion de Rouillegrève, dans l'escalier de l'intendance en sortant de chez l'arpenteuse Odile Varenne. Engagée au rôle des auxiliaires du lieutenant Sorel pour le relevé des bornes de la route nord : départ le 24 Lin à 6 h, porte nord, 2 po par jour payées au retour. Soirée du 22 et journée du 23 libres. Prochaine décision libre.

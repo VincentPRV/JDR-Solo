@@ -1,6 +1,6 @@
 # Mitza Trevize · Inventaire actif
 
-**57 po, 9 pa, 3 pc · capacité 60 kg · charge initiale 36,72 kg (charge actuelle exacte non calculable, cf. emplacement et poids non fixés)**
+**37 po, 8 pa, 6 pc · capacité 60 kg · charge initiale 36,72 kg (charge actuelle exacte non calculable, cf. emplacement et poids non fixés)**
 
 ## Prière de la garde
 
@@ -34,7 +34,7 @@ Les prix indiqués sont les tarifs unitaires du SRD en pièces de cuivre, hors r
 | OBJ-018 | Lanterne à capote | 1 | 1 | 500 | Extérieur du sac | Éteinte et vide. |
 | OBJ-019 | Outre | 1 | 2,5 | 20 | Ceinture | Pleine au départ, 2 litres d’eau. |
 | OBJ-020 | Pied-de-biche | 1 | 2,5 | 200 | Extérieur du sac | En fer. |
-| OBJ-021 | Rations | 5 | 1 | 50 | Sac | Une journée de nourriture par unité. |
+| OBJ-021 | Rations | 4 | 1 | 50 | Sac | Une journée de nourriture par unité. Une mangée le 21 Lin à midi. |
 | OBJ-022 | Phosphore | 1 | — | — | Manche | Petite quantité pour Lumières dansantes, non consommée. Aucun prix distinct indiqué dans le SRD. |
 
 ## Comptes
@@ -57,6 +57,9 @@ Référence des valeurs et des poids — SRD 5.2.1, équipement. Attribution com
 | OBJ-127 | Carnet de signaux (629–630) | 1 | Sur Mitza ; lu |
 | OBJ-129 | Broche de bronze au corbeau | 1 | Sur Mitza ; aucun effet testé |
 | OBJ-140 | Armure de cuir clouté | 1 | Sur soi ; achetée 45 po à Nera le 19 Lin ; CA 12 + Dex (14), 6,5 kg |
+| OBJ-141 | Copie du contrat du Bourdon (convoi du 22 Lin) | 1 | Sac ; rempli et payé 6 po |
+| OBJ-143 | Arc court | 1 | Sur soi ; acheté 25 po à l'armurerie de la garnison le 22 Lin ; 1d6 perforants, 24/96 m, deux mains, botte Ouverture ; +4, 1d6+2 ; 1 kg |
+| OBJ-144 | Flèches | 20 | Sac, sans carquois ; achetées 1 po le 22 Lin ; 0,5 kg |
 
 Coffret de bois de l'armoire laissé vide sur place. Butin des deux hommes de l'écluse (LOT-037, LOT-038) : pris le 19 Lin, 4 po crédités, le reste revendu 60 po 5 pa à Nera Voutefine. Clavette OBJ-023 reprise à Dorel le 20 Lin et remise au garde Corwin à l'écluse. Bourses de Dorel (14 po 7 pa) et de Tess (2 po) créditées ; 25 po donnés à Tess (18) et Niles (7). Armes des Étais laissées au moulin. Aucun autre objet perdu, vendu ou consommé d'après les faits consignés.
 
@@ -67,3 +70,5 @@ Coffret de bois de l'armoire laissé vide sur place. Butin des deux hommes de l'
 Depuis la sauvegarde 2 : − 5 pa couchage au Dernier Feu − 3 pa petit-déjeuner + 1 po 5 pa vente de l'étui = **42 po 8 pa 6 pc** (4286 pc).
 
 Depuis la sauvegarde 3 : 4286 + 400 (bourses de l'écluse) + 6050 (vente à Nera) − 4500 (cuir clouté) + 500 (ancien cuir) − 53 (lit et soupe) − 60 (deux repas) + 1670 (bourses de Dorel et Tess) − 2500 (dons à Tess et Niles) = **57 po 9 pa 3 pc** (5793 pc).
+
+Depuis la sauvegarde 4 : 5793 − 1 (pomme) − 53 (lit et soupe du 20) − 3 (petit déjeuner du 21) − 50 (lit du 21) + 600 (paie du Bourdon) + 100 (herbier d'Ivane) − 2600 (arc court et 20 flèches) = **37 po 8 pa 6 pc** (3786 pc).
