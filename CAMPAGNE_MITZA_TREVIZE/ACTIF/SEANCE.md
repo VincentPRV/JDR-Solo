@@ -22,3 +22,5 @@ _(vide : consolidé dans la sauvegarde 7)_
 - [29 Lin, 19 h 45] SCÈNE : Mitza quitte Mérival de nuit vers la carrière de la Chaux-Rousse, par le bois qui la borde, pour trouver les brigands.
 - [29 Lin, 21 h 30 – 22 h 15, Bois des Chaufourniers] SCÈNE : Survie DD 10, dé 14 + 3 = 17, réussite. Mitza atteint le bord du front de taille au-dessus de la loge de la carrière de la Chaux-Rousse (L-028), sans être repérée. Elle perçoit la loge, l'odeur de fumée, et entend quelqu'un tousser vers la bouche de la carrière.
 - [29 Lin, vers 22 h 25, bord du front] SCÈNE : Perception (ouïe) DD 13, résultat 20, réussite. Par le conduit de cheminée, Mitza compte trois dormeurs dans la loge. Une quatrième personne veille, assise à l'entrée de la carrière.
+- [28 Lin, 13 h, cantine du bastion] CORRECTION (fait raconté mais omis du journal) : sur l'affiche de prime de Merce, quelqu'un avait griffonné au charbon « 4 dont 1 femme ».
+- [29 Lin, 22 h 35, bord du front] SCÈNE : Mitza cherche un cinquième membre de la bande. Elle ne voit ni autre abri ni autre feu.
