@@ -32,3 +32,4 @@ _(vide : consolidé dans la sauvegarde 4)_
 - [22 Lin 643, vers 8 h, relais L-019] JET ANNONCÉ : Mitza examine les lieux. Sans jet : carrière de la Chaux-Rousse visible au nord. Sagesse (Survie) +3, DD 10, pour lire les traces. En attente du dé.
 - [22 Lin 643, vers 8 h, relais] JET : Survie simulée, d20 = 3, +3, total 6 contre DD 10.
 - [22 Lin 643, vers 8 h 05, relais] RÉSULTAT : échec. Traces mêlées, au moins trois personnes, vers le nord (carrière), âge incertain. Le convoi repart.
+- [22 Lin 643, 8 h 05 → 10 h, relais → bastion de Rouillegrève] SCÈNE / ARGENT / PROMESSE TENUE : Mitza à Bering : « Les loups sont des enfants de la lune...eux non. » Le convoi repart sans incident. Vers 10 h, livraison au bastion, constat signé par le sergent Morvan. Bering verse 6 po à Mitza (contrat du Bourdon rempli). Solde 5686 + 600 = 6286 pc (62 po 8 pa 6 pc). Aucun PX (aucune opposition). Les charretiers repartent à vide vers Mérival à 13 h ; Hugo reste au bastion.
