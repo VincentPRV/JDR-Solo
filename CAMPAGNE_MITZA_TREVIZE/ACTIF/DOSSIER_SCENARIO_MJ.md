@@ -392,3 +392,11 @@ Mitza leur dit « Parle », sans question précise. Chacun dit ce qu'il veut, se
 - **Nella**, mâchoire serrée : elle voulait le cheval du marchand pour le revendre à Brumevaux, et elle n'a rien d'autre à dire. Elle demande qu'on lui retire la flèche. C'est vrai.
 - **Rime**, si on lui ôte le bâillon : son frère Tiel, 12 ans, vit chez une tante à Hautes-Tresses ; elle lui porte du grain ; elle n'a jamais tiré sur personne. Elle pleure. C'est vrai.
 - Intuition (+5) : DD 10 pour juger qu'un témoin sincère l'est bien (en cas d'échec, Mitza ne peut pas trancher). Pour Darsen, le DD est sa Tromperie tirée en code.
+
+### L-028, la bande libérée (30 Lin vers 0 h 40, fixé avant le tirage)
+Mitza les libère tous et ne prend rien : leurs biens, leurs armes, le grain et le tonneau ainsi que les 3 po d'Aubin restent sur place.
+- **Réactions, selon les fiches.** Darsen est sidéré, méfiant, puis reconnaissant, et tient parole : il avait proposé de quitter la vallée. Nella reste méfiante et ne remercie pas. Rime remercie en pleurant. Vesk ne comprend rien.
+- **Prochaine action de la bande** (oracle, non annoncé au joueur, car Mitza ne peut pas le savoir). Bandes fixées : de 1 à 15, ils quittent la vallée avant l'aube par la route du bois vers Brumevaux, en emportant le grain et le poisson. Rime fait un détour par Hautes-Tresses chez son frère. Pas d'attaque du convoi. De 16 à 20, ils restent cachés dans le bois : l'oracle d'activité du 30 (seuils de Q-009) s'applique au convoi du Bourdon.
+- **Prime** : aucune, puisque personne n'est livré. **PX** : les 100 PX restent acquis, l'opposition a bien été surmontée.
+- La plainte d'Aubin reste sans suite, sauf si Mitza en parle.
+- **Tirage** (code) : d20 = 4. La bande quitte la vallée avant l'aube du 30, vers Brumevaux. Le convoi du Bourdon n'est pas attaqué par elle, et l'oracle d'activité du 30 est sans objet. Rime passe par Hautes-Tresses.
