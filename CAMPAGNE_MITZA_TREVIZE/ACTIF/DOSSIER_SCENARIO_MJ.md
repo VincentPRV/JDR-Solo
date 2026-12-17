@@ -199,3 +199,6 @@ Précision géométrique REN-013 (fixée avant résolution, non contradictoire a
 
 ### Tess, précision de fiche (écrite avant sa réponse du 20 Lin vers 15 h 15)
 Dette : 18 po à Garmon Pell-Noir, prêteur sur gages de Hautes-Tresses (figurant : veut son argent avant la foire d'automne, fait saisir et menace, ne tue pas). Échéance : fin du mois de Lin. Tess dit vrai sur l'incendie, la mise de 5 po et le guet. Ce qu'elle tait : rien d'important.
+
+### Niles, précision de fiche (écrite avant sa réponse du 20 Lin vers 15 h 20)
+Enfant, apprenti au Moulin Bréhal chez le vieux Bréhal jusqu'à la mort de celui-ci il y a six ans ; ensuite compagnon chez maître Jorre, meunier de Hautes-Tresses, à qui il doit 7 po pour une meule fendue par sa faute (dette de sa fiche). Raconte sans jet ce qu'il sait (fiche : accepte de témoigner contre sécurité crédible) : renvoi de Dorel pour factures, démontage le 17 vers 20 h (il tenait la lanterne et a porté la pièce), billet écrit par lui sous la dictée de Dorel et déposé le 18 à midi, refus d'accès à Olven le 19 au matin (c'était lui au seuil), réveil en chemise, levier retiré par Dorel pour refermer la vanne, fuite au moulin qu'il connaissait. N'a jamais vu l'agresseuse. Correction : la réplique de Tess « il doit de l'argent au meunier qui l'a formé » vise maître Jorre (qui a fini sa formation), pas le défunt Bréhal.
