@@ -1,6 +1,6 @@
 # 02 — Règles maison : récompenses et XP
 
-**Statut : PROPOSITION, à valider par le joueur.** Le SRD 5.2.1 donne l'XP des créatures, la table des niveaux, les prix, la revente (« Vente d'équipement ») et la rareté des objets magiques, mais aucune table de trésor selon la difficulté (elle est dans le Guide du maître 2024, hors SRD). Ces règles comblent ce manque avec des **indicateurs** par rencontre (contre l'excès) et un **plancher** d'occasions par niveau (contre la stagnation). Ce ne sont pas des quotas : un butin peut être faible ou nul, tant que le personnage a de vraies occasions de progresser.
+**Statut : VALIDÉ par le joueur le 17/12/2026.** Le SRD 5.2.1 donne l'XP des créatures, la table des niveaux, les prix, la revente (« Vente d'équipement ») et la rareté des objets magiques, mais aucune table de trésor selon la difficulté (elle est dans le Guide du maître 2024, hors SRD). Ces règles comblent ce manque avec des **indicateurs** par rencontre (contre l'excès) et un **plancher** d'occasions par niveau (contre la stagnation). Ce ne sont pas des quotas : un butin peut être faible ou nul, tant que le personnage a de vraies occasions de progresser.
 
 ## 1. Principe : le butin existe avant le combat
 - Le butin vient de ce que les occupants possèdent vraiment. Un animal n'a pas de bourse. Un bandit a ce qu'il a volé. Un repaire contient ce que ses occupants y ont amassé.

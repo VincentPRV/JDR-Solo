@@ -28,7 +28,7 @@ Cadre de maîtrise pour des campagnes solo D&D 2024 (SRD 5.2.1 en français). Il
 Coller le contenu de `00_INSTRUCTIONS_MJ.md` dans les instructions du projet, à la place des anciennes, pour que chaque nouvelle conversation le reçoive automatiquement.
 
 ## Statut (17/12/2026)
-- `02` : proposition, à valider par le joueur. Le partage de l'XP est tranché (seulement avec les compagnons qui montent de niveau).
+- `02` : validé par le joueur le 17/12/2026 (partage de l'XP seulement avec les compagnons qui montent de niveau).
 - Validateur : 17 tests synthétiques réussis ; le dossier défectueux TECH-05 est maintenant refusé.
 - Tout le reste : écrit, **pas encore testé en jeu**. Le RETEX (`06`) dira ce qui tient.
 - Version de référence : le dépôt GitHub privé `VincentPRV/JDR-Solo`, branche `main` (depuis le 17/12/2026).
