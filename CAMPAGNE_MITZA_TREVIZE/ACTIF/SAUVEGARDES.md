@@ -5,4 +5,4 @@ Une ligne par /save réussi, la plus récente en bas (cadre V5, fichier 04 §3).
 | N° | Date réelle | Date en jeu | Lieu | Dernier événement | Empreinte | Commit |
 |---|---|---|---|---|---|---|
 | 1 | 17/12/2026 | 18 Lin 643 07:10 | Débouché des Factrices | EV-000002 | 12022bf88267 | 0fa3dd13f6e1af1882468d5fd5aa5ca89fcdce22 |
-| 2 | 17/12/2026 | 18 Lin 643 après 20:57 | Tour du Corbeau, seuil de la salle des signaux | EV-000031 | 89ab9ca9c7dc | À renseigner après publication |
+| 2 | 17/12/2026 | 18 Lin 643 après 20:57 | Tour du Corbeau, seuil de la salle des signaux | EV-000031 | 89ab9ca9c7dc | 1209887354332b919ae7ed21c71539985fa3d165 |
