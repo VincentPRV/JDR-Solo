@@ -6,4 +6,6 @@ Format : `- [date en jeu, heure, lieu] TYPE : fait`, où TYPE vaut RÉVÉLATION,
 
 ## Faits en attente
 
-_(vide : consolidé dans la sauvegarde 3)_
+- [19 Lin 643, vers midi, L-005 chambre de vannage] OBJET / ARGENT : résolution de EV-000069 (lecture retenue par le MJ : « ce qui peut être utile ou se revendre » = tout le lot). Mitza prend LOT-037 et LOT-038 en entier : 2 cimeterres, 2 armures de cuir (retirées, 1 min chacune, retrait d'armure légère SRD), 2 arbalètes légères, 20 carreaux, 4 po. +18,79 kg (charge estimée ≈ 56 kg / 60). Solde 4286 + 400 = 4686 pc (46 po 8 pa 6 pc). Les deux hommes restent inconscients, non ligotés, en chemise derrière le mécanisme. Temps ≈ 3 min.
+- [19 Lin 643, vers midi, L-005] RÈGLE : Bouclier de la foi (lancé pendant l'approche, EV-000065) atteint ses 10 minutes pendant la fouille et prend fin : CA 13. Usage gratuit déjà dépensé (0/1 jusqu'au repos long).
+- [19 Lin 643, vers midi, L-005] SCÈNE : Mitza revient au levier OBJ-039 pour la deuxième graduation (DEP-003). Jet annoncé : Force (Athlétisme) −1, DD13, sans avantage ni désavantage. En attente du dé du joueur.
