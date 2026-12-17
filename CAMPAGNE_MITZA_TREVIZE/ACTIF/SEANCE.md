@@ -25,3 +25,4 @@ _(vide : consolidé dans la sauvegarde 7)_
 - [28 Lin, 13 h, cantine du bastion] CORRECTION (fait raconté mais omis du journal) : sur l'affiche de prime de Merce, quelqu'un avait griffonné au charbon « 4 dont 1 femme ».
 - [29 Lin, 22 h 35, bord du front] SCÈNE : Mitza cherche un cinquième membre de la bande. Elle ne voit ni autre abri ni autre feu.
 - [29 Lin, 22 h 35] CORRECTION : le joueur n'a pas cherché de cinquième membre (« Non »). Mitza cherche plutôt un chemin pour surprendre le guetteur. La ligne précédente sur la recherche est annulée.
+- [29 Lin, vers 22 h 50, bouche de la carrière] SCÈNE : Mitza ancre le grappin à une souche du bord est et descend la paroi de 3 m à la corde. Discrétion DD 10 : dé 17 + 6 = 23, réussite. Elle est au fond de la tranchée, à 7 m du guetteur, sans être repérée. La corde reste en place.
