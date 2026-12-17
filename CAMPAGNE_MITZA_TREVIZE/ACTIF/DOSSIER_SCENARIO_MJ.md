@@ -417,3 +417,17 @@ Plat du jour à 3 pc : chou au lard et pain. Rumeurs (qui ne concernent pas Mitz
 3. L'orge a gelé à Hautes-Tresses et le grain monte : Mathurin dit qu'il ne fera pas un convoi de plus avant le printemps sans une paie double.
 4. Hugo raconte à la tablée que le convoi est passé au relais « sans voir un seul voleur ». Mathurin a vu des traces de pas vers le nord, mais vieilles. Personne n'en sait plus.
 - **Apothicaire du bastion** (fixé avant narration, 30 Lin) : échoppe au marché des fournisseurs (figurante : mère Ganne, herboriste-apothicaire, 70 ans, sourde d'une oreille, fournit l'infirmerie de maître Aldric). Poudre de nacre (coquilles de moules de rivière broyées), petit pot de grès : 5 pa. Elle fait briller légèrement un pigment, sans aucun effet de règle. Elle a aussi les simples ordinaires. Une potion de soins n'est pas en vente ici (voir l'hospice de Mérival, 50 po).
+
+## Mérival, lendemain du 30 Lin (J+1), soirée (écrit avant narration, règle 6 : le monde ne tourne pas autour de Mitza)
+- **Réunion de bornage du 30, issue fixée.** Les preuves sont le relevé d'Odile, le rapport de Sorel et les aveux de Joss. Issue : la borne est remise sur la ligne de l'acte de 630, et Brumevaux l'accepte (compromis : la ville franche obtient un droit de passage gratuit au bac pendant un an). Joss reste au bastion, jugé par Merce, qui commande sur la frontière. Gaut et Pierrot sont relâchés après dix jours de corvée de route. La nouvelle arrive à Mérival le J+1 vers 16 h, avec les charretiers du Bourdon qui rentrent à vide.
+- **Rumeurs au Broc Fendu** (repas 3 pc) :
+  1. Bering et Lio racontent la réunion : « un compromis, comme prévu » ; le passeur sera jugé par le capitaine.
+  2. Varrik est soulagé : convoi livré sans un sac perdu. Il affiche déjà le suivant.
+  3. Aubin Fol boit seul, amer. La Chancellerie ne lui a rien accordé, et il repart demain matin chez lui à Hautes-Tresses en abandonnant sa plainte. Il n'aborde pas Mitza de lui-même. Si elle lui parle, il est cordial.
+  4. Les cousins Corroy râlent : leur mère les a empêchés de monter à la carrière. « Dans deux jours, on y va quand même. » Le monde sans Mitza : s'ils y vont, ils trouvent la loge vide.
+- **Planche de la Chancellerie** (lisible sous l'auvent même guichet fermé) :
+  1. Copie de la prime de Merce, toujours là.
+  2. Le Bourdon : « Convoi Mérival – Rouillegrève dans quatre jours, à l'aube. Deux guides, 6 po. »
+  3. L'hospice : « Cherche bras pour rentrer le bois avant l'hiver, 2 pa par jour, nourri. »
+  4. La halle aux grains : « Le setier d'orge passe de 4 à 5 pa (gel à Hautes-Tresses). »
+  L'annonce de la Plume de Cuivre a été retirée.
