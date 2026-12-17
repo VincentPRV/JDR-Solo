@@ -63,7 +63,7 @@ Action bonus, portée 18 m. Une créature au choix, y compris toi, gagne +2 à l
 
 ### Effets personnels · [Inventaire détaillé](Inventaire.md)
 
-Roublarde, option B. Sur 100 po, cimeterre (25) et épée courte (10), armure de cuir (10), outils de voleur (25). Reste 30 po. Acolyte, option A. Matériel de calligraphe, livre de prières, symbole sacré, dix feuilles de parchemin dont une portant une prière lunaire, robe et 8 po. Achat du paquetage de cambrioleur pour 16 po. **Solde de création : 22 po. Solde actuel : 42 po, 1 pa, 6 pc.**
+Roublarde, option B. Sur 100 po, cimeterre (25) et épée courte (10), armure de cuir (10), outils de voleur (25). Reste 30 po. Acolyte, option A. Matériel de calligraphe, livre de prières, symbole sacré, dix feuilles de parchemin dont une portant une prière lunaire, robe et 8 po. Achat du paquetage de cambrioleur pour 16 po. **Solde de création : 22 po. Solde actuel : 42 po, 8 pa, 6 pc.**
 
 Dans le paquetage, sac à dos, billes, boîte à amadou, dix bougies, cloche, corde, sept flasques d’huile, lanterne à capote, outre, pied-de-biche et cinq jours de rations. Phosphore et prière à portée de main. Charge initiale d’environ 36,72 kg sur 60 kg. Charge actuelle exacte à vérifier : corde déployée, coffre et contenus déposés au RDC lors du dernier état attesté; monnaie et acquisitions détaillées dans Inventaire.md.
 
@@ -76,4 +76,4 @@ Cette œuvre inclut du matériel issu du System Reference Document 5.2.1 (« SRD
 
 ## État au point de reprise
 
-Niveau 1, 225/300 PX, 10/10 PV, CA 13, DV 1/1 d8, Bouclier de la foi 1/1, aucun emplacement ni concentration, aucune dépense de rations/huile/munitions attestée. Jeton et plaquette conservés, copie du contrat payé. La salle de signaux est accessible sans combat via jeton. Position avant la ligne.
+Niveau 1, 275/300 PX, 10/10 PV, CA 15 sous Bouclier de la foi (concentration en cours ; usage gratuit 0/1 jusqu'au prochain repos long), DV 1/1 d8, aucun emplacement, aucune dépense de rations/huile/munitions attestée. Repos long pris la nuit du 18 au 19 Lin au Dernier Feu. 19 Lin vers midi, chambre de vannage de l'écluse : deux hommes assommés et fouillés, vanne B ouverte à un tiers au levier. Décision de prise de butin et de retour au mécanisme en attente.

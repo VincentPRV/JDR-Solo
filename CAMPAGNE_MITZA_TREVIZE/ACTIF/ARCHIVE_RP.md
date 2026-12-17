@@ -155,3 +155,65 @@ Derrière la ligne se trouvent toujours :
 - La fenêtre donnant sur l'extérieur.
 
 L'armure ne manifeste plus aucun signe d'hostilité.
+
+## RP-000015 — Carnet de signaux de la Tour du Corbeau
+
+Entre les années 629 et 630, les veilleurs consignaient ici leurs observations et les signaux reçus. Une entrée mentionne une alerte venue de la rive nord, attribuée à une erreur de bornage. Un ordre de vérification a ensuite été transmis.
+
+## RP-000016 — Acte de rectification de bornage de 630
+
+Apparemment, une borne avait été installée au mauvais emplacement. Un relevé effectué par un arpenteur a permis de constater l'erreur et de rétablir la limite d'origine en 630.
+
+## RP-000017 — Le logement vide de la roue
+
+Un logement vide à la jonction de la roue et de son axe : **une pièce mécanique semble manquer.**
+
+## RP-000018 — Démontage volontaire
+
+La pièce a été démontée volontairement. Il ne s'agit pas d'une panne accidentelle.
+
+## RP-000019 — Cachée dans la chambre de vannage
+
+Discrétion : 12 + 6 = 18 — Réussite.
+
+Dissimulée derrière le mécanisme, tu entends des pas descendre l'escalier.
+
+Un homme armé d'une lame courte pénètre dans la salle et examine la vanne. Il s'arrête à environ trois mètres de toi, sans te remarquer.
+
+— Niles ! Quelqu'un a touché à la vanne !
+
+Tu entends du mouvement à l'étage.
+
+[Puis, après la réponse du joueur « je l'intercept surtout avant qu'il crie » :]
+
+Tu veux donc l'intercepter avant qu'il puisse donner l'alerte. Je reprends la scène juste avant son cri.
+
+L'homme s'approche de la vanne, découvre la manipulation et s'apprête à appeler son compagnon.
+
+## RP-000020 — Le premier homme assommé
+
+Ton second coup l'assomme. Il s'effondre près du mécanisme, inconscient mais vivant, sans avoir donné l'alerte.
+
+Le bruit de l'eau couvre en partie celui de sa chute. Personne ne descend pour l'instant.
+
+## RP-000021 — Le second homme
+
+Un second homme descend l'escalier. Plus jeune que le premier, il porte une arme à la ceinture.
+
+— Dorel ? Qu'est-ce que tu fabriques ?
+
+N'obtenant aucune réponse, il examine la vanne et s'avance prudemment.
+
+Il se trouve à quatre mètres de toi. Il n'a aperçu ni ton personnage ni son compagnon inconscient.
+
+## RP-000022 — Fouille des deux hommes
+
+Tu regroupes les deux hommes derrière le mécanisme et fouilles leurs vêtements ainsi que leur équipement.
+
+Butin découvert : pour chacun des deux hommes, 2 pièces d'or, 1 cimeterre, 1 armure de cuir, 1 arbalète légère, 10 carreaux d'arbalète.
+
+Aucun document, aucune clé, aucun objet magique.
+
+Tu ne retrouves pas non plus la clavette manquante du mécanisme.
+
+Les deux hommes respirent normalement, mais restent inconscients et ne sont pas ligotés.

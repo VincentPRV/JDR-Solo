@@ -12,15 +12,15 @@
     "reference_git": "885aa2a5adf1a8274698f133bfff943432b9153e"
   },
   "etat": {
-    "date": "18 Lin 643",
-    "heure": "après 20:57 (minute exacte non attestée)",
-    "lieu_id": "L-020",
+    "date": "19 Lin 643",
+    "heure": "vers midi, quelques minutes après la première graduation (minute exacte non attestée)",
+    "lieu_id": "L-005",
     "chapitre_id": "CH-001",
     "combat_id": null,
-    "dernier_evenement": "EV-000031",
-    "dernier_rp": "RP-000014",
-    "action_en_attente": "Tour du Corbeau S3, avant la ligne. Jeton conservé et gardien intact laisse passer Mitza ; aucun franchissement. Table, armoire fermée, fenêtre à explorer librement. Corde fixée et coffre ouvert près trappe au dernier état attesté. Aucun temps ou action à présumer. XP225/300, PV10/10, 42po 1pa 6pc. Seule minute exacte après 20:57 est inconnue.",
-    "temps_ecoule_depuis_creation": "Au moins 13h47 depuis 07:10 ; minute exacte suivante non attestée"
+    "dernier_evenement": "EV-000069",
+    "dernier_rp": "RP-000022",
+    "action_en_attente": "Écluse L-005, chambre de vannage. Dorel (NPC-007) et le second homme (NPC-008) assommés (1 PV, Inconscient, réveil environ 1 h après), fouillés, non ligotés, derrière le mécanisme. Levier OBJ-039 engagé, vanne B ouverte à 1/3 (2 graduations restantes, DEP-003). Bouclier de la foi actif (concentration, CA 15). Le joueur vient de dire « je prend ce qui peu etre utile ou se revendre et je retourne réparé le mécanisme » : NON RÉSOLU, rien crédité. Tess (NPC-009) et le reste du monde selon leurs fiches et échéances. 10/10 PV, 275/300 PX, 4286 pc.",
+    "temps_ecoule_depuis_creation": "Du 18 Lin 07:10 au 19 Lin vers midi, environ 29 h ; minutes exactes non attestées"
   },
   "pj": [
     {
@@ -38,7 +38,7 @@
         "ca": 13,
         "pv_max": 10,
         "pv_actuels": 10,
-        "xp": 225,
+        "xp": 275,
         "prochain_niveau": 300,
         "initiative": 2,
         "caracteristiques": {
@@ -70,8 +70,8 @@
         "maitrise": 2,
         "ressources": {
           "DV": "1/1 d8",
-          "bouclier_de_la_foi": "1/1",
-          "concentration": null,
+          "bouclier_de_la_foi": "0/1 (lancé à l’écluse, voir EV-000062)",
+          "concentration": "Bouclier de la foi sur Mitza (+2 CA, CA 15), max 10 min depuis son lancement vers midi",
           "emplacements": 0,
           "epuisement": 0,
           "inspiration": "non acquise",
@@ -103,9 +103,9 @@
           "Ascendance féerique, Transe, expertise",
           "Assistance, Thaumaturgie, Lumières dansantes; Bouclier de la foi action bonus concentration max 10 min +2 CA; DD 13, attaque sort +5"
         ],
-        "etat": "Indemne, aucun effet actif ; avant ligne étage S3, armure autorisant passage ; dernière position confirmée."
+        "etat": "Indemne 10/10 PV ; CA 15 sous Bouclier de la foi (concentration). Chambre de vannage de l'écluse L-005, près des deux hommes inconscients ; déclaration de prise de butin et de retour au mécanisme en attente (EV-000069)."
       },
-      "dernier_evenement_etat": "EV-000031"
+      "dernier_evenement_etat": "EV-000069"
     }
   ],
   "pnj": [
@@ -224,38 +224,38 @@
     },
     {
       "id": "NPC-007",
-      "source_event": null,
+      "source_event": "EV-000064",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "inconscient",
       "nom": "Dorel Mainsèches",
       "role": "chef des Étais",
       "histoire": "Ex-contremaître renvoyé pour fraude; a commandé démontage et détient pièce",
       "motivation": "60 po et départ avant patrouille; refuse mourir pour pièce, négocie (15 po puis 10 si pression), se rend devant saisie crédible. Voix en chiffres.",
-      "connaissances": "A démonté clavette OBJ-023 avec Niles, sait où elle est; ignore projet garnison.",
-      "attitude": "Indifférent avant intrusion; hostile si menace concrète",
+      "connaissances": "A démonté clavette OBJ-023 avec Niles, sait où elle est; ignore projet garnison. N'a pas vu qui l'a frappé (pris par surprise).",
+      "attitude": "Inconscient ; hostile au réveil probable, selon sa fiche",
       "lieu_id": "L-005",
-      "interaction": "aucune",
+      "interaction": "Assommé par Mitza dans la chambre de vannage (EV-000064), fouillé, non ligoté, derrière le mécanisme.",
       "prochaine_action": {
-        "date": "18 Lin 643 12:00",
-        "action": "Envoie Niles remettre demande de rançon; le 19 Lin 17h part avec clavette si non payé."
+        "date": "19 Lin 643, environ 1 h après l'assommage",
+        "action": "Fin du repos court : reprend conscience à 1 PV (SRD, Assommer une créature), sauf si ligoté, soigné ou autrement empêché ; agit alors selon sa fiche."
       }
     },
     {
       "id": "NPC-008",
-      "source_event": null,
+      "source_event": "EV-000067",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "inconscient",
       "nom": "Niles Ocre",
       "role": "Étais, bandit humain",
       "histoire": "Ancien apprenti moulin, paie dette, se croit travailleur",
       "motivation": "Argent et vie; refuse tuer civil désarmé sur ordre; accepte témoigner contre sécurité crédible; n’abandonne pas ses outils sans compensation. Voix rapide.",
-      "connaissances": "A vu Dorel enlever clavette; a écrit message; connaît drainage latéral, ignore cache monétaire.",
-      "attitude": "Indifférent avant intrusion",
+      "connaissances": "A vu Dorel enlever clavette; a écrit message; connaît drainage latéral, ignore cache monétaire. N'a pas vu Mitza avant d'être assommé.",
+      "attitude": "Inconscient ; hostile au réveil probable, selon sa fiche",
       "lieu_id": "L-005",
-      "interaction": "aucune",
+      "interaction": "Assommé par Mitza dans la chambre de vannage (EV-000067), fouillé, non ligoté, derrière le mécanisme.",
       "prochaine_action": {
-        "date": "18 Lin 643 12:00",
-        "action": "Remet billet OBJ-024 à chancellerie, revient vers 15h si libre."
+        "date": "19 Lin 643, environ 1 h après l'assommage",
+        "action": "Fin du repos court : reprend conscience à 1 PV (SRD, Assommer une créature), sauf si ligoté, soigné ou autrement empêché ; agit alors selon sa fiche."
       }
     },
     {
@@ -747,7 +747,7 @@
     },
     {
       "id": "NPC-036",
-      "source_event": "EV-000022",
+      "source_event": "EV-000049",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
       "statut": "actif",
       "nom": "Ysarn Veld",
@@ -757,7 +757,7 @@
       "connaissances": "Carte ancienne, ne connaît pas initiative de Mitza.",
       "lieu_id": "L-009",
       "attitude": "indifférent",
-      "interaction": "Aucune embauche Mitza; Orsane seule contrat autonome.",
+      "interaction": "19 Lin vers 07 h : Mitza lui a proposé l'étui de bronze ; refus faute de provenance claire (« une cache dans la forêt »). Sait seulement qu'il y aurait des créatures volantes nocturnes en forêt.",
       "prochaine_action": {
         "date": "19 Lin 643 09:00",
         "action": "Départ avec Orsane, approche de la tour prévue 10:30."
@@ -873,7 +873,7 @@
     },
     {
       "id": "NPC-043",
-      "source_event": "EV-000012",
+      "source_event": "EV-000054",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
       "statut": "actif",
       "nom": "Aline Hêtre",
@@ -883,7 +883,7 @@
       "connaissances": "Fonds de la chancellerie, ignore passé PJ",
       "lieu_id": "L-015",
       "attitude": "indifférent",
-      "interaction": "Avis ou interaction rapportés, sans engagement.",
+      "interaction": "19 Lin matin : a montré à Mitza l'index et l'acte de rectification de bornage du Gué-Brun (630).",
       "prochaine_action": {
         "date": "18 Lin 643 13:00",
         "action": "Retour prévu en salle"
@@ -891,7 +891,7 @@
     },
     {
       "id": "NPC-044",
-      "source_event": "EV-000015",
+      "source_event": "EV-000056",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
       "statut": "actif",
       "nom": "Olven",
@@ -901,10 +901,46 @@
       "connaissances": "Mécanismes selon bureau, pas origine PJ",
       "lieu_id": "L-015",
       "attitude": "indifférent",
-      "interaction": "Avis ou interaction rapportés, sans engagement.",
+      "interaction": "19 Lin vers 11 h 20 : croise Mitza sur la route ; refoulé de l'écluse par des hommes armés, refuse de la suivre, rentre faire son rapport au greffe.",
       "prochaine_action": {
         "date": "18 Lin 643 11:00",
         "action": "Fin présence au bureau"
+      }
+    },
+    {
+      "id": "NPC-045",
+      "source_event": "EV-000044",
+      "source": "Dossier MJ, compléments (fiche prospective du Dernier Feu)",
+      "statut": "actif",
+      "nom": "Nerin Valot",
+      "role": "Aubergiste du Dernier Feu, Rouillegrève",
+      "histoire": "Tient l'auberge, ferme à 22 h.",
+      "motivation": "Remplir ses lits, garder le calme ; pas de crédit aux inconnus.",
+      "connaissances": "Clientèle et horaires de son auberge ; rien des explorations de Mitza.",
+      "lieu_id": "L-009",
+      "attitude": "indifférent",
+      "interaction": "A logé Mitza la nuit du 18 au 19 (5 pa) et lui a servi le petit-déjeuner (3 pa).",
+      "prochaine_action": {
+        "date": "quotidien",
+        "action": "Tient son auberge."
+      }
+    },
+    {
+      "id": "NPC-046",
+      "source_event": "EV-000052",
+      "source": "Dossier MJ, compléments (Plume de Cuivre)",
+      "statut": "actif",
+      "nom": "Écrivain public de la Plume de Cuivre (nom inconnu)",
+      "role": "Écrivain public, Mérival",
+      "histoire": "Vend papier, copies et cartes courantes.",
+      "motivation": "Éviter les achats invendables ; ne garantit pas l'authenticité d'objets non vérifiés.",
+      "connaissances": "Horaires des archives, cartes courantes ; ignore la provenance de l'étui.",
+      "lieu_id": "L-003",
+      "attitude": "indifférent",
+      "interaction": "A acheté l'étui de bronze OBJ-125 à Mitza pour 1 po 5 pa, le 19 Lin vers 10 h 40.",
+      "prochaine_action": {
+        "date": "quotidien",
+        "action": "Poursuit son commerce."
       }
     }
   ],
@@ -1639,19 +1675,19 @@
       "id": "OBJ-016",
       "source_event": "EV-000001",
       "source": "CREATION/ (consolidation de départ)",
-      "statut": "depose",
+      "statut": "porte",
       "nom": "Corde",
-      "description": "Corde intacte attachée à la poutre du RDC de la Tour, extrémité vers citerne ; laissée déployée au dernier état attesté.",
+      "description": "Corde intacte, détachée de la poutre et récupérée par Mitza (correction du joueur).",
       "quantite": 1,
       "unite": "unité",
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
-      "porteur_id": null,
-      "lieu_id": "L-020",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-005",
       "valeur": 100,
       "poids_kg": 2.5,
-      "emplacement": "RDC S1/S2, poutre",
-      "dernier_evenement_etat": "EV-000029"
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000036"
     },
     {
       "id": "OBJ-017",
@@ -2019,11 +2055,11 @@
     },
     {
       "id": "OBJ-039",
-      "source_event": null,
-      "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "source_event": "EV-000060",
+      "source": "Coffre à outils de la chambre de vannage",
+      "statut": "en_place",
       "nom": "Levier de secours",
-      "description": "Fer 1,20 m; coffre outil à crochet simple; actionne roue désaccouplée, effort.",
+      "description": "Levier de fer 1,20 m engagé sur la roue B ; première graduation sur trois franchie ; non emporté.",
       "quantite": 1,
       "unite": "unité",
       "proprietaire": "FAC-001",
@@ -2031,7 +2067,8 @@
       "porteur_id": null,
       "valeur": 500,
       "poids_kg": 5,
-      "provenance": "Maintenance"
+      "provenance": "Maintenance",
+      "dernier_evenement_etat": "EV-000061"
     },
     {
       "id": "OBJ-040",
@@ -2085,9 +2122,9 @@
     },
     {
       "id": "OBJ-043",
-      "source_event": null,
+      "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "sur_porteur_inconscient",
       "nom": "Cimeterre",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
@@ -2097,13 +2134,14 @@
       "porteur_id": "NPC-007",
       "valeur": 2500,
       "poids_kg": 1.5,
-      "provenance": "Équipement profil SRD et munitions fixées"
+      "provenance": "Équipement profil SRD et munitions fixées",
+      "dernier_evenement_etat": "EV-000069"
     },
     {
       "id": "OBJ-044",
-      "source_event": null,
+      "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "sur_porteur_inconscient",
       "nom": "Armure de cuir",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
@@ -2113,13 +2151,14 @@
       "porteur_id": "NPC-007",
       "valeur": 1000,
       "poids_kg": 5,
-      "provenance": "Équipement profil SRD et munitions fixées"
+      "provenance": "Équipement profil SRD et munitions fixées",
+      "dernier_evenement_etat": "EV-000069"
     },
     {
       "id": "OBJ-045",
-      "source_event": null,
+      "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "sur_porteur_inconscient",
       "nom": "Arbalète légère",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
@@ -2129,13 +2168,14 @@
       "porteur_id": "NPC-007",
       "valeur": 2500,
       "poids_kg": 2.5,
-      "provenance": "Équipement profil SRD et munitions fixées"
+      "provenance": "Équipement profil SRD et munitions fixées",
+      "dernier_evenement_etat": "EV-000069"
     },
     {
       "id": "OBJ-046",
-      "source_event": null,
+      "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "sur_porteur_inconscient",
       "nom": "Carreaux",
       "description": "Ordinaire, fonctionnel",
       "quantite": 10,
@@ -2145,13 +2185,14 @@
       "porteur_id": "NPC-007",
       "valeur": 5,
       "poids_kg": 0.0375,
-      "provenance": "Équipement profil SRD et munitions fixées"
+      "provenance": "Équipement profil SRD et munitions fixées",
+      "dernier_evenement_etat": "EV-000069"
     },
     {
       "id": "OBJ-047",
-      "source_event": null,
+      "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "sur_porteur_inconscient",
       "nom": "Bourse 2 po",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
@@ -2161,13 +2202,14 @@
       "porteur_id": "NPC-007",
       "valeur": 200,
       "poids_kg": 0.02,
-      "provenance": "Équipement profil SRD et munitions fixées"
+      "provenance": "Équipement profil SRD et munitions fixées",
+      "dernier_evenement_etat": "EV-000069"
     },
     {
       "id": "OBJ-048",
-      "source_event": null,
+      "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "sur_porteur_inconscient",
       "nom": "Cimeterre",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
@@ -2177,13 +2219,14 @@
       "porteur_id": "NPC-008",
       "valeur": 2500,
       "poids_kg": 1.5,
-      "provenance": "Équipement profil SRD et munitions fixées"
+      "provenance": "Équipement profil SRD et munitions fixées",
+      "dernier_evenement_etat": "EV-000069"
     },
     {
       "id": "OBJ-049",
-      "source_event": null,
+      "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "sur_porteur_inconscient",
       "nom": "Armure de cuir",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
@@ -2193,13 +2236,14 @@
       "porteur_id": "NPC-008",
       "valeur": 1000,
       "poids_kg": 5,
-      "provenance": "Équipement profil SRD et munitions fixées"
+      "provenance": "Équipement profil SRD et munitions fixées",
+      "dernier_evenement_etat": "EV-000069"
     },
     {
       "id": "OBJ-050",
-      "source_event": null,
+      "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "sur_porteur_inconscient",
       "nom": "Arbalète légère",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
@@ -2209,13 +2253,14 @@
       "porteur_id": "NPC-008",
       "valeur": 2500,
       "poids_kg": 2.5,
-      "provenance": "Équipement profil SRD et munitions fixées"
+      "provenance": "Équipement profil SRD et munitions fixées",
+      "dernier_evenement_etat": "EV-000069"
     },
     {
       "id": "OBJ-051",
-      "source_event": null,
+      "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "sur_porteur_inconscient",
       "nom": "Carreaux",
       "description": "Ordinaire, fonctionnel",
       "quantite": 10,
@@ -2225,13 +2270,14 @@
       "porteur_id": "NPC-008",
       "valeur": 5,
       "poids_kg": 0.0375,
-      "provenance": "Équipement profil SRD et munitions fixées"
+      "provenance": "Équipement profil SRD et munitions fixées",
+      "dernier_evenement_etat": "EV-000069"
     },
     {
       "id": "OBJ-052",
-      "source_event": null,
+      "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "sur_porteur_inconscient",
       "nom": "Bourse 2 po",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
@@ -2241,7 +2287,8 @@
       "porteur_id": "NPC-008",
       "valeur": 200,
       "poids_kg": 0.02,
-      "provenance": "Équipement profil SRD et munitions fixées"
+      "provenance": "Équipement profil SRD et munitions fixées",
+      "dernier_evenement_etat": "EV-000069"
     },
     {
       "id": "OBJ-053",
@@ -2952,57 +2999,56 @@
       "id": "OBJ-123",
       "source_event": "EV-000030",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "depose",
+      "statut": "porte",
       "nom": "Bourse de réserve",
-      "description": "9 po et 12 pa déjà portés au compte CPT-001; contenant et monnaie sous possession PJ, dernier emplacement dans coffre ouvert.",
+      "description": "9 po et 12 pa déjà portés au compte CPT-001 ; bourse sur Mitza. Ne pas recréditer.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Cache de secours LOT-106",
       "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
-      "lieu_id": "L-020",
-      "porteur_id": null,
+      "lieu_id": "L-005",
+      "porteur_id": "PJ-001",
       "valeur": 1020,
       "poids_kg": null,
       "detenteur": "PJ-001",
-      "conteneur": "OBJ-133",
       "credit_compte": "EV-000030",
-      "valeur_comptable_additionnelle_pc": 0
+      "valeur_comptable_additionnelle_pc": 0,
+      "dernier_evenement_etat": "EV-000036"
     },
     {
       "id": "OBJ-124",
       "source_event": "EV-000030",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "depose",
+      "statut": "porte",
       "nom": "Potion de guérison",
-      "description": "Un flacon scellé marqué SOINS, non consommé.",
+      "description": "Un flacon scellé marqué SOINS, non consommé, sur Mitza.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Cache de secours LOT-106",
       "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
-      "lieu_id": "L-020",
-      "porteur_id": null,
+      "lieu_id": "L-005",
+      "porteur_id": "PJ-001",
       "valeur": 5000,
       "poids_kg": null,
       "detenteur": "PJ-001",
-      "conteneur": "OBJ-133"
+      "dernier_evenement_etat": "EV-000036"
     },
     {
       "id": "OBJ-125",
       "source_event": "EV-000030",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "depose",
+      "statut": "cede",
       "nom": "Étui à cartes bronze",
-      "description": "Étui de bronze; contenu non observé à ce stade, aucune ouverture attestée.",
+      "description": "Étui de bronze, ouvert et vide ; vendu 150 pc le 19 Lin.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Cache de secours LOT-106",
-      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
-      "lieu_id": "L-020",
-      "porteur_id": null,
+      "proprietaire": "NPC-046, écrivain public de la Plume de Cuivre (acheté 1 po 5 pa)",
+      "lieu_id": "L-003",
+      "porteur_id": "NPC-046",
       "valeur": 300,
       "poids_kg": 0.25,
-      "detenteur": "PJ-001",
-      "conteneur": "OBJ-133"
+      "dernier_evenement_etat": "EV-000052"
     },
     {
       "id": "OBJ-126",
@@ -3022,27 +3068,28 @@
     },
     {
       "id": "OBJ-127",
-      "source_event": null,
-      "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "source_event": "EV-000035",
+      "source": "Armoire S3 (LOT-107), pris par Mitza",
+      "statut": "porte",
       "nom": "Carnet de signaux",
-      "description": "Réservé au lot fixé, armoire non ouverte",
+      "description": "Notes de signaux 629–630 en commun ; alerte rive nord attribuée à une erreur de bornage, ordre de vérification. Lu et analysé par Mitza.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Préparation Q-008",
       "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
       "lieu_id": "L-020",
-      "porteur_id": null,
+      "porteur_id": "PJ-001",
       "valeur": 400,
-      "poids_kg": 0.5
+      "poids_kg": 0.5,
+      "dernier_evenement_etat": "EV-000035"
     },
     {
       "id": "OBJ-128",
-      "source_event": null,
-      "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "source_event": "EV-000034",
+      "source": "Armoire S3 (LOT-107)",
+      "statut": "depose",
       "nom": "Coffret bois",
-      "description": "Réservé au lot fixé, armoire non ouverte",
+      "description": "Coffret de bois ouvert et vide, laissé dans l’armoire S3.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Préparation Q-008",
@@ -3050,23 +3097,25 @@
       "lieu_id": "L-020",
       "porteur_id": null,
       "valeur": 100,
-      "poids_kg": null
+      "poids_kg": null,
+      "dernier_evenement_etat": "EV-000035"
     },
     {
       "id": "OBJ-129",
-      "source_event": null,
-      "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "source_event": "EV-000035",
+      "source": "Armoire S3 (LOT-107), pris par Mitza",
+      "statut": "porte",
       "nom": "Broche bronze au corbeau",
-      "description": "Objet d’art, armoire non ouverte",
+      "description": "Broche de bronze au corbeau, même emblème que le jeton ; usage ornemental apparent, aucun effet testé.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Préparation Q-008",
       "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
       "lieu_id": "L-020",
-      "porteur_id": null,
+      "porteur_id": "PJ-001",
       "valeur": 800,
-      "poids_kg": 0.2
+      "poids_kg": 0.2,
+      "dernier_evenement_etat": "EV-000035"
     },
     {
       "id": "OBJ-131",
@@ -3107,7 +3156,7 @@
       "source": "Journal de séance consolidé / préparation du dossier MJ",
       "statut": "depose",
       "nom": "Coffre de réserve",
-      "description": "Coffre bois cerclé bronze, simple fermoir, ouvert, déposé près trappe; contient 123 à 125 au dernier état attesté. Possession matérielle PJ, droit non tranché.",
+      "description": "Coffre de réserve vidé de ses trois contenus, laissé ouvert au RDC près de la trappe.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Cache sous dalle citerne, remonté par Mitza",
@@ -3117,7 +3166,8 @@
       "valeur": 100,
       "poids_kg": 1.5,
       "detenteur": "PJ-001",
-      "emplacement": "RDC S1 près trappe"
+      "emplacement": "RDC S1 près trappe",
+      "dernier_evenement_etat": "EV-000037"
     }
   ],
   "lots": [
@@ -3273,9 +3323,9 @@
     },
     {
       "id": "LOT-037",
-      "source_event": null,
+      "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "revele",
       "nom": "Équipement NPC-007",
       "provenance": "Équipement profil SRD",
       "acces": "Sur porteur ; propriété et revente SRD",
@@ -3290,9 +3340,9 @@
     },
     {
       "id": "LOT-038",
-      "source_event": null,
+      "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "revele",
       "nom": "Équipement NPC-008",
       "provenance": "Équipement profil SRD",
       "acces": "Sur porteur ; propriété et revente SRD",
@@ -3522,9 +3572,9 @@
     },
     {
       "id": "LOT-107",
-      "source_event": null,
+      "source_event": "EV-000033",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "revele",
       "nom": "Armoire de signaux",
       "provenance": "Préparation Q-008",
       "acces": "Armoire S3 non ouverte",
@@ -3569,15 +3619,15 @@
       "source": "CREATION/ (consolidation de départ)",
       "statut": "actif",
       "nom": "Bourse Mitza, cuivre équivalent",
-      "solde_pc": 4216,
+      "solde_pc": 4286,
       "proprietaire": "PJ-001",
       "detail": {
         "po": 42,
-        "pa": 1,
+        "pa": 8,
         "pc": 6
       },
-      "calcul": "2200 + 400 + 600 − 4 + 900 + 120 = 4216 pc ; crédit unique du coffre",
-      "dernier_evenement_etat": "EV-000031"
+      "calcul": "4216 − 50 (couchage) − 30 (petit-déjeuner) + 150 (vente étui) = 4286 pc ; 2 + 2 po des deux hommes NON crédités (action EV-000069 en attente)",
+      "dernier_evenement_etat": "EV-000052"
     }
   ],
   "canon": [
@@ -4020,6 +4070,127 @@
       "description": "Jeton présenté avant la ligne ; le gardien s’écarte et reprend son poste. Jeton conservé. Pas de franchissement déclaré ni d’armoire ouverte.",
       "visibilite": "public",
       "rp_id": "RP-000014"
+    },
+    {
+      "id": "CAN-034",
+      "source_event": "EV-000034",
+      "source": "Sauvegarde 3, journal de séance et échange de jeu consolidés",
+      "statut": "revele",
+      "nom": "Carnet de signaux",
+      "type": "revelation",
+      "description": "Carnet de la salle des signaux, notes de 629–630 : alerte venue de la rive nord attribuée à une erreur de bornage, puis ordre de vérification.",
+      "visibilite": "public",
+      "rp_id": "RP-000015"
+    },
+    {
+      "id": "CAN-035",
+      "source_event": "EV-000052",
+      "source": "Sauvegarde 3, journal de séance et échange de jeu consolidés",
+      "statut": "revele",
+      "nom": "Étui de bronze vendu",
+      "type": "objet",
+      "description": "L'étui à cartes en bronze, trouvé vide, a été vendu 1 po 5 pa à l'écrivain public de la Plume de Cuivre, à Mérival. Ysarn avait refusé de l'acheter faute de provenance claire.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-036",
+      "source_event": "EV-000054",
+      "source": "Sauvegarde 3, journal de séance et échange de jeu consolidés",
+      "statut": "revele",
+      "nom": "Rectification de bornage au Gué-Brun",
+      "type": "revelation",
+      "description": "Acte civil de 630 consulté aux archives : une borne mal placée au Gué-Brun (rive nord, à environ 2 km en aval du pont de Mérival, ancien chemin de halage) a été remise à sa place par un arpenteur. L'acte ne parle d'aucun signal militaire.",
+      "visibilite": "public",
+      "rp_id": "RP-000016"
+    },
+    {
+      "id": "CAN-037",
+      "source_event": "EV-000056",
+      "source": "Sauvegarde 3, journal de séance et échange de jeu consolidés",
+      "statut": "revele",
+      "nom": "Écluse barrée par des hommes armés",
+      "type": "information",
+      "description": "Olven et son aide, envoyés inspecter l'écluse, ont été refoulés par des hommes armés et rentrent à Mérival. Ils disent l'écluse propriété commune ; seul le greffier délivre un mandat.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-038",
+      "source_event": "EV-000058",
+      "source": "Sauvegarde 3, journal de séance et échange de jeu consolidés",
+      "statut": "revele",
+      "nom": "Pièce manquante de la roue",
+      "type": "revelation",
+      "description": "Dans la chambre de vannage, la roue B est immobile : une pièce manque à la jonction de la roue et de son axe.",
+      "visibilite": "public",
+      "rp_id": "RP-000017"
+    },
+    {
+      "id": "CAN-039",
+      "source_event": "EV-000059",
+      "source": "Sauvegarde 3, journal de séance et échange de jeu consolidés",
+      "statut": "revele",
+      "nom": "Sabotage volontaire",
+      "type": "revelation",
+      "description": "La clavette a été démontée volontairement : pas de fracture, des marques d'outil. Une manœuvre provisoire au levier est possible, à ouvrir par graduations pour éviter une vague en aval.",
+      "visibilite": "public",
+      "rp_id": "RP-000018"
+    },
+    {
+      "id": "CAN-040",
+      "source_event": "EV-000060",
+      "source": "Sauvegarde 3, journal de séance et échange de jeu consolidés",
+      "statut": "revele",
+      "nom": "Levier de secours",
+      "type": "objet",
+      "description": "Un levier de secours en fer de 1,20 m, prévu pour actionner la roue désaccouplée, se trouvait dans le coffre à outils de la chambre de vannage.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-041",
+      "source_event": "EV-000061",
+      "source": "Sauvegarde 3, journal de séance et échange de jeu consolidés",
+      "statut": "revele",
+      "nom": "Vanne B ouverte au tiers",
+      "type": "condition",
+      "description": "Mitza a franchi la première des trois graduations au levier : l'écoulement reprend en partie. Le levier reste engagé sur la roue.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-042",
+      "source_event": "EV-000064",
+      "source": "Sauvegarde 3, journal de séance et échange de jeu consolidés",
+      "statut": "revele",
+      "nom": "Premier homme assommé",
+      "type": "combat",
+      "description": "Le premier homme descendu a été assommé par surprise, sans donner l'alerte. Il est inconscient mais vivant.",
+      "visibilite": "public",
+      "rp_id": "RP-000020"
+    },
+    {
+      "id": "CAN-043",
+      "source_event": "EV-000066",
+      "source": "Sauvegarde 3, journal de séance et échange de jeu consolidés",
+      "statut": "revele",
+      "nom": "Le nom de Dorel",
+      "type": "information",
+      "description": "Le second homme appelle le premier par le nom de Dorel. Il a ensuite été assommé à son tour, sans dégainer.",
+      "visibilite": "public",
+      "rp_id": "RP-000021"
+    },
+    {
+      "id": "CAN-044",
+      "source_event": "EV-000068",
+      "source": "Sauvegarde 3, journal de séance et échange de jeu consolidés",
+      "statut": "revele",
+      "nom": "Fouille des deux hommes",
+      "type": "objet",
+      "description": "Sur chacun : 2 po, cimeterre, armure de cuir, arbalète légère, 10 carreaux. Ni document, ni clé, ni objet magique, ni clavette. Ils sont inconscients et non ligotés.",
+      "visibilite": "public",
+      "rp_id": "RP-000022"
     }
   ],
   "quetes": [
@@ -4045,11 +4216,19 @@
       "statut": "piste_connue",
       "titre": "La Deuxième Main",
       "objectif": "Rétablir écoulement ou éclaircir interruption, choisir à qui transmettre preuves.",
-      "prochaine_etape": "Avis public de rétablissement (18 po) ou preuves exploitables (8 po), non cumulables. Aucun mandat accepté. Démarche du greffier prévue demain, suivre échéances autonomes et sources crédibles.",
+      "prochaine_etape": "Vanne B ouverte à 1/3 au levier ; deux hommes de l'écluse assommés. Il reste deux graduations ; la réparation durable demande la clavette. Mitza ne sait pas où elle est. Aucun mandat accepté.",
       "canon_ids": [
         "CAN-102",
         "CAN-104",
-        "CAN-022"
+        "CAN-022",
+        "CAN-037",
+        "CAN-038",
+        "CAN-039",
+        "CAN-040",
+        "CAN-041",
+        "CAN-042",
+        "CAN-043",
+        "CAN-044"
       ],
       "dependance_ids": [
         "DEP-001",
@@ -4138,7 +4317,7 @@
       "statut": "ouverte",
       "titre": "Tour du Corbeau (exploration indépendante)",
       "objectif": "Explorer librement la tour; aucun mandat Ysarn.",
-      "prochaine_etape": "Au seuil de l’étage, passage autorisé; décider librement, garder différents accès et autres dangers autonomes.",
+      "prochaine_etape": "Tour explorée ; carnet et broche emportés. Piste possible : borne du Gué-Brun (acte de 630). Rien n'est imposé.",
       "canon_ids": [
         "CAN-027",
         "CAN-028",
@@ -4146,7 +4325,10 @@
         "CAN-030",
         "CAN-031",
         "CAN-032",
-        "CAN-033"
+        "CAN-033",
+        "CAN-034",
+        "CAN-035",
+        "CAN-036"
       ],
       "dependance_ids": [
         "DEP-004",
@@ -4180,9 +4362,9 @@
     },
     {
       "id": "DEP-003",
-      "source_event": null,
+      "source_event": "EV-000061",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "en_cours",
       "nom": "Manœuvre provisoire",
       "condition": "Accéder mécanisme escalier ou jauge, utiliser levier OBJ-039 ou moyen physique équivalent compatible",
       "cible": "Ouverture limitée provisoire",
@@ -4195,9 +4377,12 @@
         "Q-002"
       ],
       "canon_ids": [
-        "CAN-104"
+        "CAN-104",
+        "CAN-039",
+        "CAN-040",
+        "CAN-041"
       ],
-      "prochaine_etape": "Trouver outils et vérifier axe."
+      "prochaine_etape": "1/3 franchi ; deux graduations restantes au levier OBJ-039."
     },
     {
       "id": "DEP-002",
@@ -6834,9 +7019,9 @@
     },
     {
       "id": "REN-002",
-      "source_event": null,
+      "source_event": "EV-000064",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "resolue_pour_PJ",
       "objectif": "Confrontation possible Dorel, obtenir clavette",
       "terrain": "Atelier, établi couvert demi, portes 1,5 m",
       "participant_ids": [
@@ -6852,13 +7037,15 @@
         "LOT-004",
         "LOT-037"
       ],
-      "xp": 25
+      "xp": 25,
+      "xp_attribues": 25,
+      "resultat": "NPC-007 assommé par surprise (1 PV, Inconscient, repos court), sans alerte ; +25 PX une fois."
     },
     {
       "id": "REN-003",
-      "source_event": null,
+      "source_event": "EV-000067",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "resolue_pour_PJ",
       "objectif": "Confrontation possible Niles, éviter ou négocier",
       "terrain": "Atelier / route selon heure, positions réelles",
       "participant_ids": [
@@ -6872,7 +7059,9 @@
       "lot_ids": [
         "LOT-038"
       ],
-      "xp": 25
+      "xp": 25,
+      "xp_attribues": 25,
+      "resultat": "NPC-008 assommé par surprise (1 PV, Inconscient, repos court), sans alerte ; +25 PX une fois."
     },
     {
       "id": "REN-004",

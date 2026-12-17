@@ -139,3 +139,47 @@ Source : journal de séance, EV-000030 (fait résumé ; texte RP intégral non d
 ## CAN-033 — Autorisation du gardien
 Jeton présenté avant la ligne ; le gardien s’écarte et reprend son poste. Jeton conservé. Pas de franchissement déclaré ni d’armoire ouverte.
 RP-000014 : « Ton hypothèse était correcte : le jeton fait office d'autorisation de passage. Tu le conserves. »
+
+## CAN-034 — Carnet de signaux
+Carnet de la salle des signaux, notes de 629–630 : alerte venue de la rive nord attribuée à une erreur de bornage, puis ordre de vérification.
+RP-000015 : « Une entrée mentionne une alerte venue de la rive nord, attribuée à une erreur de bornage. »
+
+## CAN-035 — Étui de bronze vendu
+L'étui à cartes en bronze, trouvé vide, a été vendu 1 po 5 pa à l'écrivain public de la Plume de Cuivre, à Mérival. Ysarn avait refusé de l'acheter faute de provenance claire.
+Source : journal de séance, EV-000052 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-036 — Rectification de bornage au Gué-Brun
+Acte civil de 630 consulté aux archives : une borne mal placée au Gué-Brun (rive nord, à environ 2 km en aval du pont de Mérival, ancien chemin de halage) a été remise à sa place par un arpenteur. L'acte ne parle d'aucun signal militaire.
+RP-000016 : « Un relevé effectué par un arpenteur a permis de constater l'erreur »
+
+## CAN-037 — Écluse barrée par des hommes armés
+Olven et son aide, envoyés inspecter l'écluse, ont été refoulés par des hommes armés et rentrent à Mérival. Ils disent l'écluse propriété commune ; seul le greffier délivre un mandat.
+Source : journal de séance, EV-000056 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-038 — Pièce manquante de la roue
+Dans la chambre de vannage, la roue B est immobile : une pièce manque à la jonction de la roue et de son axe.
+RP-000017 : « Un logement vide à la jonction de la roue et de son axe »
+
+## CAN-039 — Sabotage volontaire
+La clavette a été démontée volontairement : pas de fracture, des marques d'outil. Une manœuvre provisoire au levier est possible, à ouvrir par graduations pour éviter une vague en aval.
+RP-000018 : « La pièce a été démontée volontairement. Il ne s'agit pas d'une panne accidentelle. »
+
+## CAN-040 — Levier de secours
+Un levier de secours en fer de 1,20 m, prévu pour actionner la roue désaccouplée, se trouvait dans le coffre à outils de la chambre de vannage.
+Source : journal de séance, EV-000060 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-041 — Vanne B ouverte au tiers
+Mitza a franchi la première des trois graduations au levier : l'écoulement reprend en partie. Le levier reste engagé sur la roue.
+Source : journal de séance, EV-000061 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-042 — Premier homme assommé
+Le premier homme descendu a été assommé par surprise, sans donner l'alerte. Il est inconscient mais vivant.
+RP-000020 : « Il s'effondre près du mécanisme, inconscient mais vivant, sans avoir donné l'alerte. »
+
+## CAN-043 — Le nom de Dorel
+Le second homme appelle le premier par le nom de Dorel. Il a ensuite été assommé à son tour, sans dégainer.
+RP-000021 : « — Dorel ? Qu'est-ce que tu fabriques ? »
+
+## CAN-044 — Fouille des deux hommes
+Sur chacun : 2 po, cimeterre, armure de cuir, arbalète légère, 10 carreaux. Ni document, ni clé, ni objet magique, ni clavette. Ils sont inconscients et non ligotés.
+RP-000022 : « Tu ne retrouves pas non plus la clavette manquante du mécanisme. »

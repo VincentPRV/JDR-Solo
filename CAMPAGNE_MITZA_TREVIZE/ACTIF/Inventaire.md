@@ -1,6 +1,6 @@
 # Mitza Trevize · Inventaire actif
 
-**42 po, 1 pa, 6 pc · capacité 60 kg · charge initiale 36,72 kg (charge actuelle exacte non calculable, cf. emplacement et poids non fixés)**
+**42 po, 8 pa, 6 pc · capacité 60 kg · charge initiale 36,72 kg (charge actuelle exacte non calculable, cf. emplacement et poids non fixés)**
 
 ## Prière de la garde
 
@@ -29,7 +29,7 @@ Les prix indiqués sont les tarifs unitaires du SRD en pièces de cuivre, hors r
 | OBJ-013 | Boîte à amadou | 1 | 0,5 | 50 | Sac | Boîte complète. |
 | OBJ-014 | Bougie | 10 | — | 1 | Sac | Bougies intactes. |
 | OBJ-015 | Cloche | 1 | — | 100 | Sac | Battant enveloppé pour le transport. |
-| OBJ-016 | Corde | 1 | 2,5 | 100 | Tour, RDC | Intacte, fixée à la poutre et déployée au dernier état attesté. |
+| OBJ-016 | Corde | 1 | 2,5 | 100 | Sac | Intacte, détachée de la poutre et récupérée. |
 | OBJ-017 | Huile | 7 | 0,5 | 10 | Sac | Flasques pleines. |
 | OBJ-018 | Lanterne à capote | 1 | 1 | 500 | Extérieur du sac | Éteinte et vide. |
 | OBJ-019 | Outre | 1 | 2,5 | 20 | Ceinture | Pleine au départ, 2 litres d’eau. |
@@ -50,13 +50,17 @@ Référence des valeurs et des poids — SRD 5.2.1, équipement. Attribution com
 | OBJ-100 | Copie de contrat signé et payé | 1 | Effets personnels de Mitza ; retour non inclus |
 | OBJ-122 | Jeton de bronze VEILLEUR DE SIGNAUX | 1 | Mitza ; conservé, autorise garde de S3 |
 | OBJ-132 | Plaquette de la réserve | 1 | Mitza ; inscription citerne et dalle aux trois encoches |
-| OBJ-133 | Coffre de réserve | 1 | Ouvert, déposé près de la trappe du RDC ; possession matérielle Mitza ; droit de propriété non tranché |
-| OBJ-123 | Bourse 9 po, 12 pa | 1 | Dernier état : dans coffre ; crédit unique dans solde, ne pas ajouter à nouveau |
-| OBJ-124 | Potion de guérison scellée, non consommée | 1 | Dernier état : dans coffre |
-| OBJ-125 | Étui de bronze | 1 | Dernier état : dans coffre ; non ouvert |
+| OBJ-133 | Coffre de réserve | 1 | Laissé vide et ouvert au RDC de la Tour du Corbeau |
+| OBJ-123 | Bourse 9 po, 12 pa | 1 | Sur Mitza ; crédit unique dans le solde, ne pas ajouter à nouveau |
+| OBJ-124 | Potion de guérison scellée, non consommée | 1 | Sur Mitza |
+| OBJ-125 | Étui de bronze (vide) | 0 | Vendu 1 po 5 pa à l'écrivain public de la Plume de Cuivre, Mérival, le 19 Lin |
+| OBJ-127 | Carnet de signaux (629–630) | 1 | Sur Mitza ; lu |
+| OBJ-129 | Broche de bronze au corbeau | 1 | Sur Mitza ; aucun effet testé |
 
-Aucun objet de l'armoire ni du gardien acquis. Aucun matériau ajouté rétrospectivement. Aucun autre objet perdu, vendu ou consommé d'après les faits consignés.
+Coffret de bois de l'armoire laissé vide sur place. Butin des deux hommes assommés à l'écluse (2 po, cimeterre, armure de cuir, arbalète légère et 10 carreaux chacun) : **pas encore pris**, la décision du joueur est en attente de résolution. Aucun autre objet perdu, vendu ou consommé d'après les faits consignés.
 
 ## Comptes de jeu
 
-22 po initiales + 4 po sauvetage + 6 po escorte − 4 pc bière + 9 po + 12 pa cache = **42 po 1 pa 6 pc** (4216 pc).
+22 po initiales + 4 po sauvetage + 6 po escorte − 4 pc bière + 9 po + 12 pa cache = 42 po 1 pa 6 pc (4216 pc).
+
+Depuis la sauvegarde 2 : − 5 pa couchage au Dernier Feu − 3 pa petit-déjeuner + 1 po 5 pa vente de l'étui = **42 po 8 pa 6 pc** (4286 pc).
