@@ -16,3 +16,7 @@ _(vide : consolidé dans la sauvegarde 7)_
 - [29 Lin, 7 h, échoppe de Rosalie Fauque, Mérival] OBJET / ARGENT : achats choisis par le joueur (dormir, manger, attacher) : sac de couchage 1 po, 2 rations 1 po (6 rations), 1 paire de menottes 2 po. Total 4 po. Solde 2127 − 400 = 1727 pc (17 po 2 pa 7 pc).
 - [29 Lin, 8 h – 14 h, Plume de Cuivre] ARGENT / PROMESSE : pages 3 à 8 copiées (8/21). Lot 1 complet à la page 5 : Anselme paie les pages 2 à 5, 2 po. Solde 1927 pc (19 po 2 pa 7 pc). Pages 6 à 8 dues au lot suivant ; le masque (2 pages) se règle à sa remise.
 - [29 Lin, 7 h, échoppe de Rosalie Fauque] CORRECTION OBJET / ARGENT : le joueur ajoute un grappin, 2 po (2 kg), acheté avec le reste à 7 h. Solde final après la paie d'Anselme : 1927 − 200 = 1727 pc (17 po 2 pa 7 pc).
+- [29 Lin, 7 h] CORRECTION OBJET / ARGENT : le joueur ne voulait pas de menottes (sa corde suffit). Pas de menottes achetées : achats réels = sac de couchage 1 po, 2 rations 1 po, grappin 2 po (4 po). Solde rectifié après la paie d'Anselme : 1927 pc (19 po 2 pa 7 pc).
+- [29 Lin] CORRECTION : nuit noire vers 19 h 45 (et non 18 h 30), coucher du soleil vers 19 h 15.
+- [29 Lin, 14 h 30 – 18 h 30, Broc Fendu] SCÈNE : transe dans la salle commune (Ossa ne fait rien payer). Repos long accompli.
+- [29 Lin, 19 h 45] SCÈNE : Mitza quitte Mérival de nuit vers la carrière de la Chaux-Rousse, par le bois qui la borde, pour trouver les brigands.
