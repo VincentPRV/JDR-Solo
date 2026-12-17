@@ -217,3 +217,75 @@ Aucun document, aucune clé, aucun objet magique.
 Tu ne retrouves pas non plus la clavette manquante du mécanisme.
 
 Les deux hommes respirent normalement, mais restent inconscients et ne sont pas ligotés.
+
+## RP-000023 — La vanne B ouverte en entier
+
+La vanne B est **ouverte en entier**. Le ruissellement devient un vrai courant qui file vers l'aval sous la passerelle. Contre le mur, la ligne mouillée sur la pierre commence déjà à descendre, presque rien, un ongle peut-être. Le levier tient la roue en place. Tu sais que ce n'est pas une réparation. Sans la pièce manquante, quelqu'un devra surveiller la roue matin et soir, et un mauvais choc pourrait la faire céder.
+
+## RP-000024 — Vente à la Forge aux Lézards
+
+— Retrouvé, hein. Avec la pluie qu'il fait, tout le monde « retrouve » des choses que la rivière remonte. — Elle n'insiste pas. — Tant que personne ne débarque ici en gueulant que c'est à lui, ça me va.
+
+Elle disparaît dans l'arrière-boutique et revient avec une cassette de fer. Elle compte les pièces sur l'établi, en piles de cinq, et pousse vers toi **60 pièces d'or et 5 pièces d'argent**.
+
+— Si un jour tu veux mieux que ton cuir, j'ai un clouté à ta taille. Quarante-cinq. Et je ne fais pas crédit.
+
+## RP-000025 — L'écluse vide et la seconde vanne refermée
+
+**Le toit est vide.** Personne sous le petit abri, personne contre la cheminée. Le seuil de l'atelier est désert lui aussi, la porte entrouverte.
+
+**Et l'écluse ne chante plus à deux voix.** Tu tends l'oreille pour être sûre. Il n'y a de nouveau qu'un seul grondement, celui de la première vanne. Dans le canal de fuite, la langue d'eau lisse que tu avais regardée filer vers les Jardins a disparu.
+
+## RP-000026 — L'avis du greffe
+
+> **AVIS DU GREFFE.** Restitution de la clavette de la vanne B à la Chancellerie du Pont : **dix pièces d'or**. Tout renseignement menant à **Dorel Mainsèches**, ancien contremaître de l'écluse : **deux pièces d'or**. *Sercan du Môle, greffier.*
+
+## RP-000027 — Sercan et le billet de rançon
+
+— Pourquoi on dérange votre fantôme ? À cause de Dorel Mainsèches. Il était contremaître de l'écluse jusqu'au onze de ce mois. Je l'ai fait renvoyer pour des factures gonflées : du suif payé trois fois, des cordages jamais livrés. Il l'a mal pris. Le dix-sept au soir, il a démonté la pièce qui relie la roue à la vanne. Le dix-huit à midi, un de ses hommes a déposé ce billet au guichet.
+
+— Soixante pièces d'or pour rendre la pièce. Sinon, il partait avec. — Il range le billet. — La commune ne paie pas ceux qui la rançonnent.
+
+— Votre fantôme reste un témoin sans nom. Vous avez ma parole, et je la tiens, c'est mon métier.
+
+## RP-000028 — Le vote du droit de rive
+
+— La libre circulation, à une pièce d'argent par barge.
+
+Sept mains se lèvent. Deux échevins ont attendu une seconde de trop avant de lever la leur.
+
+## RP-000029 — Au coin du feu du moulin
+
+— Sercan ? — Dorel a un petit rire sans joie. — Il compte les clous. Il ne paiera pas soixante. Il ne paiera même pas six. On part demain, à cinq heures, par le chemin du nord. À Chante-Quille, un fondeur la prendra au poids.
+
+— Elle aura sa part quand on aura vendu. — Un froissement de toile, une main qu'on pose sur quelque chose. — La pièce est dans mon sac. Et le sac ne me quitte pas.
+
+## RP-000030 — La vérité de Tess
+
+— Je m'appelle Tess. Je chassais pour vivre, sur les hauteurs. L'an dernier, ma maison a brûlé, avec les peaux de tout l'hiver dedans. Depuis, je dois de l'argent à des gens qui ne sont pas patients. — Elle avale sa salive. — Dorel avait « une affaire ». J'y ai mis mes cinq dernières pièces d'or pour avoir une part. Je faisais le guet sur le toit. Je ne l'ai pas vu démonter la pièce, il l'avait déjà fait quand je suis arrivée.
+
+— Dix-huit. Dix-huit pièces d'or. À un prêteur de Hautes-Tresses. Avant la fin du mois.
+
+## RP-000031 — Les aveux de Niles
+
+— Le dix-sept au soir, vers huit heures, on est descendus dans la chambre de vannage. Lui démontait, moi je tenais la lanterne. Après, j'ai porté la pièce jusqu'à l'atelier. Le billet, c'est moi qui l'ai écrit, parce que Dorel écrit comme un cochon. Il dictait.
+
+— Je connais ce moulin : j'y ai été apprenti quand j'étais gamin, chez le vieux Bréhal, avant qu'il meure. Après, j'ai fini chez maître Jorre, à Hautes-Tresses. Je lui dois sept pièces pour une meule que j'ai fendue.
+
+## RP-000032 — La version de Dorel
+
+— Douze ans. — Il le dit comme on pose un chiffre en bas d'une colonne. — Il m'a viré, et il a gardé mon dernier mois de gages « en restitution ». — À mon compte, ils me doivent soixante. Alors oui, j'ai démonté leur pièce. Moi. Personne d'autre.
+
+## RP-000033 — Libération de Tess et Niles
+
+Ta lame passe sous la corde. Un coup sec, et les liens de Tess tombent. Puis ceux de Niles. Dorel reste attaché au chêne.
+
+Tu comptes les pièces dans ta paume. **Dix-huit pièces d'or** dans la main de Tess. **Sept** dans celle de Niles.
+
+— Je n'oublie pas.
+
+## RP-000034 — La clavette rendue à l'écluse
+
+Tu sors la clavette de ton sac et tu la poses dans les mains de Corwin. Le bronze est froid, et plus lourd qu'il ne s'y attendait.
+
+— Hé ! — crie-t-il dans ton dos. — Ton nom ! Pour la prime, il faut passer au greffe ! Dix pièces d'or, ma belle, on ne crache pas dessus !

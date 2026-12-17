@@ -1,6 +1,6 @@
 # Mitza Trevize
-**Fiche active · PJ-001 · 18 Lin 643, après 20:57**  
-Elfe drow • Roublarde 1 • 225 / 300 PX
+**Fiche active · PJ-001 · 20 Lin 643, vers 17 h 05**  
+Elfe drow • Roublarde 1 / Clerc 1 (niveau 2) • 325 / 900 PX
 
 ## Ce que tu as établi
 
@@ -16,8 +16,8 @@ Roublarde niveau 1 uniquement. Devenir prêtresse-guerrière de la Lune est une 
 
 ## Caractéristiques retenues · Achat de 27 points
 
-**Acolyte • 10 / 10 PV • CA 13 en cuir • Initiative +2 • Vitesse 9 m**  
-Taille M • Dé de vie 1d8 • Maîtrise +2 • Perception passive 17
+**Acolyte • 17 / 17 PV • CA 14 en cuir clouté • Initiative +2 • Vitesse 9 m**  
+Taille M • Dés de vie 2d8 • Maîtrise +2 • Perception passive 17
 
 | Caractéristique | Base | Acolyte | Total | Mod. | Sauvegarde |
 |---|---:|---:|---:|---:|---:|
@@ -56,6 +56,12 @@ Sagesse pour le lignage et le don. DD 13, attaque de sort +5. Aucun emplacement 
 - Assistance (don d’Acolyte) — Action, contact, voix et gestes. Sous concentration pendant une minute au maximum, +1d4 à chaque test associé à la compétence choisie.
 - Thaumaturgie (don d’Acolyte) — Action, 9 m, voix seule, sans concentration. Bruit fantôme, jeu avec le feu, ouverture ou claquement d’une porte ou fenêtre non verrouillée, secousse inoffensive, voix retentissante ou yeux modifiés. Voix retentissante donne l’Avantage aux tests de Charisme (Intimidation) pendant une minute.
 
+### Clerc 1 · niveau 2, choisi le 20 Lin 643
+
+Multiclassage SRD : PV fixes 5 + 2 (17 PV max). Formation aux armures intermédiaires et aux boucliers. **Ordre divin : Thaumaturge** (un sort mineur de plus ; +3 aux tests d'Intelligence (Arcanes et Religion)). Sorts de clerc par la Sagesse : DD 13, attaque +5. **2 emplacements de niveau 1.**
+- Sorts mineurs de clerc : flamme sacrée, lumière, résistance, stabilisation (Assistance et Thaumaturgie déjà connus par Acolyte).
+- Sorts préparés (modifiables après un repos long) : soins, mot de guérison, rayon traçant, sanctuaire.
+
 ### Sort de niveau 1 validé · Initié à la magie (Clerc)
 
 **Bouclier de la foi · 1/1 par repos long · Inactif**  
@@ -63,7 +69,7 @@ Action bonus, portée 18 m. Une créature au choix, y compris toi, gagne +2 à l
 
 ### Effets personnels · [Inventaire détaillé](Inventaire.md)
 
-Roublarde, option B. Sur 100 po, cimeterre (25) et épée courte (10), armure de cuir (10), outils de voleur (25). Reste 30 po. Acolyte, option A. Matériel de calligraphe, livre de prières, symbole sacré, dix feuilles de parchemin dont une portant une prière lunaire, robe et 8 po. Achat du paquetage de cambrioleur pour 16 po. **Solde de création : 22 po. Solde actuel : 42 po, 8 pa, 6 pc.**
+Roublarde, option B. Sur 100 po, cimeterre (25) et épée courte (10), armure de cuir (10), outils de voleur (25). Reste 30 po. Acolyte, option A. Matériel de calligraphe, livre de prières, symbole sacré, dix feuilles de parchemin dont une portant une prière lunaire, robe et 8 po. Achat du paquetage de cambrioleur pour 16 po. **Solde de création : 22 po. Solde actuel : 57 po, 9 pa, 3 pc.**
 
 Dans le paquetage, sac à dos, billes, boîte à amadou, dix bougies, cloche, corde, sept flasques d’huile, lanterne à capote, outre, pied-de-biche et cinq jours de rations. Phosphore et prière à portée de main. Charge initiale d’environ 36,72 kg sur 60 kg. Charge actuelle exacte à vérifier : corde déployée, coffre et contenus déposés au RDC lors du dernier état attesté; monnaie et acquisitions détaillées dans Inventaire.md.
 
@@ -76,4 +82,4 @@ Cette œuvre inclut du matériel issu du System Reference Document 5.2.1 (« SRD
 
 ## État au point de reprise
 
-Niveau 1, 275/300 PX, 10/10 PV, CA 15 sous Bouclier de la foi (concentration en cours ; usage gratuit 0/1 jusqu'au prochain repos long), DV 1/1 d8, aucun emplacement, aucune dépense de rations/huile/munitions attestée. Repos long pris la nuit du 18 au 19 Lin au Dernier Feu. 19 Lin vers midi, chambre de vannage de l'écluse : deux hommes assommés et fouillés, vanne B ouverte à un tiers au levier. Décision de prise de butin et de retour au mécanisme en attente.
+Niveau 2 (Roublarde 1 / Clerc 1), 325/900 PX, 17/17 PV, CA 14 (cuir clouté), DV 2/2, Bouclier de la foi 1/1, emplacements 2/2. Repos long pris la nuit du 19 au 20 Lin au Broc Fendu. 20 Lin 643 vers 17 h 05, sur la digue de l'écluse vers Mérival, encapuchonnée : elle vient de remettre Dorel et la clavette au garde Corwin sans donner son nom. Prochaine décision libre.

@@ -183,3 +183,51 @@ RP-000021 : « — Dorel ? Qu'est-ce que tu fabriques ? »
 ## CAN-044 — Fouille des deux hommes
 Sur chacun : 2 po, cimeterre, armure de cuir, arbalète légère, 10 carreaux. Ni document, ni clé, ni objet magique, ni clavette. Ils sont inconscients et non ligotés.
 RP-000022 : « Tu ne retrouves pas non plus la clavette manquante du mécanisme. »
+
+## CAN-045 — Vanne B ouverte en entier
+Le 19 Lin vers midi, Mitza a ouvert la vanne B en entier au levier. L'eau baisse, mais c'est provisoire : sans la pièce, la roue doit être surveillée matin et soir.
+RP-000023 : « Tu sais que ce n'est pas une réparation. Sans la pièce manquante, quelqu'un devra surveiller la roue matin et soir »
+
+## CAN-046 — Vente chez Nera et cuir clouté
+Nera Voutefine, à la Forge aux Lézards, a racheté l'équipement des deux hommes 60 po 5 pa sans poser plus de questions, puis a vendu à Mitza une armure de cuir clouté 45 po et repris son ancien cuir 5 po.
+RP-000024 : « Si un jour tu veux mieux que ton cuir, j'ai un clouté à ta taille. Quarante-cinq. »
+
+## CAN-047 — Écluse vide, vanne refermée
+Le 19 vers 16 h, l'escorte d'Olven trouve l'écluse vide ; la seconde vanne avait été refermée. Olven l'a rouverte au levier ; deux soldats gardent l'écluse.
+RP-000025 : « Il n'y a de nouveau qu'un seul grondement, celui de la première vanne. »
+
+## CAN-048 — Avis du greffe
+Affiché le 20 Lin : 10 po pour la restitution de la clavette à la Chancellerie du Pont, 2 po pour un renseignement menant à Dorel Mainsèches.
+RP-000026 : « Restitution de la clavette de la vanne B à la Chancellerie du Pont : **dix pièces d'or**. »
+
+## CAN-049 — Renvoi de Dorel et rançon
+Selon Sercan, Dorel, contremaître renvoyé le 11 Lin pour factures gonflées, a démonté la pièce le 17 au soir ; un de ses hommes a déposé le 18 un billet exigeant 60 po. La commune refuse de payer. Sercan cite Mitza comme témoin, sans nom.
+RP-000027 : « Soixante pièces d'or pour rendre la pièce. Sinon, il partait avec. »
+
+## CAN-050 — Droit de rive voté
+Le 20 Lin à 11 h, le conseil adopte la libre circulation à une pièce d'argent par barge, sept voix contre cinq, contre le bail exclusif du Bourdon.
+RP-000028 : « Sept mains se lèvent. »
+
+## CAN-051 — Plan des Étais au moulin
+Au Moulin Bréhal, Dorel voulait partir le 21 à cinq heures vers Chante-Quille et vendre la pièce au poids ; il la gardait dans son sac.
+RP-000029 : « La pièce est dans mon sac. Et le sac ne me quitte pas. »
+
+## CAN-052 — Dette de Tess
+Tess, chasseuse, a perdu sa maison dans un incendie ; elle doit 18 po à un prêteur de Hautes-Tresses avant la fin du mois. Elle faisait le guet et n'a pas vu le démontage. Mitza l'a jugée sincère.
+RP-000030 : « Dix-huit. Dix-huit pièces d'or. À un prêteur de Hautes-Tresses. Avant la fin du mois. »
+
+## CAN-053 — Aveux de Niles
+Niles tenait la lanterne pendant le démontage du 17 et a écrit le billet sous la dictée de Dorel. Ancien apprenti du Moulin Bréhal, il doit 7 po à maître Jorre de Hautes-Tresses. Mitza l'a jugé sincère.
+RP-000031 : « Lui démontait, moi je tenais la lanterne. »
+
+## CAN-054 — Version de Dorel
+Dorel assume seul le démontage. Il dit avoir servi douze ans et qu'on lui a retenu ses gages ; les soixante pièces qu'on lui devrait relèvent, selon l'intuition de Mitza, de la rancune.
+RP-000032 : « Alors oui, j'ai démonté leur pièce. Moi. Personne d'autre. »
+
+## CAN-055 — Tess et Niles libérés
+Mitza a libéré Tess et Niles et leur a donné 18 po et 7 po pour leurs dettes. Dorel est resté prisonnier. Tess lui a dit qu'elle n'oubliait pas.
+RP-000033 : « Un coup sec, et les liens de Tess tombent. Puis ceux de Niles. Dorel reste attaché au chêne. »
+
+## CAN-056 — Clavette rendue
+Le 20 Lin vers 17 h, Mitza a remis Dorel et la clavette au garde Corwin, à l'écluse, et est repartie sans donner son nom. La prime de 10 po n'a pas été perçue.
+RP-000034 : « Tu sors la clavette de ton sac et tu la poses dans les mains de Corwin. »

@@ -1,6 +1,6 @@
 # Mitza Trevize · Inventaire actif
 
-**42 po, 8 pa, 6 pc · capacité 60 kg · charge initiale 36,72 kg (charge actuelle exacte non calculable, cf. emplacement et poids non fixés)**
+**57 po, 9 pa, 3 pc · capacité 60 kg · charge initiale 36,72 kg (charge actuelle exacte non calculable, cf. emplacement et poids non fixés)**
 
 ## Prière de la garde
 
@@ -16,7 +16,7 @@ Les prix indiqués sont les tarifs unitaires du SRD en pièces de cuivre, hors r
 |---|---|---:|---:|---:|---|---|
 | OBJ-001 | Cimeterre | 1 | 1,5 | 2500 | Ceinture | Coup double |
 | OBJ-002 | Épée courte | 1 | 1 | 1000 | Ceinture | Ouverture |
-| OBJ-003 | Armure de cuir | 1 | 5 | 1000 | Sur soi | Cuir brun noir, bordures reprises à la main. CA 13 avec la Dextérité actuelle. |
+| OBJ-003 | Armure de cuir | 0 | 5 | 1000 | Vendue | Revendue 5 po à Nera Voutefine le 19 Lin, remplacée par OBJ-140. |
 | OBJ-004 | Outils de voleur | 1 | 0,5 | 2500 | Ceinture | Étui de cuir souple à rabat. |
 | OBJ-005 | Matériel de calligraphe | 1 | 2,5 | 1000 | Sac | Coffret étroit dont le couvercle porte des essais de lettres minuscules. |
 | OBJ-006 | Livre de prières | 1 | 2,5 | 2500 | Sac | Les Heures sans ciel. Reliure indigo. À la page des absents, une main enfantine a dessiné un croissant à quatre pattes. Auteur inconnu. |
@@ -56,11 +56,14 @@ Référence des valeurs et des poids — SRD 5.2.1, équipement. Attribution com
 | OBJ-125 | Étui de bronze (vide) | 0 | Vendu 1 po 5 pa à l'écrivain public de la Plume de Cuivre, Mérival, le 19 Lin |
 | OBJ-127 | Carnet de signaux (629–630) | 1 | Sur Mitza ; lu |
 | OBJ-129 | Broche de bronze au corbeau | 1 | Sur Mitza ; aucun effet testé |
+| OBJ-140 | Armure de cuir clouté | 1 | Sur soi ; achetée 45 po à Nera le 19 Lin ; CA 12 + Dex (14), 6,5 kg |
 
-Coffret de bois de l'armoire laissé vide sur place. Butin des deux hommes assommés à l'écluse (2 po, cimeterre, armure de cuir, arbalète légère et 10 carreaux chacun) : **pas encore pris**, la décision du joueur est en attente de résolution. Aucun autre objet perdu, vendu ou consommé d'après les faits consignés.
+Coffret de bois de l'armoire laissé vide sur place. Butin des deux hommes de l'écluse (LOT-037, LOT-038) : pris le 19 Lin, 4 po crédités, le reste revendu 60 po 5 pa à Nera Voutefine. Clavette OBJ-023 reprise à Dorel le 20 Lin et remise au garde Corwin à l'écluse. Bourses de Dorel (14 po 7 pa) et de Tess (2 po) créditées ; 25 po donnés à Tess (18) et Niles (7). Armes des Étais laissées au moulin. Aucun autre objet perdu, vendu ou consommé d'après les faits consignés.
 
 ## Comptes de jeu
 
 22 po initiales + 4 po sauvetage + 6 po escorte − 4 pc bière + 9 po + 12 pa cache = 42 po 1 pa 6 pc (4216 pc).
 
 Depuis la sauvegarde 2 : − 5 pa couchage au Dernier Feu − 3 pa petit-déjeuner + 1 po 5 pa vente de l'étui = **42 po 8 pa 6 pc** (4286 pc).
+
+Depuis la sauvegarde 3 : 4286 + 400 (bourses de l'écluse) + 6050 (vente à Nera) − 4500 (cuir clouté) + 500 (ancien cuir) − 53 (lit et soupe) − 60 (deux repas) + 1670 (bourses de Dorel et Tess) − 2500 (dons à Tess et Niles) = **57 po 9 pa 3 pc** (5793 pc).

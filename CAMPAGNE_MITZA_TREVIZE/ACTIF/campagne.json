@@ -12,15 +12,15 @@
     "reference_git": "885aa2a5adf1a8274698f133bfff943432b9153e"
   },
   "etat": {
-    "date": "19 Lin 643",
-    "heure": "vers midi, quelques minutes après la première graduation (minute exacte non attestée)",
+    "date": "20 Lin 643",
+    "heure": "vers 17 h 05",
     "lieu_id": "L-005",
     "chapitre_id": "CH-001",
     "combat_id": null,
-    "dernier_evenement": "EV-000069",
-    "dernier_rp": "RP-000022",
-    "action_en_attente": "Écluse L-005, chambre de vannage. Dorel (NPC-007) et le second homme (NPC-008) assommés (1 PV, Inconscient, réveil environ 1 h après), fouillés, non ligotés, derrière le mécanisme. Levier OBJ-039 engagé, vanne B ouverte à 1/3 (2 graduations restantes, DEP-003). Bouclier de la foi actif (concentration, CA 15). Le joueur vient de dire « je prend ce qui peu etre utile ou se revendre et je retourne réparé le mécanisme » : NON RÉSOLU, rien crédité. Tess (NPC-009) et le reste du monde selon leurs fiches et échéances. 10/10 PV, 275/300 PX, 4286 pc.",
-    "temps_ecoule_depuis_creation": "Du 18 Lin 07:10 au 19 Lin vers midi, environ 29 h ; minutes exactes non attestées"
+    "dernier_evenement": "EV-000088",
+    "dernier_rp": "RP-000034",
+    "action_en_attente": "Mitza vient de remettre la clavette au garde Corwin et repart encapuchonnée sur la digue vers Mérival, sans avoir donné son nom. Prochaine décision libre. 17/17 PV, 325 PX, 5793 pc.",
+    "temps_ecoule_depuis_creation": "Du 18 Lin 07:10 au 20 Lin vers 17 h 05, environ 58 h"
   },
   "pj": [
     {
@@ -31,15 +31,15 @@
       "nom": "Mitza Trevize",
       "histoire": "Drow de 78 ans, Avel en Sélithre; rescapée de la catastrophe connue du 16 Lin 643. Aucun avenir décidé. Origines, culture, portrait, religion et connaissances intégralement conservés d’après CREATION.",
       "fiche": {
-        "niveau": 1,
-        "classe": "Roublarde",
+        "niveau": 2,
+        "classe": "Roublarde 1 / Clerc 1",
         "historique": "Acolyte",
         "espece": "Elfe drow",
-        "ca": 13,
-        "pv_max": 10,
-        "pv_actuels": 10,
-        "xp": 275,
-        "prochain_niveau": 300,
+        "ca": 14,
+        "pv_max": 17,
+        "pv_actuels": 17,
+        "xp": 325,
+        "prochain_niveau": 900,
         "initiative": 2,
         "caracteristiques": {
           "FOR": 8,
@@ -69,10 +69,10 @@
         "perception_passive": 17,
         "maitrise": 2,
         "ressources": {
-          "DV": "1/1 d8",
-          "bouclier_de_la_foi": "0/1 (lancé à l’écluse, voir EV-000062)",
-          "concentration": "Bouclier de la foi sur Mitza (+2 CA, CA 15), max 10 min depuis son lancement vers midi",
-          "emplacements": 0,
+          "DV": "2/2 (1d8 + 1d8)",
+          "bouclier_de_la_foi": "1/1",
+          "concentration": null,
+          "emplacements": "2/2 niveau 1 (Clerc)",
           "epuisement": 0,
           "inspiration": "non acquise",
           "munitions": 0,
@@ -101,11 +101,12 @@
         "capacites": [
           "Attaque sournoise 1d6/tour si conditions",
           "Ascendance féerique, Transe, expertise",
-          "Assistance, Thaumaturgie, Lumières dansantes; Bouclier de la foi action bonus concentration max 10 min +2 CA; DD 13, attaque sort +5"
+          "Acolyte : Assistance, Thaumaturgie ; Lumières dansantes ; Bouclier de la foi 1/repos long",
+          "Clerc 1 (Thaumaturge) : sorts mineurs flamme sacrée, lumière, résistance, stabilisation ; préparés soins, mot de guérison, rayon traçant, sanctuaire ; DD 13, attaque +5 ; armures intermédiaires et boucliers ; Religion et Arcanes +3 (Ordre)"
         ],
-        "etat": "Indemne 10/10 PV ; CA 15 sous Bouclier de la foi (concentration). Chambre de vannage de l'écluse L-005, près des deux hommes inconscients ; déclaration de prise de butin et de retour au mécanisme en attente (EV-000069)."
+        "etat": "17/17 PV, CA 14 (cuir clouté). 20 Lin 643 vers 17 h 05, sur la digue de l'écluse vers Mérival, encapuchonnée, après avoir rendu la clavette."
       },
-      "dernier_evenement_etat": "EV-000069"
+      "dernier_evenement_etat": "EV-000088"
     }
   ],
   "pnj": [
@@ -168,7 +169,7 @@
     },
     {
       "id": "NPC-004",
-      "source_event": "EV-000015",
+      "source_event": "EV-000079",
       "source": "Dossier MJ, chapitre 1",
       "statut": "actif",
       "nom": "Sercan du Môle",
@@ -178,7 +179,7 @@
       "connaissances": "Connaît prénom Mitza et son engagement d’escorte, sans son passé.",
       "attitude": "Indifférent",
       "lieu_id": "L-015",
-      "interaction": "A expliqué avis et mécanismes; pas d’inspection accélérée, aucune promesse signée.",
+      "interaction": "20 Lin : entend le « fantôme » (Mitza), promet de la citer comme témoin sans nom, reçoit les noms Dorel, Niles, Darsen ; préside les votes avec le conseil.",
       "prochaine_action": {
         "date": "19 Lin 643 09:00",
         "action": "Saisir artisans si aucune nouvelle selon plan."
@@ -224,56 +225,56 @@
     },
     {
       "id": "NPC-007",
-      "source_event": "EV-000064",
+      "source_event": "EV-000088",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "inconscient",
+      "statut": "prisonnier",
       "nom": "Dorel Mainsèches",
       "role": "chef des Étais",
       "histoire": "Ex-contremaître renvoyé pour fraude; a commandé démontage et détient pièce",
       "motivation": "60 po et départ avant patrouille; refuse mourir pour pièce, négocie (15 po puis 10 si pression), se rend devant saisie crédible. Voix en chiffres.",
       "connaissances": "A démonté clavette OBJ-023 avec Niles, sait où elle est; ignore projet garnison. N'a pas vu qui l'a frappé (pris par surprise).",
-      "attitude": "Inconscient ; hostile au réveil probable, selon sa fiche",
+      "attitude": "Hostile mais résigné",
       "lieu_id": "L-005",
-      "interaction": "Assommé par Mitza dans la chambre de vannage (EV-000064), fouillé, non ligoté, derrière le mécanisme.",
+      "interaction": "Assommé deux fois par Mitza (19 et 20 Lin), ligoté, remis aux gardes de l'écluse le 20 vers 17 h ; ignore qui est Mitza.",
       "prochaine_action": {
-        "date": "19 Lin 643, environ 1 h après l'assommage",
-        "action": "Fin du repos court : reprend conscience à 1 PV (SRD, Assommer une créature), sauf si ligoté, soigné ou autrement empêché ; agit alors selon sa fiche."
+        "date": "20 Lin 643 soir",
+        "action": "Conduit au greffe de Mérival par Olven ; sort décidé par le conseil."
       }
     },
     {
       "id": "NPC-008",
-      "source_event": "EV-000067",
+      "source_event": "EV-000087",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "inconscient",
+      "statut": "libre",
       "nom": "Niles Ocre",
       "role": "Étais, bandit humain",
       "histoire": "Ancien apprenti moulin, paie dette, se croit travailleur",
       "motivation": "Argent et vie; refuse tuer civil désarmé sur ordre; accepte témoigner contre sécurité crédible; n’abandonne pas ses outils sans compensation. Voix rapide.",
-      "connaissances": "A vu Dorel enlever clavette; a écrit message; connaît drainage latéral, ignore cache monétaire. N'a pas vu Mitza avant d'être assommé.",
-      "attitude": "Inconscient ; hostile au réveil probable, selon sa fiche",
-      "lieu_id": "L-005",
-      "interaction": "Assommé par Mitza dans la chambre de vannage (EV-000067), fouillé, non ligoté, derrière le mécanisme.",
+      "connaissances": "Tout le démontage ; ignore le nom et le visage de Mitza (encapuchonnée, deux lames).",
+      "attitude": "Amical (libéré et payé par Mitza)",
+      "lieu_id": "L-023",
+      "interaction": "Rendu le 20 Lin, a tout avoué, libéré avec 7 po pour payer maître Jorre.",
       "prochaine_action": {
-        "date": "19 Lin 643, environ 1 h après l'assommage",
-        "action": "Fin du repos court : reprend conscience à 1 PV (SRD, Assommer une créature), sauf si ligoté, soigné ou autrement empêché ; agit alors selon sa fiche."
+        "date": "21 Lin 643",
+        "action": "Va à Hautes-Tresses payer sa dette avec Tess."
       }
     },
     {
       "id": "NPC-009",
-      "source_event": null,
+      "source_event": "EV-000087",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "libre",
       "nom": "Tess Chant-de-Ronce",
       "role": "Étais, guetteuse",
       "histoire": "Chasseuse endettée après incendie, doute de rançon",
       "motivation": "Récupérer ses mises; refuse rester enfermée ou sacrifier Niles. Exige 3 po pour simple guidage hors barrage si désengagée. Voix laconique.",
-      "connaissances": "A entendu instructions Dorel, pas assisté au vol. Connaît sortie haute et repère patrouille.",
-      "attitude": "Indifférente sauf intrusion armée",
-      "lieu_id": "L-005",
-      "interaction": "aucune",
+      "connaissances": "A entendu instructions de Dorel ; ignore le nom et le visage de Mitza.",
+      "attitude": "Amicale (« Je n'oublie pas »)",
+      "lieu_id": "L-023",
+      "interaction": "Blessée (4 PV) et rendue le 20 Lin ; libérée avec 18 po pour sa dette ; a repris cimeterre, arbalète et carreaux.",
       "prochaine_action": {
-        "date": "18 Lin 643 09:00",
-        "action": "Monte au toit guetter; fuit si deux complices neutralisés."
+        "date": "avant fin Lin 643",
+        "action": "Paie le prêteur de Hautes-Tresses, reste avec Niles."
       }
     },
     {
@@ -332,9 +333,9 @@
     },
     {
       "id": "NPC-013",
-      "source_event": null,
+      "source_event": "EV-000074",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Nera Voutefine",
       "role": "artisane naine",
       "histoire": "Forge et vend armures via sellier; dessine jouets articulés",
@@ -342,7 +343,7 @@
       "connaissances": "Actualité par clients; ignore vérité écluse.",
       "attitude": "Indifférente",
       "lieu_id": "L-013",
-      "interaction": "aucune",
+      "interaction": "19 Lin : achète le lot des Étais 60 po 5 pa (Tromperie réussie de Mitza), vend le cuir clouté 45 po, reprend l'ancien cuir 5 po.",
       "prochaine_action": {
         "date": "18 Lin 643 08:00",
         "action": "Ouvre boutique, commande cuir 19 Lin si vente."
@@ -891,7 +892,7 @@
     },
     {
       "id": "NPC-044",
-      "source_event": "EV-000056",
+      "source_event": "EV-000088",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
       "statut": "actif",
       "nom": "Olven",
@@ -901,7 +902,7 @@
       "connaissances": "Mécanismes selon bureau, pas origine PJ",
       "lieu_id": "L-015",
       "attitude": "indifférent",
-      "interaction": "19 Lin vers 11 h 20 : croise Mitza sur la route ; refoulé de l'écluse par des hommes armés, refuse de la suivre, rentre faire son rapport au greffe.",
+      "interaction": "19 Lin : croit Mitza (« rien fait ») ; rouvre la vanne au levier. 20 Lin : inspections ; le soir, reçoit la clavette et Dorel des gardes.",
       "prochaine_action": {
         "date": "18 Lin 643 11:00",
         "action": "Fin présence au bureau"
@@ -941,6 +942,24 @@
       "prochaine_action": {
         "date": "quotidien",
         "action": "Poursuit son commerce."
+      }
+    },
+    {
+      "id": "NPC-047",
+      "source_event": "EV-000088",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "nom": "Corwin",
+      "role": "Fantassin de la patrouille de Rouillegrève, garde à l'écluse",
+      "histoire": "Quarante ans, prudent ; de garde à l'écluse le 20 Lin avec Jos.",
+      "motivation": "Tenir son poste et la consigne du sergent ; ne quitte pas l'écluse.",
+      "connaissances": "A reçu Dorel et la clavette d'une femme encapuchonnée à deux lames, sans nom ni visage.",
+      "attitude": "Indifférent",
+      "lieu_id": "L-005",
+      "interaction": "20 Lin vers 17 h : prend Dorel en garde et reçoit la clavette.",
+      "prochaine_action": {
+        "date": "20 Lin 643 17:40",
+        "action": "Remet clavette et prisonnier à Olven, signale « une femme à deux lames »."
       }
     }
   ],
@@ -1186,6 +1205,30 @@
         "table_signaux": "non examinée",
         "joueur": "seuil S3 avant ligne"
       }
+    },
+    {
+      "id": "L-021",
+      "source_event": "EV-000081",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "visite",
+      "nom": "Bois Fauve",
+      "description": "Petite chênaie d'environ 1 km² au nord de l'écluse, entre les champs et le ru de Bréhal ; sans lien avec le Bois de la Lie."
+    },
+    {
+      "id": "L-022",
+      "source_event": "EV-000081",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "vu",
+      "nom": "Ferme Bréhal",
+      "description": "Ferme au toit de chaume sur le ru de Bréhal, 3 km au nord de l'écluse ; chèvres, une fermière."
+    },
+    {
+      "id": "L-023",
+      "source_event": "EV-000081",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "visite",
+      "nom": "Moulin Bréhal",
+      "description": "Moulin de pierre abandonné 1,5 km en amont de la ferme Bréhal ; RDC à meule, étage au plancher pourri côté sud, roue à aubes à l'ouest, brèche à l'est, clairière de 30 m. Armes de Tess reprises par elle ; armes de Dorel et Niles laissées sur place."
     }
   ],
   "connexions": [
@@ -1441,19 +1484,19 @@
       "id": "OBJ-003",
       "source_event": "EV-000001",
       "source": "CREATION/ (consolidation de départ)",
-      "statut": "porte",
+      "statut": "cede",
       "nom": "Armure de cuir",
       "description": "Cuir brun noir, bordures reprises à la main. CA 13 avec la Dextérité actuelle.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "CREATION/Inventaire.md",
-      "proprietaire": "PJ-001",
-      "porteur_id": "PJ-001",
-      "lieu_id": "L-020",
+      "proprietaire": "NPC-013 (rachat 5 po)",
+      "porteur_id": "NPC-013",
+      "lieu_id": "L-013",
       "valeur": 1000,
       "poids_kg": 5.0,
-      "emplacement": "Sur soi",
-      "dernier_evenement_etat": "EV-000031"
+      "emplacement": "Forge aux Lézards",
+      "dernier_evenement_etat": "EV-000074"
     },
     {
       "id": "OBJ-004",
@@ -1799,19 +1842,20 @@
     },
     {
       "id": "OBJ-023",
-      "source_event": null,
+      "source_event": "EV-000088",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "restitue",
       "nom": "Clavette d’engrenage",
-      "description": "Bronze en U, 32 cm; relie moyeu et arbre vanne B, non magique.",
+      "description": "Bronze en U, 32 cm ; remise par Mitza au garde Corwin le 20 Lin vers 17 h ; remise en place prévue par Olven.",
       "quantite": 1,
       "unite": "unité",
-      "proprietaire": "Chambre des Rives (volée)",
+      "proprietaire": "Chambre des Rives",
       "lieu_id": "L-005",
-      "porteur_id": "NPC-007",
+      "porteur_id": "NPC-047",
       "valeur": 1200,
       "poids_kg": 2,
-      "provenance": "Démontée le 17 Lin, sac de Dorel dans atelier"
+      "provenance": "Démontée le 17 Lin, sac de Dorel dans atelier",
+      "dernier_evenement_etat": "EV-000088"
     },
     {
       "id": "OBJ-024",
@@ -2007,19 +2051,20 @@
     },
     {
       "id": "OBJ-036",
-      "source_event": null,
+      "source_event": "EV-000083",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "consomme",
       "nom": "Épargne des Étais",
       "description": "15 po sous planche marquée atelier, revenu chantier précédent.",
-      "quantite": 1,
+      "quantite": 0,
       "unite": "unité",
-      "proprietaire": "FAC-007",
+      "proprietaire": "PJ-001 (14 po 7 pa versés au solde)",
       "lieu_id": "L-005",
       "porteur_id": null,
       "valeur": 1500,
       "poids_kg": 0.15,
-      "provenance": "Épargne du groupe"
+      "provenance": "Épargne du groupe",
+      "dernier_evenement_etat": "EV-000083"
     },
     {
       "id": "OBJ-037",
@@ -2059,7 +2104,7 @@
       "source": "Coffre à outils de la chambre de vannage",
       "statut": "en_place",
       "nom": "Levier de secours",
-      "description": "Levier de fer 1,20 m engagé sur la roue B ; première graduation sur trois franchie ; non emporté.",
+      "description": "Levier de fer 1,20 m : retiré par Dorel le 19 vers 13 h 25, réengagé par Olven vers 16 h 15.",
       "quantite": 1,
       "unite": "unité",
       "proprietaire": "FAC-001",
@@ -2068,7 +2113,7 @@
       "valeur": 500,
       "poids_kg": 5,
       "provenance": "Maintenance",
-      "dernier_evenement_etat": "EV-000061"
+      "dernier_evenement_etat": "EV-000076"
     },
     {
       "id": "OBJ-040",
@@ -2124,171 +2169,171 @@
       "id": "OBJ-043",
       "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "sur_porteur_inconscient",
+      "statut": "cede",
       "nom": "Cimeterre",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
       "unite": "unité",
-      "proprietaire": "NPC-007",
-      "lieu_id": "L-005",
-      "porteur_id": "NPC-007",
+      "proprietaire": "NPC-013 (achat le 19 Lin)",
+      "lieu_id": "L-013",
+      "porteur_id": "NPC-013",
       "valeur": 2500,
       "poids_kg": 1.5,
       "provenance": "Équipement profil SRD et munitions fixées",
-      "dernier_evenement_etat": "EV-000069"
+      "dernier_evenement_etat": "EV-000074"
     },
     {
       "id": "OBJ-044",
       "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "sur_porteur_inconscient",
+      "statut": "cede",
       "nom": "Armure de cuir",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
       "unite": "unité",
-      "proprietaire": "NPC-007",
-      "lieu_id": "L-005",
-      "porteur_id": "NPC-007",
+      "proprietaire": "NPC-013 (achat le 19 Lin)",
+      "lieu_id": "L-013",
+      "porteur_id": "NPC-013",
       "valeur": 1000,
       "poids_kg": 5,
       "provenance": "Équipement profil SRD et munitions fixées",
-      "dernier_evenement_etat": "EV-000069"
+      "dernier_evenement_etat": "EV-000074"
     },
     {
       "id": "OBJ-045",
       "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "sur_porteur_inconscient",
+      "statut": "cede",
       "nom": "Arbalète légère",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
       "unite": "unité",
-      "proprietaire": "NPC-007",
-      "lieu_id": "L-005",
-      "porteur_id": "NPC-007",
+      "proprietaire": "NPC-013 (achat le 19 Lin)",
+      "lieu_id": "L-013",
+      "porteur_id": "NPC-013",
       "valeur": 2500,
       "poids_kg": 2.5,
       "provenance": "Équipement profil SRD et munitions fixées",
-      "dernier_evenement_etat": "EV-000069"
+      "dernier_evenement_etat": "EV-000074"
     },
     {
       "id": "OBJ-046",
       "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "sur_porteur_inconscient",
+      "statut": "cede",
       "nom": "Carreaux",
       "description": "Ordinaire, fonctionnel",
       "quantite": 10,
       "unite": "unité",
-      "proprietaire": "NPC-007",
-      "lieu_id": "L-005",
-      "porteur_id": "NPC-007",
+      "proprietaire": "NPC-013 (achat le 19 Lin)",
+      "lieu_id": "L-013",
+      "porteur_id": "NPC-013",
       "valeur": 5,
       "poids_kg": 0.0375,
       "provenance": "Équipement profil SRD et munitions fixées",
-      "dernier_evenement_etat": "EV-000069"
+      "dernier_evenement_etat": "EV-000074"
     },
     {
       "id": "OBJ-047",
       "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "sur_porteur_inconscient",
+      "statut": "consomme",
       "nom": "Bourse 2 po",
       "description": "Ordinaire, fonctionnel",
-      "quantite": 1,
+      "quantite": 0,
       "unite": "unité",
-      "proprietaire": "NPC-007",
+      "proprietaire": "PJ-001 (pièces versées au solde)",
       "lieu_id": "L-005",
-      "porteur_id": "NPC-007",
+      "porteur_id": null,
       "valeur": 200,
       "poids_kg": 0.02,
       "provenance": "Équipement profil SRD et munitions fixées",
-      "dernier_evenement_etat": "EV-000069"
+      "dernier_evenement_etat": "EV-000070"
     },
     {
       "id": "OBJ-048",
       "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "sur_porteur_inconscient",
+      "statut": "cede",
       "nom": "Cimeterre",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
       "unite": "unité",
-      "proprietaire": "NPC-008",
-      "lieu_id": "L-005",
-      "porteur_id": "NPC-008",
+      "proprietaire": "NPC-013 (achat le 19 Lin)",
+      "lieu_id": "L-013",
+      "porteur_id": "NPC-013",
       "valeur": 2500,
       "poids_kg": 1.5,
       "provenance": "Équipement profil SRD et munitions fixées",
-      "dernier_evenement_etat": "EV-000069"
+      "dernier_evenement_etat": "EV-000074"
     },
     {
       "id": "OBJ-049",
       "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "sur_porteur_inconscient",
+      "statut": "cede",
       "nom": "Armure de cuir",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
       "unite": "unité",
-      "proprietaire": "NPC-008",
-      "lieu_id": "L-005",
-      "porteur_id": "NPC-008",
+      "proprietaire": "NPC-013 (achat le 19 Lin)",
+      "lieu_id": "L-013",
+      "porteur_id": "NPC-013",
       "valeur": 1000,
       "poids_kg": 5,
       "provenance": "Équipement profil SRD et munitions fixées",
-      "dernier_evenement_etat": "EV-000069"
+      "dernier_evenement_etat": "EV-000074"
     },
     {
       "id": "OBJ-050",
       "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "sur_porteur_inconscient",
+      "statut": "cede",
       "nom": "Arbalète légère",
       "description": "Ordinaire, fonctionnel",
       "quantite": 1,
       "unite": "unité",
-      "proprietaire": "NPC-008",
-      "lieu_id": "L-005",
-      "porteur_id": "NPC-008",
+      "proprietaire": "NPC-013 (achat le 19 Lin)",
+      "lieu_id": "L-013",
+      "porteur_id": "NPC-013",
       "valeur": 2500,
       "poids_kg": 2.5,
       "provenance": "Équipement profil SRD et munitions fixées",
-      "dernier_evenement_etat": "EV-000069"
+      "dernier_evenement_etat": "EV-000074"
     },
     {
       "id": "OBJ-051",
       "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "sur_porteur_inconscient",
+      "statut": "cede",
       "nom": "Carreaux",
       "description": "Ordinaire, fonctionnel",
       "quantite": 10,
       "unite": "unité",
-      "proprietaire": "NPC-008",
-      "lieu_id": "L-005",
-      "porteur_id": "NPC-008",
+      "proprietaire": "NPC-013 (achat le 19 Lin)",
+      "lieu_id": "L-013",
+      "porteur_id": "NPC-013",
       "valeur": 5,
       "poids_kg": 0.0375,
       "provenance": "Équipement profil SRD et munitions fixées",
-      "dernier_evenement_etat": "EV-000069"
+      "dernier_evenement_etat": "EV-000074"
     },
     {
       "id": "OBJ-052",
       "source_event": "EV-000068",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "sur_porteur_inconscient",
+      "statut": "consomme",
       "nom": "Bourse 2 po",
       "description": "Ordinaire, fonctionnel",
-      "quantite": 1,
+      "quantite": 0,
       "unite": "unité",
-      "proprietaire": "NPC-008",
+      "proprietaire": "PJ-001 (pièces versées au solde)",
       "lieu_id": "L-005",
-      "porteur_id": "NPC-008",
+      "porteur_id": null,
       "valeur": 200,
       "poids_kg": 0.02,
       "provenance": "Équipement profil SRD et munitions fixées",
-      "dernier_evenement_etat": "EV-000069"
+      "dernier_evenement_etat": "EV-000070"
     },
     {
       "id": "OBJ-053",
@@ -2356,19 +2401,20 @@
     },
     {
       "id": "OBJ-057",
-      "source_event": null,
+      "source_event": "EV-000083",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "consomme",
       "nom": "Bourse 2 po",
       "description": "Ordinaire, fonctionnel",
-      "quantite": 1,
+      "quantite": 0,
       "unite": "unité",
-      "proprietaire": "NPC-009",
+      "proprietaire": "PJ-001 (2 po versés au solde)",
       "lieu_id": "L-005",
-      "porteur_id": "NPC-009",
+      "porteur_id": null,
       "valeur": 200,
       "poids_kg": 0.02,
-      "provenance": "Équipement profil SRD et munitions fixées"
+      "provenance": "Équipement profil SRD et munitions fixées",
+      "dernier_evenement_etat": "EV-000083"
     },
     {
       "id": "OBJ-058",
@@ -3168,6 +3214,23 @@
       "detenteur": "PJ-001",
       "emplacement": "RDC S1 près trappe",
       "dernier_evenement_etat": "EV-000037"
+    },
+    {
+      "id": "OBJ-140",
+      "source_event": "EV-000074",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Armure de cuir clouté",
+      "description": "Cuir brun sombre à rivets d'acier, taille M, achetée à Nera. CA 12 + Dex (14). Armure légère, 1 min pour l'enfiler ou la retirer.",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Forge aux Lézards, 45 po",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-005",
+      "valeur": 4500,
+      "poids_kg": 6.5,
+      "emplacement": "Sur soi"
     }
   ],
   "lots": [
@@ -3619,15 +3682,15 @@
       "source": "CREATION/ (consolidation de départ)",
       "statut": "actif",
       "nom": "Bourse Mitza, cuivre équivalent",
-      "solde_pc": 4286,
+      "solde_pc": 5793,
       "proprietaire": "PJ-001",
       "detail": {
-        "po": 42,
-        "pa": 8,
-        "pc": 6
+        "po": 57,
+        "pa": 9,
+        "pc": 3
       },
-      "calcul": "4216 − 50 (couchage) − 30 (petit-déjeuner) + 150 (vente étui) = 4286 pc ; 2 + 2 po des deux hommes NON crédités (action EV-000069 en attente)",
-      "dernier_evenement_etat": "EV-000052"
+      "calcul": "4286 + 400 (bourses) + 6050 (vente Nera) − 4500 (cuir clouté) + 500 (ancien cuir) − 53 (lit + soupe) − 30 − 30 (deux repas) + 1670 (bourses Dorel et Tess) − 2500 (dons Tess 18 po, Niles 7 po) = 5793 pc",
+      "dernier_evenement_etat": "EV-000088"
     }
   ],
   "canon": [
@@ -4191,6 +4254,138 @@
       "description": "Sur chacun : 2 po, cimeterre, armure de cuir, arbalète légère, 10 carreaux. Ni document, ni clé, ni objet magique, ni clavette. Ils sont inconscients et non ligotés.",
       "visibilite": "public",
       "rp_id": "RP-000022"
+    },
+    {
+      "id": "CAN-045",
+      "source_event": "EV-000072",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Vanne B ouverte en entier",
+      "type": "revelation",
+      "description": "Mitza a ouvert la vanne B en entier au levier ; c'est provisoire tant que la pièce manque.",
+      "visibilite": "public",
+      "rp_id": "RP-000023"
+    },
+    {
+      "id": "CAN-046",
+      "source_event": "EV-000074",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Vente chez Nera et cuir clouté",
+      "type": "objet",
+      "description": "Nera a racheté l'équipement des deux hommes 60 po 5 pa et vendu à Mitza un cuir clouté 45 po.",
+      "visibilite": "public",
+      "rp_id": "RP-000024"
+    },
+    {
+      "id": "CAN-047",
+      "source_event": "EV-000076",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Écluse vide, vanne refermée",
+      "type": "revelation",
+      "description": "Le 19 après-midi, l'écluse est vide et la seconde vanne refermée ; les Étais ont fui vers le nord.",
+      "visibilite": "public",
+      "rp_id": "RP-000025"
+    },
+    {
+      "id": "CAN-048",
+      "source_event": "EV-000078",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Avis du greffe",
+      "type": "legende",
+      "description": "10 po pour la restitution de la clavette à la Chancellerie du Pont, 2 po pour un renseignement menant à Dorel Mainsèches.",
+      "visibilite": "public",
+      "rp_id": "RP-000026"
+    },
+    {
+      "id": "CAN-049",
+      "source_event": "EV-000079",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Renvoi de Dorel et rançon",
+      "type": "revelation",
+      "description": "Dorel, contremaître renvoyé pour factures gonflées, a démonté la pièce le 17 et exigé 60 po ; la commune refuse ; Mitza reste un témoin sans nom.",
+      "visibilite": "public",
+      "rp_id": "RP-000027"
+    },
+    {
+      "id": "CAN-050",
+      "source_event": "EV-000080",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Droit de rive voté",
+      "type": "revelation",
+      "description": "Le conseil adopte la libre circulation à 1 pa par barge, 7 voix contre 5.",
+      "visibilite": "public",
+      "rp_id": "RP-000028"
+    },
+    {
+      "id": "CAN-051",
+      "source_event": "EV-000081",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Plan des Étais au moulin",
+      "type": "revelation",
+      "description": "Dorel comptait partir le 21 à cinq heures vendre la pièce à un fondeur de Chante-Quille ; la pièce était dans son sac.",
+      "visibilite": "public",
+      "rp_id": "RP-000029"
+    },
+    {
+      "id": "CAN-052",
+      "source_event": "EV-000084",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Dette de Tess",
+      "type": "revelation",
+      "description": "Tess, chasseuse, maison brûlée, doit 18 po à un prêteur de Hautes-Tresses ; elle n'a pas vu le démontage.",
+      "visibilite": "public",
+      "rp_id": "RP-000030"
+    },
+    {
+      "id": "CAN-053",
+      "source_event": "EV-000085",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Aveux de Niles",
+      "type": "revelation",
+      "description": "Niles tenait la lanterne pendant le démontage du 17 et a écrit le billet ; il doit 7 po à maître Jorre de Hautes-Tresses.",
+      "visibilite": "public",
+      "rp_id": "RP-000031"
+    },
+    {
+      "id": "CAN-054",
+      "source_event": "EV-000086",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Version de Dorel",
+      "type": "revelation",
+      "description": "Dorel assume seul le démontage ; il dit qu'on lui a retenu ses gages et qu'on lui doit soixante.",
+      "visibilite": "public",
+      "rp_id": "RP-000032"
+    },
+    {
+      "id": "CAN-055",
+      "source_event": "EV-000087",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Tess et Niles libérés",
+      "type": "promesse",
+      "description": "Mitza a libéré Tess et Niles et leur a donné 18 po et 7 po ; Tess : « Je n'oublie pas ».",
+      "visibilite": "public",
+      "rp_id": "RP-000033"
+    },
+    {
+      "id": "CAN-056",
+      "source_event": "EV-000088",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Clavette rendue",
+      "type": "objet",
+      "description": "Mitza a remis la clavette au garde Corwin à l'écluse sans donner son nom ; la prime n'a pas été perçue.",
+      "visibilite": "public",
+      "rp_id": "RP-000034"
     }
   ],
   "quetes": [
@@ -4211,12 +4406,12 @@
     },
     {
       "id": "Q-002",
-      "source_event": "EV-000015",
+      "source_event": "EV-000088",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "piste_connue",
+      "statut": "resolue",
       "titre": "La Deuxième Main",
       "objectif": "Rétablir écoulement ou éclaircir interruption, choisir à qui transmettre preuves.",
-      "prochaine_etape": "Vanne B ouverte à 1/3 au levier ; deux hommes de l'écluse assommés. Il reste deux graduations ; la réparation durable demande la clavette. Mitza ne sait pas où elle est. Aucun mandat accepté.",
+      "prochaine_etape": "Clavette rendue (via Corwin) ; Dorel prisonnier ; Tess et Niles libres. Prime de 10 po non réclamée : Mitza peut se présenter au greffe, au jugement de Sercan.",
       "canon_ids": [
         "CAN-102",
         "CAN-104",
@@ -4228,7 +4423,13 @@
         "CAN-041",
         "CAN-042",
         "CAN-043",
-        "CAN-044"
+        "CAN-044",
+        "CAN-045",
+        "CAN-047",
+        "CAN-048",
+        "CAN-049",
+        "CAN-051",
+        "CAN-056"
       ],
       "dependance_ids": [
         "DEP-001",
@@ -4269,12 +4470,12 @@
     },
     {
       "id": "Q-005",
-      "source_event": "EV-000016",
+      "source_event": "EV-000080",
       "source": "Dossier MJ, chapitre 1",
       "statut": "piste_connue",
       "titre": "Le droit de rive",
       "objectif": "Décider si s’impliquer dans bail, défendre commerce libre ou concession.",
-      "prochaine_etape": "Assemblée publique tenue 18 Lin 11h ; concession proposée par Bourdon, prochaine décision du conseil 20 Lin. Aucun engagement Mitza ; résultat de l’offre de 14h à vérifier hors champ.",
+      "prochaine_etape": "Libre circulation adoptée le 20 Lin (7 contre 5) ; Varrik passe à son plan de repli. Aucun engagement de Mitza.",
       "canon_ids": [
         "CAN-107",
         "CAN-023"
@@ -4340,9 +4541,9 @@
   "dependances": [
     {
       "id": "DEP-001",
-      "source_event": null,
+      "source_event": "EV-000088",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "en_cours",
       "nom": "Réparer axe",
       "condition": "Insérer clavette OBJ-023 vanne B à l’arrêt; ouvrir progressivement",
       "cible": "Réparation durable B",
@@ -4358,13 +4559,13 @@
         "CAN-104",
         "CAN-102"
       ],
-      "prochaine_etape": "Récupérer pièce détenue Dorel; remplacement créé seulement si commandé et achevé."
+      "prochaine_etape": "Clavette remise à Corwin ; remise en place par Olven prévue le 20 au soir (hors champ)."
     },
     {
       "id": "DEP-003",
-      "source_event": "EV-000061",
+      "source_event": "EV-000072",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "en_cours",
+      "statut": "accomplie",
       "nom": "Manœuvre provisoire",
       "condition": "Accéder mécanisme escalier ou jauge, utiliser levier OBJ-039 ou moyen physique équivalent compatible",
       "cible": "Ouverture limitée provisoire",
@@ -4382,7 +4583,7 @@
         "CAN-040",
         "CAN-041"
       ],
-      "prochaine_etape": "1/3 franchi ; deux graduations restantes au levier OBJ-039."
+      "prochaine_etape": "Trois graduations franchies par Mitza le 19 ; refermée par Dorel, rouverte par Olven."
     },
     {
       "id": "DEP-002",
@@ -5019,15 +5220,15 @@
       "acteur_id": "PJ-001",
       "source_bloc": "CREATION/Fiche_Drow.md et SRD roublard, elfe, équipement, sorts",
       "fiche": {
-        "niveau": 1,
-        "classe": "Roublarde",
+        "niveau": 2,
+        "classe": "Roublarde 1 / Clerc 1",
         "historique": "Acolyte",
         "espece": "Elfe drow",
-        "ca": 13,
-        "pv_max": 10,
-        "pv_actuels": 10,
-        "xp": 225,
-        "prochain_niveau": 300,
+        "ca": 14,
+        "pv_max": 17,
+        "pv_actuels": 17,
+        "xp": 325,
+        "prochain_niveau": 900,
         "initiative": 2,
         "caracteristiques": {
           "FOR": 8,
@@ -5057,10 +5258,10 @@
         "perception_passive": 17,
         "maitrise": 2,
         "ressources": {
-          "DV": "1/1 d8",
+          "DV": "2/2 (1d8 + 1d8)",
           "bouclier_de_la_foi": "1/1",
           "concentration": null,
-          "emplacements": 0,
+          "emplacements": "2/2 niveau 1 (Clerc)",
           "epuisement": 0,
           "inspiration": "non acquise",
           "munitions": 0,
@@ -5089,7 +5290,8 @@
         "capacites": [
           "Attaque sournoise 1d6/tour si conditions",
           "Ascendance féerique, Transe, expertise",
-          "Assistance, Thaumaturgie, Lumières dansantes; Bouclier de la foi action bonus concentration max 10 min +2 CA; DD 13, attaque sort +5"
+          "Acolyte : Assistance, Thaumaturgie ; Lumières dansantes ; Bouclier de la foi 1/repos long",
+          "Clerc 1 (Thaumaturge) : sorts mineurs flamme sacrée, lumière, résistance, stabilisation ; préparés soins, mot de guérison, rayon traçant, sanctuaire ; DD 13, attaque +5 ; armures intermédiaires et boucliers ; Religion et Arcanes +3 (Ordre)"
         ],
         "etat": "Indemne, aucun effet actif ; avant ligne étage S3, armure autorisant passage ; dernière position confirmée."
       },
@@ -7276,6 +7478,32 @@
       "xp": 200,
       "xp_attribues": 200,
       "resultat": "Jeton présenté, garde intact et accès autorisé; 200 PX une fois."
+    },
+    {
+      "id": "REN-013",
+      "source_event": "EV-000082",
+      "source": "Sauvegarde 4, journal de séance (SEANCE.md) consolidé",
+      "statut": "resolue",
+      "objectif": "Neutraliser les Étais au Moulin Bréhal et reprendre la clavette",
+      "terrain": "L-023 RDC et étage",
+      "participant_ids": [
+        "PJ-001",
+        "NPC-007",
+        "NPC-008",
+        "NPC-009"
+      ],
+      "profil_ids": [
+        "PROF-PJ",
+        "PROF-007",
+        "PROF-008",
+        "PROF-009"
+      ],
+      "lot_ids": [
+        "LOT-039"
+      ],
+      "xp": 25,
+      "xp_attribues": 25,
+      "resultat": "Dorel assommé, Niles et Tess rendus ; 25 PX pour Tess seulement."
     }
   ],
   "chapitres": [
