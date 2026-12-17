@@ -52,3 +52,90 @@ RP-000001 : « Une charrette penche au-dessus d'un ravin. L'une de ses roues a d
 ## CAN-011 — Chemins visibles
 RP-000001 : « La route se poursuit vers le bourg, à l'est. »
 
+## CAN-012 — Invocation liturgique
+Formule elfique liturgique de Sélithre; traduction : Que mes lames servent la Lune.
+RP-000004 : « Que mes lames servent la Lune »
+
+## CAN-013 — Histoire régionale connue
+Les Chroniques de l’Orvane (Méren Roussel, copie de 638) évoquent Argance, retrait, chartes, ponts et ouvrages. Carte publique : Cour des Sans-Cloches abandonnée après révoltes fiscales de 618. Il s’agit de lectures et non d’une enquête sur la vérité secrète.
+Source : journal de séance, EV-000013 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-014 — Folklore des eaux et du plateau
+Récits du recueil anonyme Contes des gens d’eau ; leur vérité reste inconnue.
+RP-000006 : « Lorsque les eaux couvrent les bornes, la Veilleuse sans visage allume sa lampe sur le pont. Qui la suit trouve une rive ; qui la poursuit trouve seulement l'eau. »
+
+## CAN-015 — Guide des routes et des bêtes
+Orsen de Brume (640), témoignages de loups, sangliers, striges en ruines et récits de morts-vivants; aucun passage consulté ne cite Avel ou Sélithre.
+RP-000006 : « Un loup affamé et une tombe ouverte ne requièrent pas la même prudence. »
+
+## CAN-016 — Les frères du plateau de Carme
+Légende lue, authenticité non établie.
+RP-000006 : « Sur le plateau de Carme, trois frères de pierre auraient dressé d'immenses bornes afin de mettre fin aux guerres entre les villages. On prétend que ces pierres chantent encore durant les nuits de brouillard. »
+
+## CAN-017 — Personnes et ville
+Edran Lousse et Ruve Sorna se présentent; Tavel apprend à travailler avec Ruve. Région des Marches de l’Orvane, Mérival à env. 5 km est et Hautes-Tresses env. 3 km ouest; Mérival administrée par douze échevins et milice. Edran offre quatre pièces puis paie effectivement; premier verre seulement s’ils se recroisent.
+RP-000002 : « Bonne route, Mitza. Si nous nous recroisons en ville, le premier verre sera pour moi. »
+
+## CAN-018 — Broc Fendu
+Ruve signale le Broc Fendu, Ossa, et prix de 5 pa/nuit; Tavel doit prévenir le charron; Ruve livre son chargement.
+RP-000003 : « L'auberge du Broc Fendu est juste après la porte, dans la ruelle de gauche. Demande Ossa, elle connaît la moitié de la ville. »
+
+## CAN-019 — Possibilités publiques de Mérival
+Hadrien Voss chambre meublée 3 po/semaine; Dalric Bess quai 4 pa/jour; barge Chante-Quille 2 po/place à 13 h; foire des laines 20 Lin; assemblée 11 h. Rien accepté.
+Source : journal de séance, EV-000009 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-020 — Contrat du Bourdon
+Garen Fersaule remet copie signée : trois chariots vers Rouillegrève, six po à réception, repas, pas de retour inclus; ne pas traquer les bandits hors convoi. Rendez-vous 11 h 30.
+RP-000005 : « Entendu, Mitza. Rendez-vous ici à onze heures et demie. Ne soyez pas en retard. »
+
+## CAN-021 — Plaintes sur le quai
+Des figurants parlent de retards et d’humidité; leurs déclarations ne démontrent ni cause ni durée du sabotage.
+RP-000007 : « Trois jours ! Trois jours que mes marchandises prennent l’humidité ! »
+
+## CAN-022 — Avis de l’écluse
+Sercan du Môle signale un mécanisme bloqué; dernière ronde hier 18 h normale; risque hydraulique si pluies. Mandat rétablissement vérifié 18 po, sinon preuves exploitables 8 po, non cumulables. Artisans prévus demain, pas d’ordre d’inspection immédiate issu de Mitza; aucun contrat accepté.
+Source : journal de séance, EV-000015 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-023 — Assemblée des passeurs
+Branne Vivier défend libre passage et 1 pa/barge en caisse d’entretien; Bourdon souhaite bail exclusif deux ans, contestation. Pas de preuve sur cause du blocage.
+Source : journal de séance, EV-000016 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-024 — Écrivain public et tarifs
+Plume de Cuivre : parchemin 1 pa, papier 2 pa, encre 10 po, matériel de calligraphe 10 po. Refus de racheter parchemins magiques faute de certification ; aucune transaction. Carte publique : Rouillegrève 13 km NE, Hautes-Tresses 8 km O, Écluse 4 km E, Chante-Quille 32 km aval.
+Source : journal de séance, EV-000017 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-025 — Relais sur la route
+Tronc réduit passage, silhouettes de trois personnes, arbalète non braquée. Darsen demande grain, Dagna refuse, groupe laisse passer; aucun combat ni savoir vérifié de ses crimes.
+Source : journal de séance, EV-000020 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-026 — Escorte accomplie
+Livraison intégrale et rémunération 6 po payée à Rouillegrève; nourriture contractuelle, aucun retour promis.
+Source : journal de séance, EV-000021 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-027 — Offre de cartographe
+Avis de Ysarn Veld : Tour du Corbeau à 6 km NE, un ou deux gardes pour 4 po/jour, deux jours envisagés, nourriture, partage à négocier, aucun contrat de Mitza.
+Source : journal de séance, EV-000022 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-028 — Carte de la Tour
+Mitza a mémorisé une carte datée 602 : ancien chemin militaire, ruisseau, crête, tour à deux niveaux, cour et citerne, entrée principale et passage extérieur; aucun exemplaire acquis; état actuel inconnu au moment de la lecture.
+Source : journal de séance, EV-000023 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-029 — Avertissement de la salle
+La ligne et les impacts indiquent une zone surveillée, et l’inscription suggère un jeton ; à ce moment seulement une hypothèse sur le mécanisme.
+RP-000010 : « PRÉSENTER LE JETON PASSAGE NON AUTORISÉ INTERDIT »
+
+## CAN-030 — Plaquette de secours
+Plaquette de réserve, indication d’une citerne et d’une dalle à trois encoches.
+RP-000011 : « RÉSERVE DE SECOURS — CITERNE — DALLE AUX TROIS ENCOCHES. »
+
+## CAN-031 — Jeton du veilleur
+Disque bronze au corbeau à trois clous, revers portant VEILLEUR DE SIGNAUX, récupéré au rez-de-chaussée avec la plaquette.
+Source : journal de séance, EV-000028 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-032 — Cache de secours ouverte
+Coffre remonté de la citerne et ouvert : 9 po 12 pa, potion de guérison scellée, étui de bronze. Aucun autre objet connu. Corde encore attachée et trappe ouverte au dernier état attesté.
+Source : journal de séance, EV-000030 (fait résumé ; texte RP intégral non disponible).
+
+## CAN-033 — Autorisation du gardien
+Jeton présenté avant la ligne ; le gardien s’écarte et reprend son poste. Jeton conservé. Pas de franchissement déclaré ni d’armoire ouverte.
+RP-000014 : « Ton hypothèse était correcte : le jeton fait office d'autorisation de passage. Tu le conserves. »

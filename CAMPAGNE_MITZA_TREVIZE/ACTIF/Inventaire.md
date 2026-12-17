@@ -1,6 +1,6 @@
-# Mitza Trevize · Inventaire initial
+# Mitza Trevize · Inventaire actif
 
-**22 po · 36,72 kg environ sur 60 kg · 14 kg dans le sac sur 15 kg**
+**42 po, 1 pa, 6 pc · capacité 60 kg · charge initiale 36,72 kg (charge actuelle exacte non calculable, cf. emplacement et poids non fixés)**
 
 ## Prière de la garde
 
@@ -29,7 +29,7 @@ Les prix indiqués sont les tarifs unitaires du SRD en pièces de cuivre, hors r
 | OBJ-013 | Boîte à amadou | 1 | 0,5 | 50 | Sac | Boîte complète. |
 | OBJ-014 | Bougie | 10 | — | 1 | Sac | Bougies intactes. |
 | OBJ-015 | Cloche | 1 | — | 100 | Sac | Battant enveloppé pour le transport. |
-| OBJ-016 | Corde | 1 | 2,5 | 100 | Extérieur du sac | Corde enroulée. |
+| OBJ-016 | Corde | 1 | 2,5 | 100 | Tour, RDC | Intacte, fixée à la poutre et déployée au dernier état attesté. |
 | OBJ-017 | Huile | 7 | 0,5 | 10 | Sac | Flasques pleines. |
 | OBJ-018 | Lanterne à capote | 1 | 1 | 500 | Extérieur du sac | Éteinte et vide. |
 | OBJ-019 | Outre | 1 | 2,5 | 20 | Ceinture | Pleine au départ, 2 litres d’eau. |
@@ -42,3 +42,21 @@ Les prix indiqués sont les tarifs unitaires du SRD en pièces de cuivre, hors r
 Roublarde B, 100 po. Acolyte A, effets religieux et 8 po. Cimeterre, 25 po. Épée courte, 10 po. Cuir, 10 po. Outils de voleur, 25 po. Paquetage, 16 po pour les lignes 011 à 021 ensemble. Solde de 22 po. Il s’agit du budget de création, sans transaction jouée. Le MJ inclut le phosphore sans supplément. Outre pleine par hypothèse de départ. Le poids comprend les pièces.
 
 Référence des valeurs et des poids — SRD 5.2.1, équipement. Attribution complète dans Fiche_Drow.md.
+
+## Acquisitions et dispositions jouées
+
+| ID | Objet | Qté | Emplacement / état |
+|---|---|---:|---|
+| OBJ-100 | Copie de contrat signé et payé | 1 | Effets personnels de Mitza ; retour non inclus |
+| OBJ-122 | Jeton de bronze VEILLEUR DE SIGNAUX | 1 | Mitza ; conservé, autorise garde de S3 |
+| OBJ-132 | Plaquette de la réserve | 1 | Mitza ; inscription citerne et dalle aux trois encoches |
+| OBJ-133 | Coffre de réserve | 1 | Ouvert, déposé près de la trappe du RDC ; possession matérielle Mitza ; droit de propriété non tranché |
+| OBJ-123 | Bourse 9 po, 12 pa | 1 | Dernier état : dans coffre ; crédit unique dans solde, ne pas ajouter à nouveau |
+| OBJ-124 | Potion de guérison scellée, non consommée | 1 | Dernier état : dans coffre |
+| OBJ-125 | Étui de bronze | 1 | Dernier état : dans coffre ; non ouvert |
+
+Aucun objet de l'armoire ni du gardien acquis. Aucun matériau ajouté rétrospectivement. Aucun autre objet perdu, vendu ou consommé d'après les faits consignés.
+
+## Comptes de jeu
+
+22 po initiales + 4 po sauvetage + 6 po escorte − 4 pc bière + 9 po + 12 pa cache = **42 po 1 pa 6 pc** (4216 pc).

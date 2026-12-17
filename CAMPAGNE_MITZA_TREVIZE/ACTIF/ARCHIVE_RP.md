@@ -25,3 +25,133 @@ Le bois grince. Des cailloux roulent dans l'eau, trois mètres plus bas.
 La route se poursuit vers le bourg, à l'est. À l'ouest, elle monte vers des pâturages et une ligne de crêtes boisées. Un sentier de chèvres longe également ton escarpement, sans passer par le ponceau.
 
 Personne, là-dessous, ne semble encore t'avoir remarquée.
+
+## RP-000002 — Rencontre et salut au ponceau
+
+Bonne route, Mitza. Si nous nous recroisons en ville, le premier verre sera pour moi.
+
+## RP-000003 — Orientations à Mérival
+
+Voilà, Mitza. Je dois livrer mon chargement, et Tavel doit prévenir le charron. L'auberge du Broc Fendu est juste après la porte, dans la ruelle de gauche. Demande Ossa, elle connaît la moitié de la ville.
+
+## RP-000004 — Parole liturgique et démonstration
+
+Thael'vaen Ithra
+
+Que mes lames servent la Lune
+
+D'accord, j'entend vos propos, nain
+
+## RP-000005 — Contrat et rendez-vous
+
+*je signe* et continue ma balade ...direction la bibliotheque
+
+Entendu, Mitza. Rendez-vous ici à onze heures et demie. Ne soyez pas en retard.
+
+## RP-000006 — Folklore et lecture (extraits attestés)
+
+Lorsque les eaux couvrent les bornes, la Veilleuse sans visage allume sa lampe sur le pont. Qui la suit trouve une rive ; qui la poursuit trouve seulement l'eau.
+
+Sur le plateau de Carme, trois frères de pierre auraient dressé d'immenses bornes afin de mettre fin aux guerres entre les villages. On prétend que ces pierres chantent encore durant les nuits de brouillard.
+
+Un loup affamé et une tombe ouverte ne requièrent pas la même prudence.
+
+## RP-000007 — Propos entendus sur les quais
+
+Trois jours ! Trois jours que mes marchandises prennent l’humidité !
+
+Alors va te plaindre aux échevins ! Ce n’est pas moi qui commande les écluses !
+
+## RP-000008 — Départ de la chancellerie (paroles PJ, version après retcon)
+
+Pourquoi pas, mais qui écoute une inconnue ? J'ai accepté une escorete militaire, je ne sais pas de quoi demain sera fait
+
+Mitza, au revoir
+
+## RP-000009 — Prières sur la crête (paroles PJ)
+
+votre fille est la
+
+guide mes pas, au lumière sacré ....car je suis perdu en ce bas monde
+
+## RP-000010 — Salle des signaux (texte retransmis par le joueur)
+
+u gravis les marches avec précaution.
+
+Arrivée en haut, tu découvres une salle dont une partie du toit s'est effondrée. La lumière lunaire traverse la brèche.
+
+Au milieu de la pièce se tient une **armure de plaques complète**, parfaitement verticale, à proximité d'une ancienne table de signalisation.
+
+Des marques de coups entaillent les pierres du sol.
+
+Juste devant toi, une ligne a été gravée dans les dalles, accompagnée d'une inscription en commun :
+
+GARDE DES SIGNAUX
+PRÉSENTER LE JETON
+PASSAGE NON AUTORISÉ INTERDIT
+
+L'armure reste immobile.
+
+Tu n'as pas encore franchi la ligne.
+
+Tu examines la salle sans franchir la ligne.
+
+Depuis ta position, tu distingues :
+
+- L'armure, à environ **quatre mètres**.
+- Une table de signalisation derrière elle.
+- Une armoire en bois fermée, contre le mur du fond.
+- La fenêtre que tu avais aperçue depuis l'extérieur.
+- Plusieurs entailles profondes dans les dalles, à proximité de l'armure.
+
+Tu peux tenter de comprendre ce que la disposition des lieux et les marques révèlent sur le fonctionnement de ce dispositif.
+
+**Jet d'Intelligence (Investigation) : +3 — DD 12.**
+
+Une réussite pourra te fournir des indications sur la zone protégée et le rôle de l'armure, sans avoir à franchir la limite.
+
+**Investigation : 11 + 3 = 14 — Réussite.**
+
+En examinant attentivement les impacts, tu remarques qu'ils sont concentrés **au-delà de la ligne gravée**. L'escalier et les pierres sur lesquelles tu te tiens ne présentent pas les mêmes dommages.
+
+L'armure est orientée de manière à surveiller l'accès à la salle.
+
+Tu émets une hypothèse : il pourrait s'agir d'un gardien enchanté, chargé de protéger cet étage contre les intrusions.
+
+L'inscription suggère que le jeton sert à autoriser le passage.
+
+Tu ignores cependant si le dispositif fonctionne encore et jusqu'où il serait capable de te poursuivre.
+
+## RP-000011 — Inscription de la réserve
+
+RÉSERVE DE SECOURS — CITERNE — DALLE AUX TROIS ENCOCHES.
+
+## RP-000012 — Inscription du jeton
+
+je prend tout
+
+VEILLEUR DE SIGNAUX
+
+## RP-000013 — Remontée du coffre (parole PJ)
+
+je remonte avec le coffre
+
+## RP-000014 — Présentation du jeton et autorisation
+
+Tu présentes le jeton à l'armure sans franchir la ligne gravée.
+
+Pendant quelques secondes, rien ne se produit.
+
+Puis, dans un grincement métallique, le heaume pivote lentement dans ta direction. L'armure observe le jeton avant de se redresser et de faire deux pas sur le côté.
+
+Elle reprend sa position de garde, libérant l'accès à la salle.
+
+Ton hypothèse était correcte : le jeton fait office d'autorisation de passage. Tu le conserves.
+
+Derrière la ligne se trouvent toujours :
+
+- L'ancienne table de signalisation.
+- L'armoire en bois fermée.
+- La fenêtre donnant sur l'extérieur.
+
+L'armure ne manifeste plus aucun signe d'hostilité.

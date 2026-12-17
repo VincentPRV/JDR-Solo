@@ -13,14 +13,14 @@
   },
   "etat": {
     "date": "18 Lin 643",
-    "heure": "07:10",
-    "lieu_id": "L-001",
+    "heure": "après 20:57 (minute exacte non attestée)",
+    "lieu_id": "L-020",
     "chapitre_id": "CH-001",
     "combat_id": null,
-    "dernier_evenement": "EV-000002",
-    "dernier_rp": "RP-000001",
-    "action_en_attente": "Ouverture à communiquer dans la réponse /new : RP-000001. Mitza est au débouché du boyau, sur replat, voit la charrette et trois personnes au ponceau. Attendre sa toute première décision sans avancer le temps ni présumer d’aide, de départ ou de parole. Si introduction déjà reçue, reprendre directement son action.",
-    "temps_ecoule_depuis_creation": 0
+    "dernier_evenement": "EV-000031",
+    "dernier_rp": "RP-000014",
+    "action_en_attente": "Tour du Corbeau S3, avant la ligne. Jeton conservé et gardien intact laisse passer Mitza ; aucun franchissement. Table, armoire fermée, fenêtre à explorer librement. Corde fixée et coffre ouvert près trappe au dernier état attesté. Aucun temps ou action à présumer. XP225/300, PV10/10, 42po 1pa 6pc. Seule minute exacte après 20:57 est inconnue.",
+    "temps_ecoule_depuis_creation": "Au moins 13h47 depuis 07:10 ; minute exacte suivante non attestée"
   },
   "pj": [
     {
@@ -38,7 +38,7 @@
         "ca": 13,
         "pv_max": 10,
         "pv_actuels": 10,
-        "xp": 0,
+        "xp": 225,
         "prochain_niveau": 300,
         "initiative": 2,
         "caracteristiques": {
@@ -103,88 +103,93 @@
           "Ascendance féerique, Transe, expertise",
           "Assistance, Thaumaturgie, Lumières dansantes; Bouclier de la foi action bonus concentration max 10 min +2 CA; DD 13, attaque sort +5"
         ],
-        "etat": "indemne, aucun effet actif"
-      }
+        "etat": "Indemne, aucun effet actif ; avant ligne étage S3, armure autorisant passage ; dernière position confirmée."
+      },
+      "dernier_evenement_etat": "EV-000031"
     }
   ],
   "pnj": [
     {
       "id": "NPC-001",
-      "source_event": null,
+      "source_event": "EV-000007",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Edran Lousse",
       "role": "voiturier humain",
       "histoire": "Ancien tonnelier, loue charrette, vend bleu de teinture; coincé mais indemne au départ",
       "motivation": "Sortir vivant, récupérer charge; refuse abandon mule si alternative raisonnable. Offre 4 po extraction réussie, 2 po cargaison seule; refuse chantage. Voix sèche.",
-      "connaissances": "A vu ponceau céder et sa mule paniquer; ne sait rien de Mitza.",
-      "attitude": "Indifférent",
+      "connaissances": "A vu secours; Mitza dit son nom, perdue, de nulle part, cherche un lieu de vie. Rien sur son origine ou ses croyances.",
+      "attitude": "confiance pratique",
       "lieu_id": "L-002",
-      "interaction": "aucune",
+      "interaction": "Sauvé, quatre po versées. Premier verre s’ils se recroisent.",
       "prochaine_action": {
-        "date": "18 Lin 643 07:10",
-        "action": "Tente de dégager jambe sans pouvoir soulever essieu."
-      }
+        "date": "18 Lin 643 après 07:15",
+        "action": "Reste auprès charrette, attend réparation; résultat hors champ non attesté."
+      },
+      "dernier_evenement_etat": "EV-000007"
     },
     {
       "id": "NPC-002",
-      "source_event": null,
+      "source_event": "EV-000008",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Ruve Sorna",
       "role": "charbonnière naine",
       "histoire": "Mère d’un apprenti, porte hache de travail hors combat, charrette en haut chemin",
       "motivation": "Veut éviter perte de charge et sauver vie; refuse descendre sous charrette. Aide gratuitement si plan sûr, aucune obligation. Franche, injurie la boue.",
-      "connaissances": "A vu Edran déraper, connaît chemins et tarifs du marché; ignore écluse.",
-      "attitude": "Indifférente",
-      "lieu_id": "L-002",
-      "interaction": "aucune",
+      "connaissances": "Témoin secours, connaît prénom et propos sur recherche de foyer, pas passé.",
+      "attitude": "confiance pratique",
+      "lieu_id": "L-003",
+      "interaction": "A accompagné Mitza au bourg, indiqué auberge; refus transport de la cargaison d’Edran.",
       "prochaine_action": {
-        "date": "18 Lin 643 07:11",
-        "action": "Coupe traits de mule si pas de solution, à condition de les atteindre."
-      }
+        "date": "18 Lin 643 08:25",
+        "action": "Livraison au marchand de bois; résultat hors champ."
+      },
+      "dernier_evenement_etat": "EV-000008"
     },
     {
       "id": "NPC-003",
-      "source_event": null,
+      "source_event": "EV-000008",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Tavel Brenne",
       "role": "charbonnier humain",
       "histoire": "Apprenti adulte de Ruve, corde et gants; peur de causer blessure",
       "motivation": "Sauver Edran sans s’exposer seul; refuse risquer maître; aide gratuitement si plan concret. Bégaye sous pression.",
       "connaissances": "A vu essieu casser, connaît route est et charbonniers.",
-      "attitude": "Indifférent",
-      "lieu_id": "L-002",
-      "interaction": "aucune",
+      "attitude": "confiance pratique",
+      "lieu_id": "L-003",
+      "interaction": "Sauvetage avec Ruve, a rendu mule à Edran; doit prévenir charron.",
       "prochaine_action": {
-        "date": "18 Lin 643 07:11",
-        "action": "Fixe corde au bouleau; à 07:13 va chercher aide si extraction échoue."
-      }
+        "date": "18 Lin 643 08:25",
+        "action": "Prévenir charron; résultat non attesté."
+      },
+      "dernier_evenement_etat": "EV-000008"
     },
     {
       "id": "NPC-004",
-      "source_event": null,
+      "source_event": "EV-000015",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Sercan du Môle",
       "role": "greffier communal humain",
       "histoire": "Ancien mesureur de digue, sœur habite Jardins de Sel; note dépenses",
       "motivation": "Éviter submersion et préserver comptes. Refuse faux serment et violence civile. Offre 18 po pour rétablissement prouvé, ou 8 po preuves seules, selon mandat; négocie frais. Voix de comptable.",
-      "connaissances": "Mesures officielles, documents de ronde, ne connaît pas vol exact.",
+      "connaissances": "Connaît prénom Mitza et son engagement d’escorte, sans son passé.",
       "attitude": "Indifférent",
       "lieu_id": "L-015",
-      "interaction": "aucune",
+      "interaction": "A expliqué avis et mécanismes; pas d’inspection accélérée, aucune promesse signée.",
       "prochaine_action": {
-        "date": "18 Lin 643 10:00",
-        "action": "Placarde avis d’inspection; 19 Lin 09h saisit artisans si aucune nouvelle."
-      }
+        "date": "19 Lin 643 09:00",
+        "action": "Saisir artisans si aucune nouvelle selon plan."
+      },
+      "dernier_evenement_etat": "EV-000015"
     },
     {
       "id": "NPC-005",
-      "source_event": null,
+      "source_event": "EV-000016",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Branne Vivier",
       "role": "maîtresse de barge demi-orque",
       "histoire": "Veuve, 37 ans, rassemble bateliers contre monopole, adore courses d’avirons",
@@ -192,11 +197,12 @@
       "connaissances": "A vu files et charrette Étais à écluse 17 Lin crépuscule; ignore vol.",
       "attitude": "Indifférente",
       "lieu_id": "L-016",
-      "interaction": "aucune",
+      "interaction": "Assemblée publique, Mitza écoute sans influence.",
       "prochaine_action": {
-        "date": "18 Lin 643 11:00",
-        "action": "Ouvre assemblée des passeurs; tente louer plongeur le 19."
-      }
+        "date": "19 Lin 643 09:00",
+        "action": "Tenter louer plongeur si passage bloqué."
+      },
+      "dernier_evenement_etat": "EV-000016"
     },
     {
       "id": "NPC-006",
@@ -470,20 +476,435 @@
     },
     {
       "id": "NPC-021",
-      "source_event": null,
+      "source_event": "EV-000003",
       "source": "Préparation scène initiale",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Mule du voiturier",
       "role": "Animal de traction",
       "histoire": "Mule adulte en bonne santé, attelée à la charrette accidentée",
       "motivation": "Se dégager du danger; non hostile sauf panique ou agression; Dressage selon réaction; ne négocie pas",
       "connaissances": "Perception et odeurs locales, aucun savoir humain",
-      "attitude": "effrayée par accident, indifférente envers PJ",
+      "attitude": "calmée, indemne",
       "lieu_id": "L-002",
-      "interaction": "aucune",
+      "interaction": "Rendue à Edran, sur chemin ferme.",
       "prochaine_action": {
-        "date": "18 Lin 643 07:11",
-        "action": "Tire sur les traits tant que panique, sans jeter de dés de PJ."
+        "date": "18 Lin 643 07:15",
+        "action": "Avec Edran après sauvetage."
+      },
+      "dernier_evenement_etat": "EV-000003"
+    },
+    {
+      "id": "NPC-022",
+      "source_event": "EV-000009",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Garen Fersaule",
+      "role": "Commis du Bourdon",
+      "histoire": "Nain, placarde offre et signe contrat.",
+      "motivation": "Livraison intacte, refuse poursuite des bandits et recrute avec démonstration/accord écrit.",
+      "connaissances": "Route, tentative racontée par Bering; pas passé de Mitza.",
+      "lieu_id": "L-003",
+      "attitude": "indifférent",
+      "interaction": "Mitza engagée, contrat terminé et payé.",
+      "prochaine_action": {
+        "date": "18 Lin 643 après 12:00",
+        "action": "Reste à Mérival et suit compte de livraison ; réception constatée à Rouillegrève."
+      }
+    },
+    {
+      "id": "NPC-023",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Dagna Riel",
+      "role": "Cheffe d’escorte salariée",
+      "histoire": "Humaine 42 ans, ancienne garde de marché.",
+      "motivation": "Livrer tous les attelages, refuse abandon conducteur.",
+      "connaissances": "Deux voyages sur route et détour, consignes.",
+      "lieu_id": "L-009",
+      "attitude": "indifférent",
+      "interaction": "Consignes données, livraison et constat signés.",
+      "prochaine_action": {
+        "date": "18 Lin 643 après 16:10",
+        "action": "Service clos, prend repos."
+      }
+    },
+    {
+      "id": "NPC-024",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Oren Bosc",
+      "role": "Garde salarié",
+      "histoire": "Demi-orque 29 ans, enfants à loger.",
+      "motivation": "Survivre, salaire; refuse poursuite loin véhicules.",
+      "connaissances": "Consignes et incident rapporté.",
+      "lieu_id": "L-009",
+      "attitude": "indifférent",
+      "interaction": "Arrière-garde, arrivée intact.",
+      "prochaine_action": {
+        "date": "18 Lin 643 après 16:10",
+        "action": "Service clos, libre."
+      }
+    },
+    {
+      "id": "NPC-025",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Orsane Tille",
+      "role": "Mercenaire indépendante",
+      "histoire": "Humaine 24 ans, ancienne chasseuse.",
+      "motivation": "Acheter arc, contrats; refuse service gratuit et mort certaine.",
+      "connaissances": "Conduite du convoi et route, pas passé PJ.",
+      "lieu_id": "L-009",
+      "attitude": "indifférente",
+      "interaction": "Escortée et payée; a loué couchage et conclu contrat avec Ysarn.",
+      "prochaine_action": {
+        "date": "19 Lin 643 09:00",
+        "action": "Part avec Ysarn selon contrat indépendant."
+      }
+    },
+    {
+      "id": "NPC-026",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Bering Sault",
+      "role": "Charretier",
+      "histoire": "Premier attelage, expérience 12 ans",
+      "motivation": "Livrer, refuse combattre sauf survie",
+      "connaissances": "Témoin tentative de vol 14 Lin",
+      "lieu_id": "L-009",
+      "attitude": "indifférent",
+      "interaction": "Aucun échange personnel établi.",
+      "prochaine_action": {
+        "date": "18 Lin 643 après 16:10",
+        "action": "Livraison intacte; fin du trajet."
+      }
+    },
+    {
+      "id": "NPC-027",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Lio Carme",
+      "role": "Charretier",
+      "histoire": "Deuxième chariot",
+      "motivation": "Protéger cheval, refuse danger gratuit",
+      "connaissances": "Consignes convoi",
+      "lieu_id": "L-009",
+      "attitude": "indifférent",
+      "interaction": "Aucun échange personnel établi.",
+      "prochaine_action": {
+        "date": "18 Lin 643 après 16:10",
+        "action": "Livraison intacte; fin du trajet."
+      }
+    },
+    {
+      "id": "NPC-028",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Marn Dussel",
+      "role": "Charretier",
+      "histoire": "Troisième chariot, endetté mais pas complice",
+      "motivation": "Épargner essieu, se couvrir si tir",
+      "connaissances": "Consignes convoi",
+      "lieu_id": "L-009",
+      "attitude": "indifférent",
+      "interaction": "Aucun échange personnel établi.",
+      "prochaine_action": {
+        "date": "18 Lin 643 après 16:10",
+        "action": "Livraison intacte; fin du trajet."
+      }
+    },
+    {
+      "id": "NPC-029",
+      "source_event": "EV-000020",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Darsen Creux",
+      "role": "Bandit du relais",
+      "histoire": "Ex-contremaître",
+      "motivation": "Vivres et argent; refuse tuer pour un sac si retrait possible",
+      "connaissances": "Convoi perçu selon positions; aucune identité PJ connue.",
+      "lieu_id": "L-019",
+      "attitude": "menaçante si opportunité",
+      "interaction": "Opposition non neutralisée ; convoi passé sans combat.",
+      "prochaine_action": {
+        "date": "18 Lin 643 15:15 puis 16:00",
+        "action": "Abandon du guet si aucune proie, retour carrière distincte à 800 m nord; résultat hors champ à vérifier."
+      }
+    },
+    {
+      "id": "NPC-030",
+      "source_event": "EV-000020",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Nella Ore",
+      "role": "Bandit du relais",
+      "histoire": "Bandit",
+      "motivation": "Capturer cheval si sûre; fuit si Darsen tombe",
+      "connaissances": "Convoi perçu selon positions; aucune identité PJ connue.",
+      "lieu_id": "L-019",
+      "attitude": "menaçante si opportunité",
+      "interaction": "Opposition non neutralisée ; convoi passé sans combat.",
+      "prochaine_action": {
+        "date": "18 Lin 643 15:15 puis 16:00",
+        "action": "Abandon du guet si aucune proie, retour carrière distincte à 800 m nord; résultat hors champ à vérifier."
+      }
+    },
+    {
+      "id": "NPC-031",
+      "source_event": "EV-000020",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Vesk Lorn",
+      "role": "Bandit du relais",
+      "histoire": "Bandit impulsif",
+      "motivation": "Récupérer part, frappe si menacé, ne poursuit pas hors relais",
+      "connaissances": "Convoi perçu selon positions; aucune identité PJ connue.",
+      "lieu_id": "L-019",
+      "attitude": "menaçante si opportunité",
+      "interaction": "Opposition non neutralisée ; convoi passé sans combat.",
+      "prochaine_action": {
+        "date": "18 Lin 643 15:15 puis 16:00",
+        "action": "Abandon du guet si aucune proie, retour carrière distincte à 800 m nord; résultat hors champ à vérifier."
+      }
+    },
+    {
+      "id": "NPC-032",
+      "source_event": "EV-000020",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Rime Toval",
+      "role": "Bandit du relais",
+      "histoire": "Guetteuse",
+      "motivation": "Nourrir frère; refuse combat désespéré",
+      "connaissances": "Convoi perçu selon positions; aucune identité PJ connue.",
+      "lieu_id": "L-019",
+      "attitude": "menaçante si opportunité",
+      "interaction": "Opposition non neutralisée ; convoi passé sans combat.",
+      "prochaine_action": {
+        "date": "18 Lin 643 15:15 puis 16:00",
+        "action": "Abandon du guet si aucune proie, retour carrière distincte à 800 m nord; résultat hors champ à vérifier."
+      }
+    },
+    {
+      "id": "NPC-033",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Cheval de trait du chariot 1",
+      "role": "Animal de traction",
+      "histoire": "Cheval du convoi",
+      "motivation": "Transport, réagit aux dangers",
+      "connaissances": "Stimuli locaux",
+      "lieu_id": "L-009",
+      "attitude": "indifférent",
+      "interaction": "Aucun changement.",
+      "prochaine_action": {
+        "date": "18 Lin 643 après 16:10",
+        "action": "Livré intact."
+      }
+    },
+    {
+      "id": "NPC-034",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Cheval de trait du chariot 2",
+      "role": "Animal de traction",
+      "histoire": "Cheval du convoi",
+      "motivation": "Transport, réagit aux dangers",
+      "connaissances": "Stimuli locaux",
+      "lieu_id": "L-009",
+      "attitude": "indifférent",
+      "interaction": "Aucun changement.",
+      "prochaine_action": {
+        "date": "18 Lin 643 après 16:10",
+        "action": "Livré intact."
+      }
+    },
+    {
+      "id": "NPC-035",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Cheval de trait du chariot 3",
+      "role": "Animal de traction",
+      "histoire": "Cheval du convoi",
+      "motivation": "Transport, réagit aux dangers",
+      "connaissances": "Stimuli locaux",
+      "lieu_id": "L-009",
+      "attitude": "indifférent",
+      "interaction": "Aucun changement.",
+      "prochaine_action": {
+        "date": "18 Lin 643 après 16:10",
+        "action": "Livré intact."
+      }
+    },
+    {
+      "id": "NPC-036",
+      "source_event": "EV-000022",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Ysarn Veld",
+      "role": "Cartographe indépendant",
+      "histoire": "Cherche relevé architectural vendable.",
+      "motivation": "Relevé et sécurité; refuse pillage et absence de repli, budget 22 po.",
+      "connaissances": "Carte ancienne, ne connaît pas initiative de Mitza.",
+      "lieu_id": "L-009",
+      "attitude": "indifférent",
+      "interaction": "Aucune embauche Mitza; Orsane seule contrat autonome.",
+      "prochaine_action": {
+        "date": "19 Lin 643 09:00",
+        "action": "Départ avec Orsane, approche de la tour prévue 10:30."
+      }
+    },
+    {
+      "id": "NPC-037",
+      "source_event": "EV-000026",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Créature ailée du RDC",
+      "role": "Strige",
+      "histoire": "Occupant indépendant, niche en poutre.",
+      "motivation": "Chasser proies, se replier si menace; pas lien militaire.",
+      "connaissances": "Stimuli locaux; aucune réaction PJ établie.",
+      "lieu_id": "L-020",
+      "attitude": "indifférent",
+      "interaction": "Départ vu, pas combat.",
+      "prochaine_action": {
+        "date": "18 Lin 643 23:00",
+        "action": "Revient si vivante et non chassée, partie vers ruisseau 20:45."
+      }
+    },
+    {
+      "id": "NPC-038",
+      "source_event": "EV-000026",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Créature ailée de la corniche",
+      "role": "Strige",
+      "histoire": "Occupant indépendant extérieur.",
+      "motivation": "Chasser proies, fuir si menacée.",
+      "connaissances": "Stimuli locaux, pas détection établie.",
+      "lieu_id": "L-020",
+      "attitude": "indifférent",
+      "interaction": "Pas combat, non identifiée.",
+      "prochaine_action": {
+        "date": "18 Lin 643 21:20",
+        "action": "Sort prairie est, retour prévu 22:45 si non chassée."
+      }
+    },
+    {
+      "id": "NPC-039",
+      "source_event": "EV-000031",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Garde des signaux",
+      "role": "Armure animée",
+      "histoire": "Garde militaire abandonnée, commandement fixé.",
+      "motivation": "Protège S3 contre intrus sans jeton, autorise porteur légitime; ne suit pas PJ.",
+      "connaissances": "A reconnu OBJ-122 présenté par Mitza, aucune parole ou autre connaissance.",
+      "lieu_id": "L-020",
+      "attitude": "non hostile envers porteur autorisé",
+      "interaction": "Mitza a neutralisé opposition à son passage, pas destruction.",
+      "prochaine_action": {
+        "date": "18 Lin 643 après 20:57",
+        "action": "Reprend garde, laisse accès à Mitza avec jeton; reste intact."
+      }
+    },
+    {
+      "id": "NPC-040",
+      "source_event": "EV-000009",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Hadrien Voss",
+      "role": "Cordonnier bailleur",
+      "histoire": "Chambre meublée au-dessus atelier",
+      "motivation": "Locataire calme, prépaiement 3po/semaine",
+      "connaissances": "Avis public",
+      "lieu_id": "L-003",
+      "attitude": "indifférent",
+      "interaction": "Avis ou interaction rapportés, sans engagement.",
+      "prochaine_action": {
+        "date": "20 Lin 643",
+        "action": "Renouvelle avis si non loué"
+      }
+    },
+    {
+      "id": "NPC-041",
+      "source_event": "EV-000009",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Dalric Bess",
+      "role": "Contremaître quai",
+      "histoire": "Manutention 4pa/jour",
+      "motivation": "Terminer barges; refuse danger non autorisé",
+      "connaissances": "Avis public",
+      "lieu_id": "L-003",
+      "attitude": "indifférent",
+      "interaction": "Avis ou interaction rapportés, sans engagement.",
+      "prochaine_action": {
+        "date": "18 Lin 643 09:00",
+        "action": "Équipe au travail; résultat hors champ"
+      }
+    },
+    {
+      "id": "NPC-042",
+      "source_event": "EV-000009",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Marne Liro",
+      "role": "Batelière",
+      "histoire": "Barge Chante-Quille",
+      "motivation": "Remplir places et livrer sel, refuse surcharge/crédit",
+      "connaissances": "Avis public",
+      "lieu_id": "L-003",
+      "attitude": "indifférent",
+      "interaction": "Avis ou interaction rapportés, sans engagement.",
+      "prochaine_action": {
+        "date": "18 Lin 643 13:00",
+        "action": "Départ si navigabilité et charge; confirmation hors champ"
+      }
+    },
+    {
+      "id": "NPC-043",
+      "source_event": "EV-000012",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Aline Hêtre",
+      "role": "Archiviste",
+      "histoire": "Lecture publique chancellerie",
+      "motivation": "Fournir accès public, protège manuscrits et archives privées",
+      "connaissances": "Fonds de la chancellerie, ignore passé PJ",
+      "lieu_id": "L-015",
+      "attitude": "indifférent",
+      "interaction": "Avis ou interaction rapportés, sans engagement.",
+      "prochaine_action": {
+        "date": "18 Lin 643 13:00",
+        "action": "Retour prévu en salle"
+      }
+    },
+    {
+      "id": "NPC-044",
+      "source_event": "EV-000015",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "nom": "Olven",
+      "role": "Technicien",
+      "histoire": "Présent au bureau Sercan",
+      "motivation": "Fonction technique, aucune promesse à Mitza",
+      "connaissances": "Mécanismes selon bureau, pas origine PJ",
+      "lieu_id": "L-015",
+      "attitude": "indifférent",
+      "interaction": "Avis ou interaction rapportés, sans engagement.",
+      "prochaine_action": {
+        "date": "18 Lin 643 11:00",
+        "action": "Fin présence au bureau"
       }
     }
   ],
@@ -565,17 +986,19 @@
       "id": "L-002",
       "source_event": "EV-000002",
       "source": "RP-000001, narration d’ouverture; détails privés de préparation conservés",
-      "statut": "actif",
+      "statut": "visite",
       "nom": "Ponceau des Trois Ardoises",
-      "description": "Ponceau de pierre: route ouest-est, ravin de 3 m, ruisseau gonflé et boue. Incident actuel: charrette basculée; pas de combat imposé."
+      "description": "Ponceau de pierre: route ouest-est, ravin de 3 m, ruisseau gonflé et boue. Incident actuel: charrette basculée; pas de combat imposé.",
+      "dernier_evenement_etat": "EV-000003"
     },
     {
       "id": "L-003",
-      "source_event": null,
+      "source_event": "EV-000008",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "visite",
       "nom": "Mérival",
-      "description": "Bourg fortifié de 1184 habitants, chef-lieu de vallée, pont, ateliers, marché couvert, chancellerie et hospice. Porte ouest sur route, porte est vers levée, passage piéton nord."
+      "description": "Bourg fortifié de 1184 habitants, chef-lieu de vallée, pont, ateliers, marché couvert, chancellerie et hospice. Porte ouest sur route, porte est vers levée, passage piéton nord.",
+      "dernier_evenement_etat": "EV-000008"
     },
     {
       "id": "L-004",
@@ -619,11 +1042,12 @@
     },
     {
       "id": "L-009",
-      "source_event": null,
+      "source_event": "EV-000021",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "visite",
       "nom": "Bastion de Rouillegrève",
-      "description": "Garnison de frontière (212 soldats et 73 civils), contrôle route militaire, commandement indépendant."
+      "description": "Garnison de frontière (212 soldats et 73 civils), contrôle route militaire, commandement indépendant.",
+      "dernier_evenement_etat": "EV-000021"
     },
     {
       "id": "L-010",
@@ -659,27 +1083,30 @@
     },
     {
       "id": "L-014",
-      "source_event": null,
+      "source_event": "EV-000015",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "visite",
       "nom": "Maison de l’Écu d’Argile",
-      "description": "Mérival, dispensaire et hospice, 12 places dont 9 occupées, boîte à aumônes et réserve."
+      "description": "Mérival, dispensaire et hospice, 12 places dont 9 occupées, boîte à aumônes et réserve.",
+      "dernier_evenement_etat": "EV-000015"
     },
     {
       "id": "L-015",
-      "source_event": null,
+      "source_event": "EV-000012",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "visite",
       "nom": "Chancellerie du Pont",
-      "description": "Mérival, guichet public, bureau des eaux, archives à l’étage, porte latérale fermée sous contrôle administratif."
+      "description": "Mérival, guichet public, bureau des eaux, archives à l’étage, porte latérale fermée sous contrôle administratif.",
+      "dernier_evenement_etat": "EV-000012"
     },
     {
       "id": "L-016",
-      "source_event": null,
+      "source_event": "EV-000009",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "visite",
       "nom": "Marché des Deux Toits",
-      "description": "Mérival, poissons, cordonniers et halles, place des contrats et bateliers. 30 étals le 18 Lin; 5 vendeurs forains; annonces publiques."
+      "description": "Mérival, poissons, cordonniers et halles, place des contrats et bateliers. 30 étals le 18 Lin; 5 vendeurs forains; annonces publiques.",
+      "dernier_evenement_etat": "EV-000009"
     },
     {
       "id": "L-017",
@@ -696,6 +1123,33 @@
       "statut": "actif",
       "nom": "Galerie des Factrices",
       "description": "Voie d’origine, fissure bouchée derrière après l’éboulement; deux bassins et abri déjà franchis avant jeu. Retour immédiat par la même fissure impossible."
+    },
+    {
+      "id": "L-019",
+      "source_event": "EV-000020",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "visite",
+      "nom": "Ancien relais du km 7",
+      "description": "Ancien péage de la route Mérival–Rouillegrève. Demi-obstacle sur accotement, fossé, ruine et bosquet; trajet géométrique dans dossier MJ."
+    },
+    {
+      "id": "L-020",
+      "source_event": "EV-000025",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "visite",
+      "nom": "Tour du Corbeau",
+      "description": "6 km NE de Rouillegrève, vestige deux niveaux, cour, RDC S1, citerne S2, étage S3, passage latéral partiellement bloqué. Carte et état narratif conservés au dossier MJ.",
+      "etat_local": {
+        "D1": "ouverte",
+        "trappe": "ouverte",
+        "dalle_trois_encoches": "déplacée",
+        "corde": "fixée à poutre",
+        "coffre": "près trappe, ouvert au dernier état attesté",
+        "gardien": "intact, garde en position, accès autorisé à Mitza par jeton",
+        "armoire": "fermée, non explorée",
+        "table_signaux": "non examinée",
+        "joueur": "seuil S3 avant ligne"
+      }
     }
   ],
   "connexions": [
@@ -878,6 +1332,36 @@
       "destination_id": "L-016",
       "conditions": "place couverte",
       "distance": "180 m"
+    },
+    {
+      "id": "CONN-019",
+      "source_event": "EV-000020",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "origine_id": "L-003",
+      "destination_id": "L-019",
+      "conditions": "Route charretière, km7, relais, contournement préparé",
+      "distance": "7 km"
+    },
+    {
+      "id": "CONN-020",
+      "source_event": "EV-000021",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "origine_id": "L-019",
+      "destination_id": "L-009",
+      "conditions": "Route charretière",
+      "distance": "6 km"
+    },
+    {
+      "id": "CONN-021",
+      "source_event": "EV-000025",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "origine_id": "L-009",
+      "destination_id": "L-020",
+      "conditions": "Ancien chemin militaire, ruisseau et crête",
+      "distance": "6 km"
     }
   ],
   "objets": [
@@ -893,10 +1377,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 2500,
       "poids_kg": 1.5,
-      "emplacement": "Ceinture"
+      "emplacement": "Ceinture",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-002",
@@ -910,10 +1395,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 1000,
       "poids_kg": 1.0,
-      "emplacement": "Ceinture"
+      "emplacement": "Ceinture",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-003",
@@ -927,10 +1413,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 1000,
       "poids_kg": 5.0,
-      "emplacement": "Sur soi"
+      "emplacement": "Sur soi",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-004",
@@ -944,10 +1431,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 2500,
       "poids_kg": 0.5,
-      "emplacement": "Ceinture"
+      "emplacement": "Ceinture",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-005",
@@ -961,10 +1449,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 1000,
       "poids_kg": 2.5,
-      "emplacement": "Sac"
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-006",
@@ -978,10 +1467,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 2500,
       "poids_kg": 2.5,
-      "emplacement": "Sac"
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-007",
@@ -995,10 +1485,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 500,
       "poids_kg": 0.5,
-      "emplacement": "Sur soi"
+      "emplacement": "Sur soi",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-008",
@@ -1012,10 +1503,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 10,
       "poids_kg": 0,
-      "emplacement": "Manche"
+      "emplacement": "Manche",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-009",
@@ -1029,10 +1521,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 10,
       "poids_kg": 0,
-      "emplacement": "Sac"
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-010",
@@ -1046,10 +1539,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 100,
       "poids_kg": 2.0,
-      "emplacement": "Sur soi"
+      "emplacement": "Sur soi",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-011",
@@ -1063,10 +1557,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 200,
       "poids_kg": 2.5,
-      "emplacement": "Dos"
+      "emplacement": "Dos",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-012",
@@ -1080,10 +1575,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 100,
       "poids_kg": 1.0,
-      "emplacement": "Ceinture"
+      "emplacement": "Ceinture",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-013",
@@ -1097,10 +1593,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 50,
       "poids_kg": 0.5,
-      "emplacement": "Sac"
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-014",
@@ -1114,10 +1611,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 1,
       "poids_kg": 0,
-      "emplacement": "Sac"
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-015",
@@ -1131,27 +1629,29 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 100,
       "poids_kg": 0,
-      "emplacement": "Sac"
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-016",
       "source_event": "EV-000001",
       "source": "CREATION/ (consolidation de départ)",
-      "statut": "porte",
+      "statut": "depose",
       "nom": "Corde",
-      "description": "Corde enroulée.",
+      "description": "Corde intacte attachée à la poutre du RDC de la Tour, extrémité vers citerne ; laissée déployée au dernier état attesté.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
-      "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "porteur_id": null,
+      "lieu_id": "L-020",
       "valeur": 100,
       "poids_kg": 2.5,
-      "emplacement": "Extérieur du sac"
+      "emplacement": "RDC S1/S2, poutre",
+      "dernier_evenement_etat": "EV-000029"
     },
     {
       "id": "OBJ-017",
@@ -1165,10 +1665,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 10,
       "poids_kg": 0.5,
-      "emplacement": "Sac"
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-018",
@@ -1182,10 +1683,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 500,
       "poids_kg": 1.0,
-      "emplacement": "Extérieur du sac"
+      "emplacement": "Extérieur du sac",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-019",
@@ -1199,10 +1701,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 20,
       "poids_kg": 2.5,
-      "emplacement": "Ceinture"
+      "emplacement": "Ceinture",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-020",
@@ -1216,10 +1719,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 200,
       "poids_kg": 2.5,
-      "emplacement": "Extérieur du sac"
+      "emplacement": "Extérieur du sac",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-021",
@@ -1233,10 +1737,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": 50,
       "poids_kg": 1.0,
-      "emplacement": "Sac"
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-022",
@@ -1250,10 +1755,11 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-001",
+      "lieu_id": "L-020",
       "valeur": "inconnue",
       "poids_kg": 0,
-      "emplacement": "Manche"
+      "emplacement": "Manche",
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "OBJ-023",
@@ -1545,19 +2051,21 @@
     },
     {
       "id": "OBJ-041",
-      "source_event": null,
+      "source_event": "EV-000007",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "transfere",
       "nom": "Bourse Edran",
-      "description": "4 po maximum de récompense.",
-      "quantite": 1,
+      "description": "Les 4 po prévus ont été versés à Mitza et crédités CPT-001, aucune double comptabilisation.",
+      "quantite": 0,
       "unite": "unité",
       "proprietaire": "NPC-001",
       "lieu_id": "L-002",
-      "porteur_id": "NPC-001",
-      "valeur": 400,
+      "porteur_id": null,
+      "valeur": 0,
       "poids_kg": 0.04,
-      "provenance": "Recettes route"
+      "provenance": "Recettes route",
+      "dernier_evenement_etat": "EV-000007",
+      "ancien_montant_pc": 400
     },
     {
       "id": "OBJ-042",
@@ -2070,6 +2578,546 @@
       "valeur": 100,
       "poids_kg": 1.5,
       "provenance": "Équipement profil SRD et munitions fixées"
+    },
+    {
+      "id": "OBJ-100",
+      "source_event": "EV-000011",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "porte",
+      "nom": "Copie du contrat du Bourdon",
+      "description": "Contrat signé, 6 po à la réception, repas, aucun retour; payé, copie conservée.",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Remis par Garen",
+      "proprietaire": "PJ-001",
+      "lieu_id": "L-020",
+      "porteur_id": "PJ-001",
+      "valeur": "non fixée",
+      "poids_kg": 0
+    },
+    {
+      "id": "OBJ-101",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Bourse de 2 po",
+      "description": "Monnaie individuelle",
+      "quantite": 1,
+      "unite": "bourse",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-029",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-029",
+      "valeur": 200,
+      "poids_kg": 0.02
+    },
+    {
+      "id": "OBJ-102",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Armure de cuir",
+      "description": "Profil SRD",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-029",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-029",
+      "valeur": 1000,
+      "poids_kg": 5
+    },
+    {
+      "id": "OBJ-103",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Cimeterre",
+      "description": "Profil SRD",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-029",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-029",
+      "valeur": 2500,
+      "poids_kg": 1.5
+    },
+    {
+      "id": "OBJ-104",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Arbalète légère",
+      "description": "Profil SRD",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-029",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-029",
+      "valeur": 2500,
+      "poids_kg": 2.5
+    },
+    {
+      "id": "OBJ-105",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Carreaux",
+      "description": "Munitions fixées",
+      "quantite": 10,
+      "unite": "carreau",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-029",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-029",
+      "valeur": 5,
+      "poids_kg": null
+    },
+    {
+      "id": "OBJ-106",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Bourse de 2 po",
+      "description": "Monnaie individuelle",
+      "quantite": 1,
+      "unite": "bourse",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-030",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-030",
+      "valeur": 200,
+      "poids_kg": 0.02
+    },
+    {
+      "id": "OBJ-107",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Armure de cuir",
+      "description": "Profil SRD",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-030",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-030",
+      "valeur": 1000,
+      "poids_kg": 5
+    },
+    {
+      "id": "OBJ-108",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Cimeterre",
+      "description": "Profil SRD",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-030",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-030",
+      "valeur": 2500,
+      "poids_kg": 1.5
+    },
+    {
+      "id": "OBJ-109",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Arbalète légère",
+      "description": "Profil SRD",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-030",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-030",
+      "valeur": 2500,
+      "poids_kg": 2.5
+    },
+    {
+      "id": "OBJ-110",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Carreaux",
+      "description": "Munitions fixées",
+      "quantite": 10,
+      "unite": "carreau",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-030",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-030",
+      "valeur": 5,
+      "poids_kg": null
+    },
+    {
+      "id": "OBJ-111",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Bourse de 2 po",
+      "description": "Monnaie individuelle",
+      "quantite": 1,
+      "unite": "bourse",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-031",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-031",
+      "valeur": 200,
+      "poids_kg": 0.02
+    },
+    {
+      "id": "OBJ-112",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Armure de cuir",
+      "description": "Profil SRD",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-031",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-031",
+      "valeur": 1000,
+      "poids_kg": 5
+    },
+    {
+      "id": "OBJ-113",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Cimeterre",
+      "description": "Profil SRD",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-031",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-031",
+      "valeur": 2500,
+      "poids_kg": 1.5
+    },
+    {
+      "id": "OBJ-114",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Arbalète légère",
+      "description": "Profil SRD",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-031",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-031",
+      "valeur": 2500,
+      "poids_kg": 2.5
+    },
+    {
+      "id": "OBJ-115",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Carreaux",
+      "description": "Munitions fixées",
+      "quantite": 10,
+      "unite": "carreau",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-031",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-031",
+      "valeur": 5,
+      "poids_kg": null
+    },
+    {
+      "id": "OBJ-116",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Bourse de 2 po",
+      "description": "Monnaie individuelle",
+      "quantite": 1,
+      "unite": "bourse",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-032",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-032",
+      "valeur": 200,
+      "poids_kg": 0.02
+    },
+    {
+      "id": "OBJ-117",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Armure de cuir",
+      "description": "Profil SRD",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-032",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-032",
+      "valeur": 1000,
+      "poids_kg": 5
+    },
+    {
+      "id": "OBJ-118",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Cimeterre",
+      "description": "Profil SRD",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-032",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-032",
+      "valeur": 2500,
+      "poids_kg": 1.5
+    },
+    {
+      "id": "OBJ-119",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Arbalète légère",
+      "description": "Profil SRD",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-032",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-032",
+      "valeur": 2500,
+      "poids_kg": 2.5
+    },
+    {
+      "id": "OBJ-120",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Carreaux",
+      "description": "Munitions fixées",
+      "quantite": 10,
+      "unite": "carreau",
+      "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
+      "proprietaire": "NPC-032",
+      "lieu_id": "L-019",
+      "porteur_id": "NPC-032",
+      "valeur": 5,
+      "poids_kg": null
+    },
+    {
+      "id": "OBJ-121",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Sacs de grain volés",
+      "description": "Deux sacs de 25kg, abri de carrière distinct",
+      "quantite": 2,
+      "unite": "sac",
+      "provenance": "Lot préfixé Q-007",
+      "proprietaire": "Paysan non identifié de Hautes-Tresses",
+      "lieu_id": "L-019",
+      "porteur_id": null,
+      "valeur": "non fixée",
+      "poids_kg": 25,
+      "emplacement": "abri de la carrière distinct à 800m nord; pas au relais"
+    },
+    {
+      "id": "OBJ-122",
+      "source_event": "EV-000028",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "porte",
+      "nom": "Jeton du veilleur",
+      "description": "Disque bronze au corbeau et trois clous ; inscription VEILLEUR DE SIGNAUX ; autorise passage, conservé par Mitza.",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Tiroir table renversée du RDC S1",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "lieu_id": "L-020",
+      "porteur_id": "PJ-001",
+      "valeur": 200,
+      "poids_kg": 0
+    },
+    {
+      "id": "OBJ-123",
+      "source_event": "EV-000030",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "depose",
+      "nom": "Bourse de réserve",
+      "description": "9 po et 12 pa déjà portés au compte CPT-001; contenant et monnaie sous possession PJ, dernier emplacement dans coffre ouvert.",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Cache de secours LOT-106",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "lieu_id": "L-020",
+      "porteur_id": null,
+      "valeur": 1020,
+      "poids_kg": null,
+      "detenteur": "PJ-001",
+      "conteneur": "OBJ-133",
+      "credit_compte": "EV-000030",
+      "valeur_comptable_additionnelle_pc": 0
+    },
+    {
+      "id": "OBJ-124",
+      "source_event": "EV-000030",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "depose",
+      "nom": "Potion de guérison",
+      "description": "Un flacon scellé marqué SOINS, non consommé.",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Cache de secours LOT-106",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "lieu_id": "L-020",
+      "porteur_id": null,
+      "valeur": 5000,
+      "poids_kg": null,
+      "detenteur": "PJ-001",
+      "conteneur": "OBJ-133"
+    },
+    {
+      "id": "OBJ-125",
+      "source_event": "EV-000030",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "depose",
+      "nom": "Étui à cartes bronze",
+      "description": "Étui de bronze; contenu non observé à ce stade, aucune ouverture attestée.",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Cache de secours LOT-106",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "lieu_id": "L-020",
+      "porteur_id": null,
+      "valeur": 300,
+      "poids_kg": 0.25,
+      "detenteur": "PJ-001",
+      "conteneur": "OBJ-133"
+    },
+    {
+      "id": "OBJ-126",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Échelle de bois",
+      "description": "Échelle 3m, cour appentis",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Préparation Q-008",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "lieu_id": "L-020",
+      "porteur_id": null,
+      "valeur": 100,
+      "poids_kg": 5
+    },
+    {
+      "id": "OBJ-127",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Carnet de signaux",
+      "description": "Réservé au lot fixé, armoire non ouverte",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Préparation Q-008",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "lieu_id": "L-020",
+      "porteur_id": null,
+      "valeur": 400,
+      "poids_kg": 0.5
+    },
+    {
+      "id": "OBJ-128",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Coffret bois",
+      "description": "Réservé au lot fixé, armoire non ouverte",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Préparation Q-008",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "lieu_id": "L-020",
+      "porteur_id": null,
+      "valeur": 100,
+      "poids_kg": null
+    },
+    {
+      "id": "OBJ-129",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Broche bronze au corbeau",
+      "description": "Objet d’art, armoire non ouverte",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Préparation Q-008",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "lieu_id": "L-020",
+      "porteur_id": null,
+      "valeur": 800,
+      "poids_kg": 0.2
+    },
+    {
+      "id": "OBJ-131",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Ferraille du gardien",
+      "description": "Uniquement si réellement détruit/démonté ; gardien intact, objet non disponible comme butin",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Préparation Q-008",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "lieu_id": "L-020",
+      "porteur_id": null,
+      "valeur": 400,
+      "poids_kg": 25,
+      "condition": "Destruction effective ; non réalisée"
+    },
+    {
+      "id": "OBJ-132",
+      "source_event": "EV-000028",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "porte",
+      "nom": "Plaquette de réserve",
+      "description": "Bois gravé RÉSERVE DE SECOURS — CITERNE — DALLE AUX TROIS ENCOCHES.",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "RDC à côté tiroir",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "lieu_id": "L-020",
+      "porteur_id": "PJ-001",
+      "valeur": "non fixée",
+      "poids_kg": 0.05
+    },
+    {
+      "id": "OBJ-133",
+      "source_event": "EV-000029",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "depose",
+      "nom": "Coffre de réserve",
+      "description": "Coffre bois cerclé bronze, simple fermoir, ouvert, déposé près trappe; contient 123 à 125 au dernier état attesté. Possession matérielle PJ, droit non tranché.",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Cache sous dalle citerne, remonté par Mitza",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "lieu_id": "L-020",
+      "porteur_id": null,
+      "valeur": 100,
+      "poids_kg": 1.5,
+      "detenteur": "PJ-001",
+      "emplacement": "RDC S1 près trappe"
     }
   ],
   "lots": [
@@ -2361,6 +3409,157 @@
         "OBJ-072",
         "OBJ-073"
       ]
+    },
+    {
+      "id": "LOT-100",
+      "source_event": "EV-000021",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "verse",
+      "nom": "Prestation d’escorte",
+      "provenance": "Contrat Bourdon et caisse compagnie",
+      "acces": "Réception conforme, payé 6 po",
+      "proprietaire": "FAC-003",
+      "objet_ids": [
+        "OBJ-100"
+      ]
+    },
+    {
+      "id": "LOT-101",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Équipement de Darsen Creux",
+      "provenance": "Dossier MJ Q-007",
+      "acces": "Sur porteur ; aucune saisie",
+      "proprietaire": "NPC-029",
+      "objet_ids": [
+        "OBJ-101",
+        "OBJ-102",
+        "OBJ-103",
+        "OBJ-104",
+        "OBJ-105"
+      ]
+    },
+    {
+      "id": "LOT-102",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Équipement de Nella Ore",
+      "provenance": "Dossier MJ Q-007",
+      "acces": "Sur porteur ; aucune saisie",
+      "proprietaire": "NPC-030",
+      "objet_ids": [
+        "OBJ-106",
+        "OBJ-107",
+        "OBJ-108",
+        "OBJ-109",
+        "OBJ-110"
+      ]
+    },
+    {
+      "id": "LOT-103",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Équipement de Vesk Lorn",
+      "provenance": "Dossier MJ Q-007",
+      "acces": "Sur porteur ; aucune saisie",
+      "proprietaire": "NPC-031",
+      "objet_ids": [
+        "OBJ-111",
+        "OBJ-112",
+        "OBJ-113",
+        "OBJ-114",
+        "OBJ-115"
+      ]
+    },
+    {
+      "id": "LOT-104",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Équipement de Rime Toval",
+      "provenance": "Dossier MJ Q-007",
+      "acces": "Sur porteur ; aucune saisie",
+      "proprietaire": "NPC-032",
+      "objet_ids": [
+        "OBJ-116",
+        "OBJ-117",
+        "OBJ-118",
+        "OBJ-119",
+        "OBJ-120"
+      ]
+    },
+    {
+      "id": "LOT-105",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Ravitaillement volé",
+      "provenance": "Préparation Q-007",
+      "acces": "Abri carrière distinct, pas découvert",
+      "proprietaire": "Paysan non identifié de Hautes-Tresses",
+      "objet_ids": [
+        "OBJ-121"
+      ]
+    },
+    {
+      "id": "LOT-106",
+      "source_event": "EV-000030",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Cache de la citerne",
+      "provenance": "Réserve militaire abandonnée, justification de dépassement préfixée Q-008",
+      "acces": "Coffre ouvert; accès par dalle; droits non résolus",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "objet_ids": [
+        "OBJ-123",
+        "OBJ-124",
+        "OBJ-125",
+        "OBJ-133"
+      ]
+    },
+    {
+      "id": "LOT-107",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Armoire de signaux",
+      "provenance": "Préparation Q-008",
+      "acces": "Armoire S3 non ouverte",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "objet_ids": [
+        "OBJ-127",
+        "OBJ-128",
+        "OBJ-129"
+      ]
+    },
+    {
+      "id": "LOT-108",
+      "source_event": "EV-000028",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "recupere",
+      "nom": "Jeton de garde",
+      "provenance": "Préparation Q-008",
+      "acces": "Récupéré au RDC, conservé",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "objet_ids": [
+        "OBJ-122"
+      ]
+    },
+    {
+      "id": "LOT-109",
+      "source_event": null,
+      "source": "Dossier scénario MJ, préparation antérieure",
+      "statut": "prepare",
+      "nom": "Ferraille éventuelle",
+      "provenance": "Préparation Q-008",
+      "acces": "Destruction et démontage effectifs seulement ; pas réalisée",
+      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "objet_ids": [
+        "OBJ-131"
+      ]
     }
   ],
   "comptes": [
@@ -2370,14 +3569,15 @@
       "source": "CREATION/ (consolidation de départ)",
       "statut": "actif",
       "nom": "Bourse Mitza, cuivre équivalent",
-      "solde_pc": 2200,
+      "solde_pc": 4216,
       "proprietaire": "PJ-001",
       "detail": {
-        "po": 22,
-        "pa": 0,
-        "pc": 0
+        "po": 42,
+        "pa": 1,
+        "pc": 6
       },
-      "calcul": "100+8−25−10−10−25−16=22 po"
+      "calcul": "2200 + 400 + 600 − 4 + 900 + 120 = 4216 pc ; crédit unique du coffre",
+      "dernier_evenement_etat": "EV-000031"
     }
   ],
   "canon": [
@@ -2578,40 +3778,284 @@
       "description": "Route vers bourg à l’est, vers pâtures à l’ouest, sentier de chèvres longe escarpement sans passer ponceau.",
       "visibilite": "public",
       "rp_id": "RP-000001"
+    },
+    {
+      "id": "CAN-012",
+      "source_event": "EV-000010",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Invocation liturgique",
+      "type": "culture",
+      "description": "Formule elfique liturgique de Sélithre; traduction : Que mes lames servent la Lune.",
+      "visibilite": "public",
+      "rp_id": "RP-000004"
+    },
+    {
+      "id": "CAN-013",
+      "source_event": "EV-000013",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Histoire régionale connue",
+      "type": "observation",
+      "description": "Les Chroniques de l’Orvane (Méren Roussel, copie de 638) évoquent Argance, retrait, chartes, ponts et ouvrages. Carte publique : Cour des Sans-Cloches abandonnée après révoltes fiscales de 618. Il s’agit de lectures et non d’une enquête sur la vérité secrète.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-014",
+      "source_event": "EV-000013",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Folklore des eaux et du plateau",
+      "type": "legende",
+      "description": "Récits du recueil anonyme Contes des gens d’eau ; leur vérité reste inconnue.",
+      "visibilite": "public",
+      "rp_id": "RP-000006"
+    },
+    {
+      "id": "CAN-015",
+      "source_event": "EV-000013",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Guide des routes et des bêtes",
+      "type": "lecture",
+      "description": "Orsen de Brume (640), témoignages de loups, sangliers, striges en ruines et récits de morts-vivants; aucun passage consulté ne cite Avel ou Sélithre.",
+      "visibilite": "public",
+      "rp_id": "RP-000006"
+    },
+    {
+      "id": "CAN-016",
+      "source_event": "EV-000013",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Les frères du plateau de Carme",
+      "type": "legende",
+      "description": "Légende lue, authenticité non établie.",
+      "visibilite": "public",
+      "rp_id": "RP-000006"
+    },
+    {
+      "id": "CAN-017",
+      "source_event": "EV-000006",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Personnes et ville",
+      "type": "observation",
+      "description": "Edran Lousse et Ruve Sorna se présentent; Tavel apprend à travailler avec Ruve. Région des Marches de l’Orvane, Mérival à env. 5 km est et Hautes-Tresses env. 3 km ouest; Mérival administrée par douze échevins et milice. Edran offre quatre pièces puis paie effectivement; premier verre seulement s’ils se recroisent.",
+      "visibilite": "public",
+      "rp_id": "RP-000002"
+    },
+    {
+      "id": "CAN-018",
+      "source_event": "EV-000008",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Broc Fendu",
+      "type": "observation",
+      "description": "Ruve signale le Broc Fendu, Ossa, et prix de 5 pa/nuit; Tavel doit prévenir le charron; Ruve livre son chargement.",
+      "visibilite": "public",
+      "rp_id": "RP-000003"
+    },
+    {
+      "id": "CAN-019",
+      "source_event": "EV-000009",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Possibilités publiques de Mérival",
+      "type": "observation",
+      "description": "Hadrien Voss chambre meublée 3 po/semaine; Dalric Bess quai 4 pa/jour; barge Chante-Quille 2 po/place à 13 h; foire des laines 20 Lin; assemblée 11 h. Rien accepté.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-020",
+      "source_event": "EV-000011",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Contrat du Bourdon",
+      "type": "engagement",
+      "description": "Garen Fersaule remet copie signée : trois chariots vers Rouillegrève, six po à réception, repas, pas de retour inclus; ne pas traquer les bandits hors convoi. Rendez-vous 11 h 30.",
+      "visibilite": "public",
+      "rp_id": "RP-000005"
+    },
+    {
+      "id": "CAN-021",
+      "source_event": "EV-000014",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Plaintes sur le quai",
+      "type": "observation",
+      "description": "Des figurants parlent de retards et d’humidité; leurs déclarations ne démontrent ni cause ni durée du sabotage.",
+      "visibilite": "public",
+      "rp_id": "RP-000007"
+    },
+    {
+      "id": "CAN-022",
+      "source_event": "EV-000015",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Avis de l’écluse",
+      "type": "observation",
+      "description": "Sercan du Môle signale un mécanisme bloqué; dernière ronde hier 18 h normale; risque hydraulique si pluies. Mandat rétablissement vérifié 18 po, sinon preuves exploitables 8 po, non cumulables. Artisans prévus demain, pas d’ordre d’inspection immédiate issu de Mitza; aucun contrat accepté.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-023",
+      "source_event": "EV-000016",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Assemblée des passeurs",
+      "type": "observation",
+      "description": "Branne Vivier défend libre passage et 1 pa/barge en caisse d’entretien; Bourdon souhaite bail exclusif deux ans, contestation. Pas de preuve sur cause du blocage.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-024",
+      "source_event": "EV-000017",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Écrivain public et tarifs",
+      "type": "observation",
+      "description": "Plume de Cuivre : parchemin 1 pa, papier 2 pa, encre 10 po, matériel de calligraphe 10 po. Refus de racheter parchemins magiques faute de certification ; aucune transaction. Carte publique : Rouillegrève 13 km NE, Hautes-Tresses 8 km O, Écluse 4 km E, Chante-Quille 32 km aval.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-025",
+      "source_event": "EV-000020",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Relais sur la route",
+      "type": "observation",
+      "description": "Tronc réduit passage, silhouettes de trois personnes, arbalète non braquée. Darsen demande grain, Dagna refuse, groupe laisse passer; aucun combat ni savoir vérifié de ses crimes.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-026",
+      "source_event": "EV-000021",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Escorte accomplie",
+      "type": "observation",
+      "description": "Livraison intégrale et rémunération 6 po payée à Rouillegrève; nourriture contractuelle, aucun retour promis.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-027",
+      "source_event": "EV-000022",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Offre de cartographe",
+      "type": "observation",
+      "description": "Avis de Ysarn Veld : Tour du Corbeau à 6 km NE, un ou deux gardes pour 4 po/jour, deux jours envisagés, nourriture, partage à négocier, aucun contrat de Mitza.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-028",
+      "source_event": "EV-000023",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Carte de la Tour",
+      "type": "observation",
+      "description": "Mitza a mémorisé une carte datée 602 : ancien chemin militaire, ruisseau, crête, tour à deux niveaux, cour et citerne, entrée principale et passage extérieur; aucun exemplaire acquis; état actuel inconnu au moment de la lecture.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-029",
+      "source_event": "EV-000026",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Avertissement de la salle",
+      "type": "condition",
+      "description": "La ligne et les impacts indiquent une zone surveillée, et l’inscription suggère un jeton ; à ce moment seulement une hypothèse sur le mécanisme.",
+      "visibilite": "public",
+      "rp_id": "RP-000010"
+    },
+    {
+      "id": "CAN-030",
+      "source_event": "EV-000027",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Plaquette de secours",
+      "type": "condition",
+      "description": "Plaquette de réserve, indication d’une citerne et d’une dalle à trois encoches.",
+      "visibilite": "public",
+      "rp_id": "RP-000011"
+    },
+    {
+      "id": "CAN-031",
+      "source_event": "EV-000028",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Jeton du veilleur",
+      "type": "observation",
+      "description": "Disque bronze au corbeau à trois clous, revers portant VEILLEUR DE SIGNAUX, récupéré au rez-de-chaussée avec la plaquette.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-032",
+      "source_event": "EV-000030",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Cache de secours ouverte",
+      "type": "observation",
+      "description": "Coffre remonté de la citerne et ouvert : 9 po 12 pa, potion de guérison scellée, étui de bronze. Aucun autre objet connu. Corde encore attachée et trappe ouverte au dernier état attesté.",
+      "visibilite": "public",
+      "rp_id": null
+    },
+    {
+      "id": "CAN-033",
+      "source_event": "EV-000031",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "revele",
+      "nom": "Autorisation du gardien",
+      "type": "condition",
+      "description": "Jeton présenté avant la ligne ; le gardien s’écarte et reprend son poste. Jeton conservé. Pas de franchissement déclaré ni d’armoire ouverte.",
+      "visibilite": "public",
+      "rp_id": "RP-000014"
     }
   ],
   "quetes": [
     {
       "id": "Q-001",
-      "source_event": null,
+      "source_event": "EV-000007",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "terminee",
       "titre": "Charrette au bord de l’eau",
       "objectif": "Sauver êtres vivants et/ou chargement si Mitza le souhaite.",
-      "prochaine_etape": "Secours autonome de Ruve et Tavel, ECH-002/003/037.",
+      "prochaine_etape": "Secours accompli et récompense 4 po versée ; charron prévenu par Tavel à confirmer, aucun autre engagement PJ.",
       "canon_ids": [
         "CAN-101"
       ],
       "dependance_ids": [],
-      "visible": false
+      "visible": true,
+      "dernier_evenement_etat": "EV-000007"
     },
     {
       "id": "Q-002",
-      "source_event": null,
+      "source_event": "EV-000015",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "piste_connue",
       "titre": "La Deuxième Main",
       "objectif": "Rétablir écoulement ou éclaircir interruption, choisir à qui transmettre preuves.",
-      "prochaine_etape": "Greffier affiche inspection à 10 h, Niles porte billet à midi; délais du monde.",
+      "prochaine_etape": "Avis public de rétablissement (18 po) ou preuves exploitables (8 po), non cumulables. Aucun mandat accepté. Démarche du greffier prévue demain, suivre échéances autonomes et sources crédibles.",
       "canon_ids": [
         "CAN-102",
-        "CAN-104"
+        "CAN-104",
+        "CAN-022"
       ],
       "dependance_ids": [
         "DEP-001",
         "DEP-003"
       ],
-      "visible": false
+      "visible": true
     },
     {
       "id": "Q-003",
@@ -2646,17 +4090,18 @@
     },
     {
       "id": "Q-005",
-      "source_event": null,
+      "source_event": "EV-000016",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "piste_connue",
       "titre": "Le droit de rive",
       "objectif": "Décider si s’impliquer dans bail, défendre commerce libre ou concession.",
-      "prochaine_etape": "Assemblée 18 11h, offre 14h, conseil 20 11h.",
+      "prochaine_etape": "Assemblée publique tenue 18 Lin 11h ; concession proposée par Bourdon, prochaine décision du conseil 20 Lin. Aucun engagement Mitza ; résultat de l’offre de 14h à vérifier hors champ.",
       "canon_ids": [
-        "CAN-107"
+        "CAN-107",
+        "CAN-023"
       ],
       "dependance_ids": [],
-      "visible": false
+      "visible": true
     },
     {
       "id": "Q-006",
@@ -2669,6 +4114,45 @@
       "canon_ids": [],
       "dependance_ids": [],
       "visible": false
+    },
+    {
+      "id": "Q-007",
+      "source_event": "EV-000011",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "terminee",
+      "titre": "Escorte du Bourdon",
+      "objectif": "Escorter trois chariots jusqu’à Rouillegrève",
+      "prochaine_etape": "Mission accomplie, 6 po reçues; copie conservée, aucun engagement de retour.",
+      "canon_ids": [
+        "CAN-020",
+        "CAN-025",
+        "CAN-026"
+      ],
+      "dependance_ids": [],
+      "visible": true
+    },
+    {
+      "id": "Q-008",
+      "source_event": "EV-000025",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "ouverte",
+      "titre": "Tour du Corbeau (exploration indépendante)",
+      "objectif": "Explorer librement la tour; aucun mandat Ysarn.",
+      "prochaine_etape": "Au seuil de l’étage, passage autorisé; décider librement, garder différents accès et autres dangers autonomes.",
+      "canon_ids": [
+        "CAN-027",
+        "CAN-028",
+        "CAN-029",
+        "CAN-030",
+        "CAN-031",
+        "CAN-032",
+        "CAN-033"
+      ],
+      "dependance_ids": [
+        "DEP-004",
+        "DEP-005"
+      ],
+      "visible": true
     }
   ],
   "dependances": [
@@ -2734,6 +4218,51 @@
         "CAN-103"
       ],
       "prochaine_etape": "Choisir accès; registre sous banc nord."
+    },
+    {
+      "id": "DEP-004",
+      "source_event": "EV-000031",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "satisfaite",
+      "nom": "Garde des signaux",
+      "condition": "Présenter le jeton OBJ-122 à la garde, ou solution alternative réelle",
+      "cible": "Accès salle S3",
+      "mode": "autre",
+      "requis_objets": null,
+      "objet_ids": [
+        "OBJ-122"
+      ],
+      "quete_ids": [
+        "Q-008"
+      ],
+      "canon_ids": [
+        "CAN-029",
+        "CAN-031",
+        "CAN-033"
+      ],
+      "prochaine_etape": "Possession PJ du jeton, accès confirmé, franchissement reste choix PJ; gardien intact."
+    },
+    {
+      "id": "DEP-005",
+      "source_event": "EV-000030",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "satisfaite",
+      "nom": "Réserve sous la citerne",
+      "condition": "Plaquette indice et dalle aux trois encoches, action physique et accès citerne",
+      "cible": "LOT-106 et OBJ-133",
+      "mode": "autre",
+      "requis_objets": null,
+      "objet_ids": [
+        "OBJ-132"
+      ],
+      "quete_ids": [
+        "Q-008"
+      ],
+      "canon_ids": [
+        "CAN-030",
+        "CAN-032"
+      ],
+      "prochaine_etape": "Coffre ouvert, dernière disposition connue au RDC; récupérer ou laisser selon choix PJ."
     }
   ],
   "relations": [
@@ -2820,53 +4349,133 @@
         "Tavel travaille pour Ruve et lui fait confiance. Établi en préparation."
       ],
       "conditions": "Évolue seulement sur faits et canaux crédibles"
+    },
+    {
+      "id": "REL-007",
+      "source_event": "EV-000006",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_a": "PJ-001",
+      "acteur_b": "NPC-001",
+      "etat": "confiance pratique",
+      "raison": "Sauvetage vu et rémunéré",
+      "preuves": [
+        "Sauvetage vu et rémunéré"
+      ],
+      "conditions": "Pas de loyauté ni notoriété générale; évolue sur faits"
+    },
+    {
+      "id": "REL-008",
+      "source_event": "EV-000006",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_a": "PJ-001",
+      "acteur_b": "NPC-002",
+      "etat": "confiance pratique",
+      "raison": "Sauvetage vu, a accompagné Mitza au bourg",
+      "preuves": [
+        "Sauvetage vu, a accompagné Mitza au bourg"
+      ],
+      "conditions": "Pas de loyauté ni notoriété générale; évolue sur faits"
+    },
+    {
+      "id": "REL-009",
+      "source_event": "EV-000006",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_a": "PJ-001",
+      "acteur_b": "NPC-003",
+      "etat": "confiance pratique",
+      "raison": "Sauvetage vu et aide conjointe",
+      "preuves": [
+        "Sauvetage vu et aide conjointe"
+      ],
+      "conditions": "Pas de loyauté ni notoriété générale; évolue sur faits"
+    },
+    {
+      "id": "REL-010",
+      "source_event": "EV-000021",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_a": "PJ-001",
+      "acteur_b": "NPC-022",
+      "etat": "contrat exécuté",
+      "raison": "Contrat signé et livraison attestée",
+      "preuves": [
+        "6 po réglées à arrivée"
+      ],
+      "conditions": "Aucun nouvel engagement automatique"
+    },
+    {
+      "id": "REL-011",
+      "source_event": "EV-000023",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_a": "NPC-025",
+      "acteur_b": "NPC-036",
+      "etat": "contrat indépendant",
+      "raison": "Orsane engagée pour expédition",
+      "preuves": [
+        "Accord conclu par eux, non imposé par Mitza"
+      ],
+      "conditions": "4 po/jour, repas, découvertes à négocier"
     }
   ],
   "echeances": [
     {
       "id": "ECH-001",
-      "source_event": null,
+      "source_event": "EV-000003",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Tente de dégager jambe sans pouvoir soulever essieu.",
       "responsable": "NPC-001",
-      "date_prevue": "18 Lin 643 07:10"
+      "date_prevue": "18 Lin 643 07:10",
+      "resultat": "Tentative initiale puis libéré",
+      "dernier_evenement_etat": "EV-000003"
     },
     {
       "id": "ECH-002",
-      "source_event": null,
+      "source_event": "EV-000003",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Coupe traits de mule si pas de solution, à condition de les atteindre.",
       "responsable": "NPC-002",
-      "date_prevue": "18 Lin 643 07:11"
+      "date_prevue": "18 Lin 643 07:11",
+      "resultat": "Traits coupés après stabilisation",
+      "dernier_evenement_etat": "EV-000003"
     },
     {
       "id": "ECH-003",
-      "source_event": null,
+      "source_event": "EV-000003",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Fixe corde au bouleau; à 07:13 va chercher aide si extraction échoue.",
       "responsable": "NPC-003",
-      "date_prevue": "18 Lin 643 07:11"
+      "date_prevue": "18 Lin 643 07:11",
+      "resultat": "Corde attachée, extraction réussie; chercher aide annulé",
+      "dernier_evenement_etat": "EV-000003"
     },
     {
       "id": "ECH-004",
-      "source_event": null,
+      "source_event": "EV-000015",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Placarde avis d’inspection; 19 Lin 09h saisit artisans si aucune nouvelle.",
       "responsable": "NPC-004",
-      "date_prevue": "18 Lin 643 10:00"
+      "date_prevue": "18 Lin 643 10:00",
+      "resultat": "Avis affiché; suite du 19 inchangée",
+      "dernier_evenement_etat": "EV-000015"
     },
     {
       "id": "ECH-005",
-      "source_event": null,
+      "source_event": "EV-000016",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Ouvre assemblée des passeurs; tente louer plongeur le 19.",
       "responsable": "NPC-005",
-      "date_prevue": "18 Lin 643 11:00"
+      "date_prevue": "18 Lin 643 11:00",
+      "resultat": "Assemblée ouverte; suite du 19 inchangée",
+      "dernier_evenement_etat": "EV-000016"
     },
     {
       "id": "ECH-006",
@@ -2875,7 +4484,8 @@
       "statut": "prepare",
       "titre": "Dépose offre de bail et embauche guides si refus.",
       "responsable": "NPC-006",
-      "date_prevue": "18 Lin 643 14:00"
+      "date_prevue": "18 Lin 643 14:00",
+      "suivi": "Échéance passée à la reprise ; résolution hors champ non attestée dans la séance. Vérifier conditions et dossier MJ avant toute manifestation ou connaissance du PJ ; ne rejouer ni déplacer artificiellement."
     },
     {
       "id": "ECH-007",
@@ -2884,7 +4494,8 @@
       "statut": "prepare",
       "titre": "Envoie Niles remettre demande de rançon; le 19 Lin 17h part avec clavette si non payé.",
       "responsable": "NPC-007",
-      "date_prevue": "18 Lin 643 12:00"
+      "date_prevue": "18 Lin 643 12:00",
+      "suivi": "Échéance passée à la reprise ; résolution hors champ non attestée dans la séance. Vérifier conditions et dossier MJ avant toute manifestation ou connaissance du PJ ; ne rejouer ni déplacer artificiellement."
     },
     {
       "id": "ECH-008",
@@ -2893,16 +4504,19 @@
       "statut": "prepare",
       "titre": "Remet billet OBJ-024 à chancellerie, revient vers 15h si libre.",
       "responsable": "NPC-008",
-      "date_prevue": "18 Lin 643 12:00"
+      "date_prevue": "18 Lin 643 12:00",
+      "suivi": "Échéance passée à la reprise ; résolution hors champ non attestée dans la séance. Vérifier conditions et dossier MJ avant toute manifestation ou connaissance du PJ ; ne rejouer ni déplacer artificiellement."
     },
     {
       "id": "ECH-009",
-      "source_event": null,
+      "source_event": "EV-000013",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Monte au toit guetter; fuit si deux complices neutralisés.",
       "responsable": "NPC-009",
-      "date_prevue": "18 Lin 643 09:00"
+      "date_prevue": "18 Lin 643 09:00",
+      "resultat": "Guet commencé hors champ selon note de séance",
+      "dernier_evenement_etat": "EV-000013"
     },
     {
       "id": "ECH-010",
@@ -2911,7 +4525,8 @@
       "statut": "prepare",
       "titre": "Organise diguettes; 19 Lin midi évacue zones basses si nécessaire.",
       "responsable": "NPC-010",
-      "date_prevue": "18 Lin 643 13:00"
+      "date_prevue": "18 Lin 643 13:00",
+      "suivi": "Échéance passée à la reprise ; résolution hors champ non attestée dans la séance. Vérifier conditions et dossier MJ avant toute manifestation ou connaissance du PJ ; ne rejouer ni déplacer artificiellement."
     },
     {
       "id": "ECH-011",
@@ -2920,7 +4535,8 @@
       "statut": "prepare",
       "titre": "Prépare relevé, visite 19 à 08h avec lanternes; inspection extérieure, retour si danger.",
       "responsable": "NPC-011",
-      "date_prevue": "18 Lin 643 15:00"
+      "date_prevue": "18 Lin 643 15:00",
+      "suivi": "Échéance passée à la reprise ; résolution hors champ non attestée dans la séance. Vérifier conditions et dossier MJ avant toute manifestation ou connaissance du PJ ; ne rejouer ni déplacer artificiellement."
     },
     {
       "id": "ECH-012",
@@ -2929,34 +4545,41 @@
       "statut": "prepare",
       "titre": "Relève pièges; 19 Lin 05:30 poursuit loup seule si personne n’a accepté.",
       "responsable": "NPC-012",
-      "date_prevue": "18 Lin 643 16:00"
+      "date_prevue": "18 Lin 643 16:00",
+      "suivi": "Échéance passée à la reprise ; résolution hors champ non attestée dans la séance. Vérifier conditions et dossier MJ avant toute manifestation ou connaissance du PJ ; ne rejouer ni déplacer artificiellement."
     },
     {
       "id": "ECH-013",
-      "source_event": null,
+      "source_event": "EV-000008",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Ouvre boutique, commande cuir 19 Lin si vente.",
       "responsable": "NPC-013",
-      "date_prevue": "18 Lin 643 08:00"
+      "date_prevue": "18 Lin 643 08:00",
+      "resultat": "Ouverture prévue",
+      "dernier_evenement_etat": "EV-000008"
     },
     {
       "id": "ECH-014",
-      "source_event": null,
+      "source_event": "EV-000008",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Prépare soupes, accueille caravanes.",
       "responsable": "NPC-014",
-      "date_prevue": "18 Lin 643 08:00"
+      "date_prevue": "18 Lin 643 08:00",
+      "resultat": "Ouverture prévue",
+      "dernier_evenement_etat": "EV-000008"
     },
     {
       "id": "ECH-015",
-      "source_event": null,
+      "source_event": "EV-000013",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Visite malades, délègue copie si volontaire; 19 visite Jardins.",
       "responsable": "NPC-015",
-      "date_prevue": "18 Lin 643 09:00"
+      "date_prevue": "18 Lin 643 09:00",
+      "resultat": "Visite commencée hors champ",
+      "dernier_evenement_etat": "EV-000013"
     },
     {
       "id": "ECH-016",
@@ -2969,12 +4592,14 @@
     },
     {
       "id": "ECH-017",
-      "source_event": null,
+      "source_event": "EV-000008",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Prend relève.",
       "responsable": "NPC-017",
-      "date_prevue": "18 Lin 643 08:00"
+      "date_prevue": "18 Lin 643 08:00",
+      "resultat": "Relève ordinaire",
+      "dernier_evenement_etat": "EV-000008"
     },
     {
       "id": "ECH-018",
@@ -2983,7 +4608,8 @@
       "statut": "prepare",
       "titre": "Chasse en lisière.",
       "responsable": "NPC-018",
-      "date_prevue": "18 Lin 643 18:30"
+      "date_prevue": "18 Lin 643 18:30",
+      "suivi": "Échéance passée à la reprise ; résolution hors champ non attestée dans la séance. Vérifier conditions et dossier MJ avant toute manifestation ou connaissance du PJ ; ne rejouer ni déplacer artificiellement."
     },
     {
       "id": "ECH-019",
@@ -2992,7 +4618,8 @@
       "statut": "prepare",
       "titre": "Tourne autour du banc dans la cave.",
       "responsable": "NPC-019",
-      "date_prevue": "18 Lin 643 19:00"
+      "date_prevue": "18 Lin 643 19:00",
+      "suivi": "Échéance passée à la reprise ; résolution hors champ non attestée dans la séance. Vérifier conditions et dossier MJ avant toute manifestation ou connaissance du PJ ; ne rejouer ni déplacer artificiellement."
     },
     {
       "id": "ECH-020",
@@ -3001,7 +4628,8 @@
       "statut": "prepare",
       "titre": "Tient le seuil inférieur.",
       "responsable": "NPC-020",
-      "date_prevue": "18 Lin 643 19:00"
+      "date_prevue": "18 Lin 643 19:00",
+      "suivi": "Échéance passée à la reprise ; résolution hors champ non attestée dans la séance. Vérifier conditions et dossier MJ avant toute manifestation ou connaissance du PJ ; ne rejouer ni déplacer artificiellement."
     },
     {
       "id": "ECH-030",
@@ -3068,12 +4696,14 @@
     },
     {
       "id": "ECH-037",
-      "source_event": null,
+      "source_event": "EV-000003",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Ponceau : risque affaissement si aucune stabilisation; résoudre danger avant narration.",
       "responsable": "NPC-001",
-      "date_prevue": "18 Lin 643 07:12"
+      "date_prevue": "18 Lin 643 07:12",
+      "resultat": "Danger immédiat écarté par stabilisation ; pas de réparation générale",
+      "dernier_evenement_etat": "EV-000003"
     },
     {
       "id": "ECH-038",
@@ -3104,12 +4734,95 @@
     },
     {
       "id": "ECH-021",
-      "source_event": null,
+      "source_event": "EV-000003",
       "source": "Préparation scène initiale",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Mule tire sur traits si panique non calmée",
       "responsable": "NPC-021",
-      "date_prevue": "18 Lin 643 07:11"
+      "date_prevue": "18 Lin 643 07:11",
+      "resultat": "Mule calmée et libérée",
+      "dernier_evenement_etat": "EV-000003"
+    },
+    {
+      "id": "ECH-041",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "accomplie",
+      "titre": "Troisième chariot reçu",
+      "responsable": "NPC-022",
+      "date_prevue": "18 Lin 643 10:10"
+    },
+    {
+      "id": "ECH-042",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "accomplie",
+      "titre": "Second recrutement indépendant",
+      "responsable": "NPC-025",
+      "date_prevue": "18 Lin 643 10:50"
+    },
+    {
+      "id": "ECH-043",
+      "source_event": "EV-000021",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "accomplie",
+      "titre": "Réception et paiement",
+      "responsable": "NPC-023",
+      "date_prevue": "18 Lin 643 16:10"
+    },
+    {
+      "id": "ECH-044",
+      "source_event": "EV-000023",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "prepare",
+      "titre": "Clôture recrutement, pas second candidat selon préparation ; résultat hors champ",
+      "responsable": "NPC-036",
+      "date_prevue": "18 Lin 643 19:00"
+    },
+    {
+      "id": "ECH-045",
+      "source_event": "EV-000023",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "prepare",
+      "titre": "Départ expédition avec Orsane, arrivée 10:30 environ",
+      "responsable": "NPC-036",
+      "date_prevue": "19 Lin 643 09:00"
+    },
+    {
+      "id": "ECH-046",
+      "source_event": "EV-000029",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "accomplie",
+      "titre": "Départ chasse direction ruisseau, observé",
+      "responsable": "NPC-037",
+      "date_prevue": "18 Lin 643 20:45"
+    },
+    {
+      "id": "ECH-047",
+      "source_event": "EV-000026",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "prepare",
+      "titre": "Départ chasse prairie, si vivante",
+      "responsable": "NPC-038",
+      "date_prevue": "18 Lin 643 21:20"
+    },
+    {
+      "id": "ECH-048",
+      "source_event": "EV-000026",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "prepare",
+      "titre": "Retour corniche si vivante",
+      "responsable": "NPC-038",
+      "date_prevue": "18 Lin 643 22:45"
+    },
+    {
+      "id": "ECH-049",
+      "source_event": "EV-000029",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "prepare",
+      "titre": "Retour si vivante et non chassée",
+      "responsable": "NPC-037",
+      "date_prevue": "18 Lin 643 23:00"
     }
   ],
   "profils": [
@@ -3128,7 +4841,7 @@
         "ca": 13,
         "pv_max": 10,
         "pv_actuels": 10,
-        "xp": 0,
+        "xp": 225,
         "prochain_niveau": 300,
         "initiative": 2,
         "caracteristiques": {
@@ -3193,8 +4906,9 @@
           "Ascendance féerique, Transe, expertise",
           "Assistance, Thaumaturgie, Lumières dansantes; Bouclier de la foi action bonus concentration max 10 min +2 CA; DD 13, attaque sort +5"
         ],
-        "etat": "indemne, aucun effet actif"
-      }
+        "etat": "Indemne, aucun effet actif ; avant ligne étage S3, armure autorisant passage ; dernière position confirmée."
+      },
+      "dernier_evenement_etat": "EV-000031"
     },
     {
       "id": "PROF-007",
@@ -4312,14 +6026,786 @@
         "sens": "PP10, aucune langue",
         "xp": 25
       }
+    },
+    {
+      "id": "PROF-023",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-023",
+      "source_bloc": "SRD Fantassin p348–349",
+      "fiche": {
+        "ca": 13,
+        "pv_max": 9,
+        "pv_actuels": 9,
+        "caracteristiques": {
+          "FOR": 13,
+          "DEX": 11,
+          "CON": 11,
+          "INT": 8,
+          "SAG": 11,
+          "CHA": 8
+        },
+        "js": {
+          "FOR": 1,
+          "DEX": 0,
+          "CON": 0,
+          "INT": -1,
+          "SAG": 0,
+          "CHA": -1
+        },
+        "attaques": [
+          "Lance +3 1d6+1 perforants, 1,5m ou 6/18m"
+        ],
+        "actions": [
+          "Lance +3 1d6+1 perforants, 1,5m ou 6/18m",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [
+          "Tactique de meute"
+        ],
+        "ressources": {
+          "initiative": 0,
+          "maitrise": 2
+        },
+        "vitesse": "9m",
+        "sens": "PP10, commun",
+        "xp": 25
+      }
+    },
+    {
+      "id": "PROF-024",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-024",
+      "source_bloc": "SRD Fantassin p348–349",
+      "fiche": {
+        "ca": 13,
+        "pv_max": 9,
+        "pv_actuels": 9,
+        "caracteristiques": {
+          "FOR": 13,
+          "DEX": 11,
+          "CON": 11,
+          "INT": 8,
+          "SAG": 11,
+          "CHA": 8
+        },
+        "js": {
+          "FOR": 1,
+          "DEX": 0,
+          "CON": 0,
+          "INT": -1,
+          "SAG": 0,
+          "CHA": -1
+        },
+        "attaques": [
+          "Lance +3 1d6+1 perforants, 1,5m ou 6/18m"
+        ],
+        "actions": [
+          "Lance +3 1d6+1 perforants, 1,5m ou 6/18m",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [
+          "Tactique de meute"
+        ],
+        "ressources": {
+          "initiative": 0,
+          "maitrise": 2
+        },
+        "vitesse": "9m",
+        "sens": "PP10, commun",
+        "xp": 25
+      }
+    },
+    {
+      "id": "PROF-025",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-025",
+      "source_bloc": "SRD Bandit p275",
+      "fiche": {
+        "ca": 12,
+        "pv_max": 11,
+        "pv_actuels": 11,
+        "caracteristiques": {
+          "FOR": 11,
+          "DEX": 12,
+          "CON": 12,
+          "INT": 10,
+          "SAG": 10,
+          "CHA": 10
+        },
+        "js": {
+          "FOR": 0,
+          "DEX": 1,
+          "CON": 1,
+          "INT": 0,
+          "SAG": 0,
+          "CHA": 0
+        },
+        "attaques": [
+          "Cimeterre +3 1d6+1",
+          "Arbalète légère +3 24/96m 1d8+1"
+        ],
+        "actions": [
+          "Cimeterre +3 1d6+1",
+          "Arbalète légère +3 24/96m 1d8+1",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [],
+        "ressources": {
+          "initiative": 1,
+          "maitrise": 2
+        },
+        "vitesse": "9m",
+        "sens": "PP10, commun/argot",
+        "xp": 25
+      }
+    },
+    {
+      "id": "PROF-029",
+      "source_event": "EV-000020",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-029",
+      "source_bloc": "SRD Bandit p275",
+      "fiche": {
+        "ca": 12,
+        "pv_max": 11,
+        "pv_actuels": 11,
+        "caracteristiques": {
+          "FOR": 11,
+          "DEX": 12,
+          "CON": 12,
+          "INT": 10,
+          "SAG": 10,
+          "CHA": 10
+        },
+        "js": {
+          "FOR": 0,
+          "DEX": 1,
+          "CON": 1,
+          "INT": 0,
+          "SAG": 0,
+          "CHA": 0
+        },
+        "attaques": [
+          "Cimeterre +3 1d6+1",
+          "Arbalète légère +3 24/96m 1d8+1"
+        ],
+        "actions": [
+          "Cimeterre +3 1d6+1",
+          "Arbalète légère +3 24/96m 1d8+1",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [],
+        "ressources": {
+          "initiative": 1,
+          "maitrise": 2
+        },
+        "vitesse": "9m",
+        "sens": "PP10, commun/argot",
+        "xp": 25
+      }
+    },
+    {
+      "id": "PROF-030",
+      "source_event": "EV-000020",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-030",
+      "source_bloc": "SRD Bandit p275",
+      "fiche": {
+        "ca": 12,
+        "pv_max": 11,
+        "pv_actuels": 11,
+        "caracteristiques": {
+          "FOR": 11,
+          "DEX": 12,
+          "CON": 12,
+          "INT": 10,
+          "SAG": 10,
+          "CHA": 10
+        },
+        "js": {
+          "FOR": 0,
+          "DEX": 1,
+          "CON": 1,
+          "INT": 0,
+          "SAG": 0,
+          "CHA": 0
+        },
+        "attaques": [
+          "Cimeterre +3 1d6+1",
+          "Arbalète légère +3 24/96m 1d8+1"
+        ],
+        "actions": [
+          "Cimeterre +3 1d6+1",
+          "Arbalète légère +3 24/96m 1d8+1",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [],
+        "ressources": {
+          "initiative": 1,
+          "maitrise": 2
+        },
+        "vitesse": "9m",
+        "sens": "PP10, commun/argot",
+        "xp": 25
+      }
+    },
+    {
+      "id": "PROF-031",
+      "source_event": "EV-000020",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-031",
+      "source_bloc": "SRD Bandit p275",
+      "fiche": {
+        "ca": 12,
+        "pv_max": 11,
+        "pv_actuels": 11,
+        "caracteristiques": {
+          "FOR": 11,
+          "DEX": 12,
+          "CON": 12,
+          "INT": 10,
+          "SAG": 10,
+          "CHA": 10
+        },
+        "js": {
+          "FOR": 0,
+          "DEX": 1,
+          "CON": 1,
+          "INT": 0,
+          "SAG": 0,
+          "CHA": 0
+        },
+        "attaques": [
+          "Cimeterre +3 1d6+1",
+          "Arbalète légère +3 24/96m 1d8+1"
+        ],
+        "actions": [
+          "Cimeterre +3 1d6+1",
+          "Arbalète légère +3 24/96m 1d8+1",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [],
+        "ressources": {
+          "initiative": 1,
+          "maitrise": 2
+        },
+        "vitesse": "9m",
+        "sens": "PP10, commun/argot",
+        "xp": 25
+      }
+    },
+    {
+      "id": "PROF-032",
+      "source_event": "EV-000020",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-032",
+      "source_bloc": "SRD Bandit p275",
+      "fiche": {
+        "ca": 12,
+        "pv_max": 11,
+        "pv_actuels": 11,
+        "caracteristiques": {
+          "FOR": 11,
+          "DEX": 12,
+          "CON": 12,
+          "INT": 10,
+          "SAG": 10,
+          "CHA": 10
+        },
+        "js": {
+          "FOR": 0,
+          "DEX": 1,
+          "CON": 1,
+          "INT": 0,
+          "SAG": 0,
+          "CHA": 0
+        },
+        "attaques": [
+          "Cimeterre +3 1d6+1",
+          "Arbalète légère +3 24/96m 1d8+1"
+        ],
+        "actions": [
+          "Cimeterre +3 1d6+1",
+          "Arbalète légère +3 24/96m 1d8+1",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [],
+        "ressources": {
+          "initiative": 1,
+          "maitrise": 2
+        },
+        "vitesse": "9m",
+        "sens": "PP10, commun/argot",
+        "xp": 25
+      }
+    },
+    {
+      "id": "PROF-026",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-026",
+      "source_bloc": "SRD Roturier p345–346",
+      "fiche": {
+        "ca": 10,
+        "pv_max": 4,
+        "pv_actuels": 4,
+        "caracteristiques": {
+          "FOR": 10,
+          "DEX": 10,
+          "CON": 10,
+          "INT": 10,
+          "SAG": 10,
+          "CHA": 10
+        },
+        "js": {
+          "FOR": 0,
+          "DEX": 0,
+          "CON": 0,
+          "INT": 0,
+          "SAG": 0,
+          "CHA": 0
+        },
+        "attaques": [
+          "Gourdin +2 1d4 cont."
+        ],
+        "actions": [
+          "Gourdin +2 1d4 cont.",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [],
+        "ressources": {
+          "initiative": 0,
+          "maitrise": 2
+        },
+        "vitesse": "9m",
+        "sens": "PP10, commun",
+        "xp": 10
+      }
+    },
+    {
+      "id": "PROF-027",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-027",
+      "source_bloc": "SRD Roturier p345–346",
+      "fiche": {
+        "ca": 10,
+        "pv_max": 4,
+        "pv_actuels": 4,
+        "caracteristiques": {
+          "FOR": 10,
+          "DEX": 10,
+          "CON": 10,
+          "INT": 10,
+          "SAG": 10,
+          "CHA": 10
+        },
+        "js": {
+          "FOR": 0,
+          "DEX": 0,
+          "CON": 0,
+          "INT": 0,
+          "SAG": 0,
+          "CHA": 0
+        },
+        "attaques": [
+          "Gourdin +2 1d4 cont."
+        ],
+        "actions": [
+          "Gourdin +2 1d4 cont.",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [],
+        "ressources": {
+          "initiative": 0,
+          "maitrise": 2
+        },
+        "vitesse": "9m",
+        "sens": "PP10, commun",
+        "xp": 10
+      }
+    },
+    {
+      "id": "PROF-028",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-028",
+      "source_bloc": "SRD Roturier p345–346",
+      "fiche": {
+        "ca": 10,
+        "pv_max": 4,
+        "pv_actuels": 4,
+        "caracteristiques": {
+          "FOR": 10,
+          "DEX": 10,
+          "CON": 10,
+          "INT": 10,
+          "SAG": 10,
+          "CHA": 10
+        },
+        "js": {
+          "FOR": 0,
+          "DEX": 0,
+          "CON": 0,
+          "INT": 0,
+          "SAG": 0,
+          "CHA": 0
+        },
+        "attaques": [
+          "Gourdin +2 1d4 cont."
+        ],
+        "actions": [
+          "Gourdin +2 1d4 cont.",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [],
+        "ressources": {
+          "initiative": 0,
+          "maitrise": 2
+        },
+        "vitesse": "9m",
+        "sens": "PP10, commun",
+        "xp": 10
+      }
+    },
+    {
+      "id": "PROF-033",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-033",
+      "source_bloc": "SRD cheval de trait p364",
+      "fiche": {
+        "ca": 10,
+        "pv_max": 15,
+        "pv_actuels": 15,
+        "caracteristiques": {
+          "FOR": 18,
+          "DEX": 10,
+          "CON": 15,
+          "INT": 2,
+          "SAG": 11,
+          "CHA": 7
+        },
+        "js": {
+          "FOR": 4,
+          "DEX": 0,
+          "CON": 2,
+          "INT": -4,
+          "SAG": 0,
+          "CHA": -2
+        },
+        "attaques": [
+          "Sabots +6 1d4+4"
+        ],
+        "actions": [
+          "Sabots +6 1d4+4",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [],
+        "ressources": {
+          "initiative": 0,
+          "maitrise": 2
+        },
+        "vitesse": "12m",
+        "sens": "PP10",
+        "xp": 50
+      }
+    },
+    {
+      "id": "PROF-034",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-034",
+      "source_bloc": "SRD cheval de trait p364",
+      "fiche": {
+        "ca": 10,
+        "pv_max": 15,
+        "pv_actuels": 15,
+        "caracteristiques": {
+          "FOR": 18,
+          "DEX": 10,
+          "CON": 15,
+          "INT": 2,
+          "SAG": 11,
+          "CHA": 7
+        },
+        "js": {
+          "FOR": 4,
+          "DEX": 0,
+          "CON": 2,
+          "INT": -4,
+          "SAG": 0,
+          "CHA": -2
+        },
+        "attaques": [
+          "Sabots +6 1d4+4"
+        ],
+        "actions": [
+          "Sabots +6 1d4+4",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [],
+        "ressources": {
+          "initiative": 0,
+          "maitrise": 2
+        },
+        "vitesse": "12m",
+        "sens": "PP10",
+        "xp": 50
+      }
+    },
+    {
+      "id": "PROF-035",
+      "source_event": "EV-000018",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-035",
+      "source_bloc": "SRD cheval de trait p364",
+      "fiche": {
+        "ca": 10,
+        "pv_max": 15,
+        "pv_actuels": 15,
+        "caracteristiques": {
+          "FOR": 18,
+          "DEX": 10,
+          "CON": 15,
+          "INT": 2,
+          "SAG": 11,
+          "CHA": 7
+        },
+        "js": {
+          "FOR": 4,
+          "DEX": 0,
+          "CON": 2,
+          "INT": -4,
+          "SAG": 0,
+          "CHA": -2
+        },
+        "attaques": [
+          "Sabots +6 1d4+4"
+        ],
+        "actions": [
+          "Sabots +6 1d4+4",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [],
+        "ressources": {
+          "initiative": 0,
+          "maitrise": 2
+        },
+        "vitesse": "12m",
+        "sens": "PP10",
+        "xp": 50
+      }
+    },
+    {
+      "id": "PROF-037",
+      "source_event": "EV-000026",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-037",
+      "source_bloc": "SRD Strige p352",
+      "fiche": {
+        "ca": 13,
+        "pv_max": 5,
+        "pv_actuels": 5,
+        "caracteristiques": {
+          "FOR": 4,
+          "DEX": 16,
+          "CON": 11,
+          "INT": 2,
+          "SAG": 8,
+          "CHA": 6
+        },
+        "js": {
+          "FOR": -3,
+          "DEX": 3,
+          "CON": 0,
+          "INT": -4,
+          "SAG": -1,
+          "CHA": -2
+        },
+        "attaques": [
+          "Trompe +5 1d6+3 et fixation"
+        ],
+        "actions": [
+          "Trompe +5 1d6+3 et fixation",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [
+          "Fixation : 2d4 nécrotiques au début de son tour; décrocher action à 1,5m"
+        ],
+        "ressources": {
+          "initiative": 3,
+          "maitrise": 2
+        },
+        "vitesse": "3m, vol 12m",
+        "sens": "PP9, vision noir 18m; aucune langue",
+        "xp": 25
+      }
+    },
+    {
+      "id": "PROF-038",
+      "source_event": "EV-000026",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-038",
+      "source_bloc": "SRD Strige p352",
+      "fiche": {
+        "ca": 13,
+        "pv_max": 5,
+        "pv_actuels": 5,
+        "caracteristiques": {
+          "FOR": 4,
+          "DEX": 16,
+          "CON": 11,
+          "INT": 2,
+          "SAG": 8,
+          "CHA": 6
+        },
+        "js": {
+          "FOR": -3,
+          "DEX": 3,
+          "CON": 0,
+          "INT": -4,
+          "SAG": -1,
+          "CHA": -2
+        },
+        "attaques": [
+          "Trompe +5 1d6+3 et fixation"
+        ],
+        "actions": [
+          "Trompe +5 1d6+3 et fixation",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [
+          "Fixation : 2d4 nécrotiques au début de son tour; décrocher action à 1,5m"
+        ],
+        "ressources": {
+          "initiative": 3,
+          "maitrise": 2
+        },
+        "vitesse": "3m, vol 12m",
+        "sens": "PP9, vision noir 18m; aucune langue",
+        "xp": 25
+      }
+    },
+    {
+      "id": "PROF-039",
+      "source_event": "EV-000031",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "actif",
+      "acteur_id": "NPC-039",
+      "source_bloc": "SRD Armure animée p337",
+      "fiche": {
+        "ca": 18,
+        "pv_max": 33,
+        "pv_actuels": 33,
+        "caracteristiques": {
+          "FOR": 14,
+          "DEX": 11,
+          "CON": 13,
+          "INT": 1,
+          "SAG": 3,
+          "CHA": 1
+        },
+        "js": {
+          "FOR": 2,
+          "DEX": 0,
+          "CON": 1,
+          "INT": -5,
+          "SAG": -4,
+          "CHA": -5
+        },
+        "attaques": [
+          "Deux coups +4 1d6+2 cont. allonge1,5m"
+        ],
+        "actions": [
+          "Deux coups +4 1d6+2 cont. allonge1,5m",
+          "Actions communes SRD"
+        ],
+        "reactions": [
+          "Opportunité SRD si applicable"
+        ],
+        "capacites": [
+          "Immunités poison/psychique; états Assourdi/Charmé/Effrayé/Empoisonné/Épuisement/Paralysé/Pétrifié; commandement jeton fixé au dossier"
+        ],
+        "ressources": {
+          "initiative": 2,
+          "maitrise": 2
+        },
+        "vitesse": "7,5m",
+        "sens": "Vision aveugle 18m, PP6, aucune langue",
+        "xp": 200
+      }
     }
   ],
   "rencontres": [
     {
       "id": "REN-001",
-      "source_event": null,
+      "source_event": "EV-000003",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "resolue",
       "objectif": "Secours, dégager Edran et mule avant éboulement, charge facultative",
       "terrain": "Ponceau, croquis et temps dossier",
       "participant_ids": [
@@ -4341,7 +6827,10 @@
         "LOT-008"
       ],
       "xp": 25,
-      "xp_condition": "Défi non créature 02 §6 comparable menace FP 1/8 25 PX : risque du ponceau réellement neutralisé et Edran/mule sauvés, par initiative effective du PJ. Pas de PX si seulement observé/évité, ni double comptage."
+      "xp_condition": "Défi non créature 02 §6 comparable menace FP 1/8 25 PX : risque du ponceau réellement neutralisé et Edran/mule sauvés, par initiative effective du PJ. Pas de PX si seulement observé/évité, ni double comptage.",
+      "resultat": "Mitza a stabilisé essieu, Edran et mule secourus. 25 PX attribués une seule fois.",
+      "dernier_evenement_etat": "EV-000003",
+      "xp_attribues": 25
     },
     {
       "id": "REN-002",
@@ -4484,6 +6973,120 @@
       ],
       "lot_ids": [],
       "xp": 50
+    },
+    {
+      "id": "REN-009",
+      "source_event": "EV-000020",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "resolue_sans_neutralisation",
+      "objectif": "Convoi face au groupe du relais",
+      "terrain": "L-019 géométrie préparation antérieure",
+      "participant_ids": [
+        "PJ-001",
+        "NPC-023",
+        "NPC-024",
+        "NPC-025",
+        "NPC-026",
+        "NPC-027",
+        "NPC-028",
+        "NPC-029",
+        "NPC-030",
+        "NPC-031",
+        "NPC-032",
+        "NPC-033",
+        "NPC-034",
+        "NPC-035"
+      ],
+      "profil_ids": [
+        "PROF-PJ",
+        "PROF-023",
+        "PROF-024",
+        "PROF-025",
+        "PROF-026",
+        "PROF-027",
+        "PROF-028",
+        "PROF-029",
+        "PROF-030",
+        "PROF-031",
+        "PROF-032",
+        "PROF-033",
+        "PROF-034",
+        "PROF-035"
+      ],
+      "lot_ids": [
+        "LOT-101",
+        "LOT-102",
+        "LOT-103",
+        "LOT-104",
+        "LOT-105"
+      ],
+      "xp": 100,
+      "xp_attribues": 0,
+      "resultat": "Refus Dagna, groupes demeurent entiers, aucun combat ni contribution déterminante PJ."
+    },
+    {
+      "id": "REN-010",
+      "source_event": "EV-000026",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "active",
+      "objectif": "Strige de la Tour, opposition potentielle autonome",
+      "terrain": "L-020 RDC ou corniche selon profil",
+      "participant_ids": [
+        "PJ-001",
+        "NPC-037"
+      ],
+      "profil_ids": [
+        "PROF-PJ",
+        "PROF-037"
+      ],
+      "lot_ids": [],
+      "xp": 25,
+      "xp_attribues": 0,
+      "resultat": "Non neutralisée, aucun combat, menace autonome."
+    },
+    {
+      "id": "REN-011",
+      "source_event": "EV-000026",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "active",
+      "objectif": "Strige de la Tour, opposition potentielle autonome",
+      "terrain": "L-020 RDC ou corniche selon profil",
+      "participant_ids": [
+        "PJ-001",
+        "NPC-038"
+      ],
+      "profil_ids": [
+        "PROF-PJ",
+        "PROF-038"
+      ],
+      "lot_ids": [],
+      "xp": 25,
+      "xp_attribues": 0,
+      "resultat": "Non neutralisée, aucun combat, menace autonome."
+    },
+    {
+      "id": "REN-012",
+      "source_event": "EV-000031",
+      "source": "Journal de séance consolidé / préparation du dossier MJ",
+      "statut": "resolue_pour_PJ",
+      "objectif": "Accéder à la salle de signaux en écartant la menace de garde",
+      "terrain": "L-020 S3, ligne d’avertissement",
+      "participant_ids": [
+        "PJ-001",
+        "NPC-039"
+      ],
+      "profil_ids": [
+        "PROF-PJ",
+        "PROF-039"
+      ],
+      "lot_ids": [
+        "LOT-107",
+        "LOT-108",
+        "LOT-109"
+      ],
+      "xp": 200,
+      "xp_attribues": 200,
+      "resultat": "Jeton présenté, garde intact et accès autorisé; 200 PX une fois."
     }
   ],
   "chapitres": [

@@ -1,6 +1,6 @@
 # Mitza Trevize
-**Fiche de création · PJ-001 · 17 décembre 2026**  
-Elfe drow • Roublarde 1 • 0 / 300 PX
+**Fiche active · PJ-001 · 18 Lin 643, après 20:57**  
+Elfe drow • Roublarde 1 • 225 / 300 PX
 
 ## Ce que tu as établi
 
@@ -63,9 +63,9 @@ Action bonus, portée 18 m. Une créature au choix, y compris toi, gagne +2 à l
 
 ### Effets personnels · [Inventaire détaillé](Inventaire.md)
 
-Roublarde, option B. Sur 100 po, cimeterre (25) et épée courte (10), armure de cuir (10), outils de voleur (25). Reste 30 po. Acolyte, option A. Matériel de calligraphe, livre de prières, symbole sacré, dix feuilles de parchemin dont une portant une prière lunaire, robe et 8 po. Achat du paquetage de cambrioleur pour 16 po. **Solde de 22 po.**
+Roublarde, option B. Sur 100 po, cimeterre (25) et épée courte (10), armure de cuir (10), outils de voleur (25). Reste 30 po. Acolyte, option A. Matériel de calligraphe, livre de prières, symbole sacré, dix feuilles de parchemin dont une portant une prière lunaire, robe et 8 po. Achat du paquetage de cambrioleur pour 16 po. **Solde de création : 22 po. Solde actuel : 42 po, 1 pa, 6 pc.**
 
-Dans le paquetage, sac à dos, billes, boîte à amadou, dix bougies, cloche, corde, sept flasques d’huile, lanterne à capote, outre, pied-de-biche et cinq jours de rations. Phosphore et prière à portée de main. Charge initiale d’environ 36,72 kg sur 60 kg. Aucun achat en jeu déjà effectué.
+Dans le paquetage, sac à dos, billes, boîte à amadou, dix bougies, cloche, corde, sept flasques d’huile, lanterne à capote, outre, pied-de-biche et cinq jours de rations. Phosphore et prière à portée de main. Charge initiale d’environ 36,72 kg sur 60 kg. Charge actuelle exacte à vérifier : corde déployée, coffre et contenus déposés au RDC lors du dernier état attesté; monnaie et acquisitions détaillées dans Inventaire.md.
 
 ---
 
@@ -73,3 +73,7 @@ Cette œuvre inclut du matériel issu du System Reference Document 5.2.1 (« SRD
 
 
 ![Portrait de Mitza Trevize](Mitza_Trevize.png)
+
+## État au point de reprise
+
+Niveau 1, 225/300 PX, 10/10 PV, CA 13, DV 1/1 d8, Bouclier de la foi 1/1, aucun emplacement ni concentration, aucune dépense de rations/huile/munitions attestée. Jeton et plaquette conservés, copie du contrat payé. La salle de signaux est accessible sans combat via jeton. Position avant la ligne.
