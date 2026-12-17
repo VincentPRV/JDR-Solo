@@ -15,26 +15,28 @@
 
 La fiche du personnage et son inventaire sont des fichiers à part, que je peux envoyer au joueur. Je n'envoie jamais `campagne.json`, `journal.jsonl` ni le dossier secret.
 
-## 2. Pendant le jeu : le journal de séance
-| Ce qui se passe | Quand l'écrire |
-|---|---|
-| Dialogue ordinaire, déplacement sans enjeu | Au /save |
-| Révélation importante, vrai nom, secret découvert | **Tout de suite**, dans `SEANCE.md` |
-| Légende ou récit important | **Tout de suite, mot pour mot** |
-| Objet important acquis, vendu, donné ou perdu ; argent gagné ou dépensé | **Tout de suite** |
-| Promesse, dette, engagement, prix demandé | **Tout de suite** |
-| Condition de progression révélée | **Tout de suite**, et aussi dans le registre avec ses objets |
-| Fin de combat | **Tout de suite** : PV, ressources, munitions, XP, butin |
-| Fin de scène marquante | Une ligne de résumé |
+## 2. Pendant le jeu : journal de travail et journal de séance — mode hybride validé le 17/12/2026
 
-- Une ligne ou un court bloc, ajouté à la fin du fichier, sans relire ni réécrire les autres fichiers : c'est rapide et ça ne ralentit pas le jeu.
-- Avec Git, chaque ajout est aussitôt envoyé sur le dépôt (un petit commit « Séance : … » et un push), pour que rien ne dépende de l'ordinateur où tourne la conversation.
+GitHub est la mémoire durable, non le moteur de jeu. Au lancement et au /resume, charger et vérifier les fichiers nécessaires. Pendant la scène, utiliser la fiche, le SRD vérifié, les profils et le canon déjà chargés tant qu'ils sont disponibles et pertinents; relire la source si donnée absente, doute, nouveau contexte ou changement de règles. Jouer et résoudre les jets directement sans interroger le dépôt à chaque échange. Conserver un journal de travail temporaire ordonné, dans un support d'écriture de session effectif (fichier si disponible, sinon tampon explicitement non durable dans la conversation). Pas de promesse de conservation entre conversations ou de synchronisation automatique en arrière-plan.
+
+| Ce qui se passe | Consignation | Synchronisation Git |
+|---|---|---|
+| Dialogue ordinaire, déplacement sans enjeu | Au /save, ou si significatif dans le tampon | Pas d'appel distant par réplique |
+| Révélation, vrai nom, légende ou récit important | Tout de suite, texte important mot pour mot | Immédiate si majeur; sinon fin de scène importante |
+| Objet acquis, vendu, donné, perdu; argent | Tout de suite | Immédiate si artefact ou perte critique; sinon fin de scène |
+| Promesse, dette, engagement, prix | Tout de suite | Immédiate si déterminant; sinon fin de scène |
+| Condition de progression révélée | Tout de suite, aussi au registre avec objets | Immédiate si clé |
+| Jet pertinent, fin de combat | Tout de suite : dés, PV, ressources, munitions, XP, butin | Fin de scène; immédiatement si mort/perte grave ou fait irréversible critique |
+| Fin de scène marquante | Résumé et tous faits du tampon | Un commit groupé « Séance : … » |
+
+- Consigner une ligne ou un court bloc par fait, avec date/heure, conséquence et références. Avant chaque synchronisation, vérifier la dernière version de SEANCE.md pour éviter toute perte concurrente.
+- Pousser immédiatement les faits critiques et le tampon nécessaire avec un commit « Séance : … ». On peut commencer à raconter une conséquence confirmée avant la fin d'un appel distant, sans annoncer que la sauvegarde a réussi avant sa confirmation; signaler tout échec.
 - On n'efface rien : une erreur se corrige par une nouvelle ligne.
-- Si la conversation s'arrête avant le /save, rien d'important n'est perdu.
-- Je propose un /save à chaque pause naturelle dès que la séance devient longue, et toujours en fin de séance.
+- Le tampon peut être perdu si la session ou la conversation est interrompue avant sa synchronisation : compromis validé par le joueur. Toute donnée déjà poussée reste durable. Synchroniser avant une pause, une fin de séance, un changement de chapitre ou /transfert, et proposer /save. En cas d'interruption ou erreur, rechercher les faits dans la conversation et le dernier commit avant de jouer; ne rien inventer.
+- La préparation confidentielle structurante reste écrite avant les scènes. Les sources déjà chargées évitent les lectures distantes répétitives. Les contrôles /save et /resume restent obligatoires.
 
 ## 3. /save : la procédure
-1. Lire `SEANCE.md` et la conversation depuis le dernier /save.
+1. Synchroniser les faits en attente du tampon dans `SEANCE.md`, puis lire `SEANCE.md` et la conversation depuis le dernier /save.
 2. Journaliser tous les événements (intention, résultat, dés, PV, ressources, XP, argent, objets, informations, décisions).
 3. Copier dans l'archive RP, mot pour mot, les passages importants, dont les légendes notées dans `SEANCE.md`.
 4. Mettre à jour le registre, la bible (avec ses citations exactes), la fiche et l'inventaire.
@@ -58,7 +60,7 @@ Le validateur vérifie la structure, les liens, et que chaque citation de la bib
 ## 5. /resume
 1. Relire `00_INSTRUCTIONS_MJ.md` en entier, puis les fichiers 01 à 04 (05 et 06 avant toute préparation).
 2. **Vérifier que j'ai bien la dernière sauvegarde** : lancer le validateur. Son empreinte doit être identique à celle de la dernière ligne de `SAUVEGARDES.md`. Je l'affiche au joueur, qui la compare à celle de son dernier message de sauvegarde. Avec Git, je vérifie aussi que j'ai le dernier commit du dépôt. En cas de différence, on s'arrête et on cherche la bonne version avant de jouer.
-3. Si `SEANCE.md` n'est pas vide, la séance précédente n'a pas été sauvegardée : je consolide d'abord (un /save), puis on joue.
+3. Si `SEANCE.md` n'est pas vide ou qu'un tampon de session reste en attente, consolider d'abord (un /save), puis jouer. Si une interruption a pu perdre un tampon, rechercher le dernier échange disponible et le point de reprise sans inventer de fait.
 4. Lire le point de reprise, la fiche, l'inventaire, le registre et le dossier secret du chapitre en cours.
 5. Dans une nouvelle conversation : faire le **test de reprise à froid** (section 6) avant de jouer.
 6. Reprendre exactement au point de reprise, sans relancer de dé ni inventer de temps écoulé.

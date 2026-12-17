@@ -9,7 +9,7 @@ Ce dépôt contient le cadre de maîtrise `CADRE_JDR_V5/` et les campagnes de je
 
 ## Règles propres au dépôt
 - **La branche `main` de ce dépôt est la version de référence** du cadre et des campagnes. Toute autre copie (fichiers d'un projet, zip) n'est qu'un instantané.
-- **Pendant le jeu**, chaque ajout au journal de séance (`CAMPAGNE_<nom>/ACTIF/SEANCE.md`) est aussitôt commité et poussé (« Séance : … »), pour que rien ne dépende de l'ordinateur où tourne la conversation.
+- **Pendant le jeu**, procédure hybride validée le 17/12/2026 (04 §2) : RP et jets sans accès distant quand les sources nécessaires sont chargées, faits consignés dans un journal de travail temporaire, commit « Séance : … » groupé en fin de scène importante; pousser immédiatement après révélation majeure, artefact, engagement déterminant, condition clé ou fait critique. Ne jamais prétendre qu'un fait en tampon a déjà été sauvegardé. /save complet avant transfert ou fin de séance.
 - **Chaque /save réussi** = un commit « Sauvegarde N, date en jeu, lieu », poussé sur `main`. Son identifiant est noté dans `SAUVEGARDES.md`.
 - **On ne réécrit jamais l'historique** (pas de force-push, pas de rebase de `main`). Un /retcon est un nouveau commit qui corrige.
 - **Secrets du MJ** : `campagne.json`, `journal.jsonl`, `DOSSIER_SCENARIO_MJ.md` et les fichiers d'état des anciennes campagnes contiennent des secrets. Ne jamais les montrer ni les envoyer au joueur ; seules la fiche, l'inventaire, la bible, l'archive RP et le journal de séance peuvent l'être.

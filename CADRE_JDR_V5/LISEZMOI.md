@@ -32,3 +32,5 @@ Coller le contenu de `00_INSTRUCTIONS_MJ.md` dans les instructions du projet, à
 - Validateur : 17 tests synthétiques réussis ; le dossier défectueux TECH-05 est maintenant refusé.
 - Tout le reste : écrit, **pas encore testé en jeu**. Le RETEX (`06`) dira ce qui tient.
 - Version de référence : le dépôt GitHub privé `VincentPRV/JDR-Solo`, branche `main` (depuis le 17/12/2026).
+
+**Mode hybride validé 17/12/2026** : dialogue et jets ordinaires sans accès distant si sources déjà chargées; tampon local/session, commit groupé à chaque fin de scène importante, faits critiques poussés immédiatement. /save et /resume vérifiés inchangés. Le tampon non synchronisé est vulnérable à une interruption; le MJ signale les erreurs et ne prétend pas avoir sauvegardé sans confirmation (04 §2).
