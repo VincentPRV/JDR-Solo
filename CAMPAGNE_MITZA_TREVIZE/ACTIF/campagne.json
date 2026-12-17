@@ -12,15 +12,15 @@
     "reference_git": "885aa2a5adf1a8274698f133bfff943432b9153e"
   },
   "etat": {
-    "date": "22 Lin 643",
-    "heure": "vers 16 h 30",
-    "lieu_id": "L-009",
+    "date": "25 Lin 643",
+    "heure": "15 h 35",
+    "lieu_id": "L-026",
     "chapitre_id": "CH-001",
     "combat_id": null,
-    "dernier_evenement": "EV-000101",
-    "dernier_rp": "RP-000044",
-    "action_en_attente": "Mitza sort de chez Odile Varenne, dans l'escalier de l'intendance du bastion. Soirée du 22 et journée du 23 libres ; départ du relevé le 24 Lin à 6 h, porte nord. Prochaine décision libre. 17/17 PV, 325 PX, 3786 pc.",
-    "temps_ecoule_depuis_creation": "Du 18 Lin 07:10 au 22 Lin vers 16 h 30, environ 105 h"
+    "dernier_evenement": "EV-000120",
+    "dernier_rp": "RP-000052",
+    "action_en_attente": "Rive nord de la Saulaie, en aval du bac : Firmin le pêcheur (chien Mousse) vient de demander à Mitza si elle vient de Brumevaux ou si elle a traversé chez Joss. Odile mesure B6 le 26 ; Ilan Mérac attendu le 26 au soir. 17/17 PV, 325 PX, 1175 pc ; potion confiée à Odile ; parchemin de Soins sur Mitza.",
+    "temps_ecoule_depuis_creation": "Du 18 Lin 07:10 au 25 Lin 15 h 35, environ 176 h 25"
   },
   "pj": [
     {
@@ -75,8 +75,8 @@
           "emplacements": "2/2 niveau 1 (Clerc)",
           "epuisement": 0,
           "inspiration": "non acquise",
-          "munitions": 0,
-          "rations": 5,
+          "munitions": 20,
+          "rations": 4,
           "eau_l": 2
         },
         "sens": "Vision dans le noir 36 m",
@@ -106,7 +106,7 @@
         ],
         "etat": "17/17 PV, CA 14 (cuir clouté). 22 Lin 643 vers 16 h 30, bastion de Rouillegrève, engagée pour le relevé des bornes (départ 24 Lin 6 h)."
       },
-      "dernier_evenement_etat": "EV-000101"
+      "dernier_evenement_etat": "EV-000120"
     }
   ],
   "pnj": [
@@ -396,7 +396,7 @@
       "role": "capitaine de Rouillegrève",
       "histoire": "Quarantenaire, famille extérieure, tient état ravitaillement",
       "motivation": "Empêcher famine frontière; refuse réquisition sans ordre sauf urgence réelle; ne confie pas commandement à inconnue. Voix militaire; prix seulement selon mandat.",
-      "connaissances": "Rapports intendance: stocks 12 jours; incursion non confirmée. Ignore Mitza.",
+      "connaissances": "Rapports intendance: stocks 12 jours; incursion non confirmée. Ignore Mitza. Archives militaires (rapport de 630 du Gué-Brun) sous sa garde ; ignore la curiosité de Mitza.",
       "attitude": "Indifférent",
       "lieu_id": "L-009",
       "interaction": "aucune",
@@ -598,13 +598,14 @@
       "histoire": "Deuxième chariot",
       "motivation": "Protéger cheval, refuse danger gratuit",
       "connaissances": "Consignes convoi",
-      "lieu_id": "L-009",
+      "lieu_id": "L-003",
       "attitude": "indifférent",
-      "interaction": "Aucun échange personnel établi.",
+      "interaction": "23 Lin : au Broc Fendu avec Aubin.",
       "prochaine_action": {
         "date": "18 Lin 643 après 16:10",
         "action": "Livraison intacte; fin du trajet."
-      }
+      },
+      "dernier_evenement_etat": "EV-000105"
     },
     {
       "id": "NPC-028",
@@ -1049,38 +1050,40 @@
       "role": "Arpenteuse de la garnison",
       "histoire": "51 ans, sèche, asthmatique, exacte, aime expliquer.",
       "motivation": "Relevé juste ; ne signe que ce qu'elle mesure ; refuse les cadeaux.",
-      "connaissances": "Méthode des témoins ; carnet de 628 ; Mitza sait lire et compter.",
+      "connaissances": "Méthode des témoins ; carnet de 628 ; découvertes de Mitza au Gué-Brun et au Gué des Saules ; la Tour du Corbeau et son carnet.",
       "attitude": "Indifférente",
       "lieu_id": "L-009",
-      "interaction": "22 Lin 16 h : thé, méthode, trois règles.",
+      "interaction": "23 Lin : billets sur le Gué-Brun ; 24 Lin : lit le carnet de signaux, reçoit en garde la potion OBJ-124 ; 25 Lin : informée en privé de la dépression et de la traîne, plan de mesure saule–B6 le 26, secret demandé.",
       "prochaine_action": {
-        "date": "24 Lin 643 06:00",
-        "action": "Part pour le relevé."
-      }
+        "date": "26 Lin 643 matin",
+        "action": "Mesure grand saule – B6 ; creuser si concordance."
+      },
+      "dernier_evenement_etat": "EV-000118"
     },
     {
       "id": "NPC-053",
-      "source_event": null,
+      "source_event": "EV-000115",
       "source": "Dossier MJ, Q-010",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Joss Tarrant",
       "role": "Passeur du bac des Saules",
       "histoire": "Voir dossier MJ Q-010.",
       "motivation": "Voir dossier MJ Q-010.",
-      "connaissances": "Rien de Mitza.",
+      "connaissances": "Mitza voyageuse auxiliaire du bastion ; l'a vue arpenter la berge sud pendant qu'il parlait à Odile ; ignore ce qu'elle a trouvé.",
       "attitude": "Indifférent",
       "lieu_id": "L-026",
-      "interaction": "Aucune.",
+      "interaction": "25 Lin : accueille l'expédition ; fait traverser Mitza (2 pc, gratuité refusée), parle du bac neuf et de Brumevaux, la questionne sur son origine.",
       "prochaine_action": {
         "date": "25 Lin 643",
         "action": "Voir dossier MJ Q-010."
-      }
+      },
+      "dernier_evenement_etat": "EV-000119"
     },
     {
       "id": "NPC-054",
-      "source_event": null,
+      "source_event": "EV-000118",
       "source": "Dossier MJ, Q-010",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Gaut",
       "role": "Aide de Joss",
       "histoire": "Voir dossier MJ Q-010.",
@@ -1088,17 +1091,18 @@
       "connaissances": "Rien de Mitza.",
       "attitude": "Indifférent",
       "lieu_id": "L-026",
-      "interaction": "Aucune.",
+      "interaction": "25 Lin : vus au treuil et à l'amarre du bac.",
       "prochaine_action": {
         "date": "25 Lin 643",
         "action": "Voir dossier MJ Q-010."
-      }
+      },
+      "dernier_evenement_etat": "EV-000119"
     },
     {
       "id": "NPC-055",
-      "source_event": null,
+      "source_event": "EV-000118",
       "source": "Dossier MJ, Q-010",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Pierrot",
       "role": "Aide de Joss",
       "histoire": "Voir dossier MJ Q-010.",
@@ -1106,11 +1110,12 @@
       "connaissances": "Rien de Mitza.",
       "attitude": "Indifférent",
       "lieu_id": "L-026",
-      "interaction": "Aucune.",
+      "interaction": "25 Lin : vus au treuil et à l'amarre du bac.",
       "prochaine_action": {
         "date": "25 Lin 643",
         "action": "Voir dossier MJ Q-010."
-      }
+      },
+      "dernier_evenement_etat": "EV-000119"
     },
     {
       "id": "NPC-056",
@@ -1141,12 +1146,13 @@
       "motivation": "Gagner sa vie ; bière correcte.",
       "connaissances": "A escorté le convoi du 22 avec Mitza.",
       "attitude": "Indifférent",
-      "lieu_id": "L-009",
-      "interaction": "21–22 Lin : convoi du Bourdon en tête ; engagé pour le relevé.",
+      "lieu_id": "L-026",
+      "interaction": "23 Lin : cantine ; 24–25 Lin : relevé, mule, garde 21 h – 1 h.",
       "prochaine_action": {
         "date": "24 Lin 643 06:00",
         "action": "Départ du relevé."
-      }
+      },
+      "dernier_evenement_etat": "EV-000115"
     },
     {
       "id": "NPC-058",
@@ -1160,10 +1166,101 @@
       "connaissances": "Volé au relais le 20 au soir par quatre, dont une femme qui voulait son cheval.",
       "attitude": "Indifférent",
       "lieu_id": "L-003",
-      "interaction": "21 Lin : plainte au Bourdon et au greffe.",
+      "interaction": "23 Lin : décrit la voleuse au cheval ; apprend de Mitza la direction de la carrière ; ira à la milice.",
       "prochaine_action": {
-        "date": "27 Lin 643",
-        "action": "Attend le conseil."
+        "date": "23 Lin 643",
+        "action": "Porte l'information de la carrière à la milice de Mérival."
+      },
+      "dernier_evenement_etat": "EV-000105"
+    },
+    {
+      "id": "NPC-059",
+      "source_event": "EV-000111",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "actif",
+      "nom": "Basile",
+      "role": "Vétéran du bastion, ancien palefrenier",
+      "histoire": "Favoris blancs, joueur de dés.",
+      "motivation": "Bière et dés ; aime raconter.",
+      "connaissances": "Récit des cavaliers de l'affaire du Gué-Brun, par ouï-dire, année incertaine.",
+      "attitude": "Amical",
+      "lieu_id": "L-009",
+      "interaction": "23 Lin : raconte l'histoire du piquet de chantier.",
+      "prochaine_action": {
+        "date": "26 Lin 643",
+        "action": "Vaque à ses affaires."
+      }
+    },
+    {
+      "id": "NPC-060",
+      "source_event": "EV-000111",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "actif",
+      "nom": "Éloi",
+      "role": "Vétéran borgne du bastion",
+      "histoire": "Bandeau sur l'œil gauche, gagne aux dés.",
+      "motivation": "Dépouiller les joueurs.",
+      "connaissances": "Pas dans la région à l'époque.",
+      "attitude": "Indifférent",
+      "lieu_id": "L-009",
+      "interaction": "23 Lin : partie de dés avec Basile.",
+      "prochaine_action": {
+        "date": "26 Lin 643",
+        "action": "Vaque à ses affaires."
+      }
+    },
+    {
+      "id": "NPC-061",
+      "source_event": "EV-000112",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "actif",
+      "nom": "Bastienne",
+      "role": "Tient la Chambrée des fournisseurs",
+      "histoire": "60 ans, compte les couvertures.",
+      "motivation": "Être payée, récupérer ses couvertures.",
+      "connaissances": "Rien de Mitza.",
+      "attitude": "Indifférente",
+      "lieu_id": "L-009",
+      "interaction": "23 Lin : paillasse 5 pa.",
+      "prochaine_action": {
+        "date": "26 Lin 643",
+        "action": "Vaque à ses affaires."
+      }
+    },
+    {
+      "id": "NPC-062",
+      "source_event": "EV-000118",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "actif",
+      "nom": "Mabeline",
+      "role": "Aubergiste du Gué des Saules",
+      "histoire": "Femme d'âge mûr, manches retroussées.",
+      "motivation": "Voir dossier MJ Q-010.",
+      "connaissances": "Voir dossier MJ Q-010.",
+      "attitude": "Indifférente",
+      "lieu_id": "L-026",
+      "interaction": "25 Lin : accueille l'expédition.",
+      "prochaine_action": {
+        "date": "26 Lin 643",
+        "action": "Vaque à ses affaires."
+      }
+    },
+    {
+      "id": "NPC-063",
+      "source_event": "EV-000120",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "actif",
+      "nom": "Firmin",
+      "role": "Vieux pêcheur de la rive nord",
+      "histoire": "Moustache grise, chien Mousse. Voir dossier MJ.",
+      "motivation": "Voir dossier MJ.",
+      "connaissances": "Rien de Mitza.",
+      "attitude": "Indifférent",
+      "lieu_id": "L-026",
+      "interaction": "25 Lin 15 h 35 : rencontré au bord de la Saulaie.",
+      "prochaine_action": {
+        "date": "26 Lin 643",
+        "action": "Vaque à ses affaires."
       }
     }
   ],
@@ -1457,6 +1554,14 @@
       "statut": "connu",
       "nom": "Gué des Saules",
       "description": "Gué et bac sur la Saulaie, ruisseau-frontière avec Brumevaux ; auberge du gué ; borne B6 contestée."
+    },
+    {
+      "id": "L-027",
+      "source_event": "EV-000102",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "visite",
+      "nom": "Gué-Brun",
+      "description": "Rive nord de l'Orvane, 2 km en aval du pont de Mérival, ancien chemin de halage ; vieille borne au bout d'un pré, dalle à rainure 8 m en amont."
     }
   ],
   "connexions": [
@@ -3293,19 +3398,19 @@
       "id": "OBJ-124",
       "source_event": "EV-000030",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "porte",
+      "statut": "confie",
       "nom": "Potion de guérison",
-      "description": "Un flacon scellé marqué SOINS, non consommé, sur Mitza.",
+      "description": "Flacon scellé marqué SOINS, non consommé ; confié à Odile Varenne le 24 Lin, à rendre au retour s'il est encore plein.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Cache de secours LOT-106",
       "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
-      "lieu_id": "L-005",
-      "porteur_id": "PJ-001",
+      "lieu_id": "L-026",
+      "porteur_id": "NPC-052",
       "valeur": 5000,
       "poids_kg": null,
-      "detenteur": "PJ-001",
-      "dernier_evenement_etat": "EV-000036"
+      "detenteur": "NPC-052",
+      "dernier_evenement_etat": "EV-000114"
     },
     {
       "id": "OBJ-125",
@@ -3351,11 +3456,11 @@
       "unite": "unité",
       "provenance": "Préparation Q-008",
       "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
-      "lieu_id": "L-020",
+      "lieu_id": "L-026",
       "porteur_id": "PJ-001",
       "valeur": 400,
       "poids_kg": 0.5,
-      "dernier_evenement_etat": "EV-000035"
+      "dernier_evenement_etat": "EV-000114"
     },
     {
       "id": "OBJ-128",
@@ -3489,10 +3594,10 @@
       "provenance": "Garnison",
       "proprietaire": "NPC-052",
       "porteur_id": "NPC-052",
-      "lieu_id": "L-009",
+      "lieu_id": "L-026",
       "valeur": 0,
       "poids_kg": 0.3,
-      "emplacement": "Chambre d'Odile"
+      "emplacement": "Sacoche d'Odile"
     },
     {
       "id": "OBJ-143",
@@ -3506,7 +3611,7 @@
       "provenance": "Armurerie de la garnison, 25 po",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-009",
+      "lieu_id": "L-026",
       "valeur": 2500,
       "poids_kg": 1.0,
       "emplacement": "Sur soi"
@@ -3523,10 +3628,27 @@
       "provenance": "Armurerie de la garnison, 1 po",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-009",
+      "lieu_id": "L-026",
       "valeur": 100,
       "poids_kg": 0.5,
       "emplacement": "Sac"
+    },
+    {
+      "id": "OBJ-145",
+      "source_event": "EV-000107",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "porte",
+      "nom": "Parchemin de Soins",
+      "description": "Parchemin de sort de niveau 1 écrit par Mitza (calligraphie lunaire) ; Soins, DD 13 et attaque +5 de Mitza ; usage unique, 1 action, contact.",
+      "quantite": 1,
+      "unite": "parchemin",
+      "provenance": "Écrit par Mitza au Broc Fendu le 23 Lin, 25 po",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-026",
+      "valeur": 5000,
+      "poids_kg": 0,
+      "emplacement": "Livre de prières"
     }
   ],
   "lots": [
@@ -3978,15 +4100,15 @@
       "source": "CREATION/ (consolidation de départ)",
       "statut": "actif",
       "nom": "Bourse Mitza, cuivre équivalent",
-      "solde_pc": 3786,
+      "solde_pc": 1175,
       "proprietaire": "PJ-001",
       "detail": {
-        "po": 37,
-        "pa": 8,
-        "pc": 6
+        "po": 11,
+        "pa": 7,
+        "pc": 5
       },
-      "calcul": "5793 − 1 (pomme) − 53 (lit + soupe 20 Lin) − 3 (petit déjeuner 21 Lin) − 50 (lit 21 Lin) + 600 (Bourdon) + 100 (Ivane) − 2600 (arc et flèches) = 3786 pc",
-      "dernier_evenement_etat": "EV-000101"
+      "calcul": "3786 − 50 (Broc Fendu 22) − 3 (soupe 23) − 2500 (parchemin) − 3 (cantine 23) − 50 (Chambrée) − 3 (cantine 24) − 2 (bac) = 1175 pc",
+      "dernier_evenement_etat": "EV-000120"
     }
   ],
   "canon": [
@@ -4792,6 +4914,94 @@
       "description": "Trois témoins de tuile cassée sous chaque borne bien posée.",
       "visibilite": "public",
       "rp_id": "RP-000044"
+    },
+    {
+      "id": "CAN-067",
+      "source_event": "EV-000103",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "revele",
+      "nom": "La dalle du Gué-Brun",
+      "type": "revelation",
+      "description": "Dalle à rainure et deux trous à 8 m en amont de la borne ; repère de chantier probable, non prouvé.",
+      "visibilite": "public",
+      "rp_id": "RP-000045"
+    },
+    {
+      "id": "CAN-068",
+      "source_event": "EV-000105",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "revele",
+      "nom": "La femme au cheval",
+      "type": "revelation",
+      "description": "Trapue, brune, petite tresse, lobe gauche fendu.",
+      "visibilite": "public",
+      "rp_id": "RP-000046"
+    },
+    {
+      "id": "CAN-069",
+      "source_event": "EV-000110",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "revele",
+      "nom": "Registre des dépenses de 630",
+      "type": "revelation",
+      "description": "Cavaliers envoyés au Gué-Brun sur avis du poste du Corbeau ; archives militaires chez le capitaine Merce.",
+      "visibilite": "public",
+      "rp_id": "RP-000047"
+    },
+    {
+      "id": "CAN-070",
+      "source_event": "EV-000111",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "revele",
+      "nom": "Récit de Basile",
+      "type": "revelation",
+      "description": "Piquet de chantier pris pour une borne, par ouï-dire.",
+      "visibilite": "public",
+      "rp_id": "RP-000048"
+    },
+    {
+      "id": "CAN-071",
+      "source_event": "EV-000114",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "revele",
+      "nom": "Potion confiée à Odile",
+      "type": "promesse",
+      "description": "Rendue au retour si encore pleine.",
+      "visibilite": "public",
+      "rp_id": "RP-000049"
+    },
+    {
+      "id": "CAN-072",
+      "source_event": "EV-000117",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "revele",
+      "nom": "Dépression et traîne au gué",
+      "type": "condition",
+      "description": "Creux à 75 m au sud de B6, traîne vers la borne actuelle.",
+      "visibilite": "public",
+      "rp_id": "RP-000050"
+    },
+    {
+      "id": "CAN-073",
+      "source_event": "EV-000118",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "revele",
+      "nom": "Plan d'Odile",
+      "type": "promesse",
+      "description": "Mesure saule–B6 le 26, creuser si concordance ; secret.",
+      "visibilite": "public",
+      "rp_id": "RP-000051"
+    },
+    {
+      "id": "CAN-074",
+      "source_event": "EV-000119",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "revele",
+      "nom": "Joss et le bac",
+      "type": "revelation",
+      "description": "Dix ans de bac, moitié au bastion, bac neuf après la crue.",
+      "visibilite": "public",
+      "rp_id": "RP-000052"
     }
   ],
   "quetes": [
@@ -4924,7 +5134,7 @@
       "statut": "ouverte",
       "titre": "Tour du Corbeau (exploration indépendante)",
       "objectif": "Explorer librement la tour; aucun mandat Ysarn.",
-      "prochaine_etape": "Tour explorée ; carnet et broche emportés. Piste possible : borne du Gué-Brun (acte de 630). Rien n'est imposé.",
+      "prochaine_etape": "Gué-Brun vu (dalle à rainure, repère de chantier probable) ; registre de 630 et récit de Basile confirment l'envoi de cavaliers. Piste libre : rapport aux archives militaires du capitaine Merce.",
       "canon_ids": [
         "CAN-027",
         "CAN-028",
@@ -4935,13 +5145,17 @@
         "CAN-033",
         "CAN-034",
         "CAN-035",
-        "CAN-036"
+        "CAN-036",
+        "CAN-067",
+        "CAN-069",
+        "CAN-070"
       ],
       "dependance_ids": [
         "DEP-004",
         "DEP-005"
       ],
-      "visible": true
+      "visible": true,
+      "dernier_evenement_etat": "EV-000111"
     },
     {
       "id": "Q-009",
@@ -4962,19 +5176,24 @@
       "id": "Q-010",
       "source_event": "EV-000099",
       "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
-      "statut": "acceptee",
+      "statut": "en_cours",
       "titre": "Relevé des bornes de la route nord",
       "objectif": "Accompagner et protéger l'arpenteuse Odile Varenne cinq jours ; ne prendre parti pour personne.",
-      "prochaine_etape": "Départ 24 Lin 6 h, porte nord ; paie 10 po au retour sur rapport d'Odile.",
+      "prochaine_etape": "26 Lin : mesure saule–B6 par Odile, creuser à la dépression si concordance ; Ilan Mérac attendu le soir. Paie 10 po au retour.",
       "canon_ids": [
         "CAN-063",
         "CAN-065",
-        "CAN-066"
+        "CAN-066",
+        "CAN-071",
+        "CAN-072",
+        "CAN-073",
+        "CAN-074"
       ],
       "dependance_ids": [
         "DEP-006"
       ],
-      "visible": true
+      "visible": true,
+      "dernier_evenement_etat": "EV-000118"
     }
   ],
   "dependances": [
@@ -5091,9 +5310,9 @@
     },
     {
       "id": "DEP-006",
-      "source_event": null,
+      "source_event": "EV-000117",
       "source": "Dossier MJ, Q-010",
-      "statut": "prepare",
+      "statut": "en_cours",
       "nom": "Borne B6 replacée",
       "condition": "Prouver le déplacement de B6 (témoins absents sous la borne actuelle, anciens témoins 75 m au sud) et la faire replacer par l'arpenteuse",
       "cible": "Relevé juste de B6",
@@ -5108,7 +5327,7 @@
       "canon_ids": [
         "CAN-066"
       ],
-      "prochaine_etape": "Atteindre le Gué des Saules le 25 Lin."
+      "prochaine_etape": "Ancien emplacement repéré (dépression à 75 m au sud, traîne) ; reste la mesure d'Odile et les témoins à déterrer."
     }
   ],
   "relations": [
@@ -5669,6 +5888,33 @@
       "titre": "Retour si vivante et non chassée",
       "responsable": "NPC-037",
       "date_prevue": "18 Lin 643 23:00"
+    },
+    {
+      "id": "ECH-050",
+      "source_event": "EV-000105",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "prepare",
+      "titre": "Aubin porte à la milice de Mérival la direction de la carrière de la Chaux-Rousse.",
+      "responsable": "NPC-058",
+      "date_prevue": "23 Lin 643"
+    },
+    {
+      "id": "ECH-051",
+      "source_event": null,
+      "source": "Dossier MJ, Q-010",
+      "statut": "prepare",
+      "titre": "Ilan Mérac et une sergente de Brumevaux arrivent au gué pour vérifier le relevé.",
+      "responsable": "NPC-056",
+      "date_prevue": "26 Lin 643 soir"
+    },
+    {
+      "id": "ECH-052",
+      "source_event": "EV-000118",
+      "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
+      "statut": "prepare",
+      "titre": "Odile reprend la mesure grand saule – B6 et fait creuser si elle concorde.",
+      "responsable": "NPC-052",
+      "date_prevue": "26 Lin 643 matin"
     }
   ],
   "profils": [

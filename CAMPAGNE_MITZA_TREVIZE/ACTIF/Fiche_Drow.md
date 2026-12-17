@@ -1,5 +1,5 @@
 # Mitza Trevize
-**Fiche active · PJ-001 · 22 Lin 643, vers 16 h 30**  
+**Fiche active · PJ-001 · 25 Lin 643, 15 h 35**  
 Elfe drow • Roublarde 1 / Clerc 1 (niveau 2) • 325 / 900 PX
 
 ## Ce que tu as établi
@@ -70,7 +70,7 @@ Action bonus, portée 18 m. Une créature au choix, y compris toi, gagne +2 à l
 
 ### Effets personnels · [Inventaire détaillé](Inventaire.md)
 
-Roublarde, option B. Sur 100 po, cimeterre (25) et épée courte (10), armure de cuir (10), outils de voleur (25). Reste 30 po. Acolyte, option A. Matériel de calligraphe, livre de prières, symbole sacré, dix feuilles de parchemin dont une portant une prière lunaire, robe et 8 po. Achat du paquetage de cambrioleur pour 16 po. **Solde de création : 22 po. Solde actuel : 37 po, 8 pa, 6 pc.**
+Roublarde, option B. Sur 100 po, cimeterre (25) et épée courte (10), armure de cuir (10), outils de voleur (25). Reste 30 po. Acolyte, option A. Matériel de calligraphe, livre de prières, symbole sacré, dix feuilles de parchemin dont une portant une prière lunaire, robe et 8 po. Achat du paquetage de cambrioleur pour 16 po. **Solde de création : 22 po. Solde actuel : 11 po, 7 pa, 5 pc.**
 
 Dans le paquetage, sac à dos, billes, boîte à amadou, dix bougies, cloche, corde, sept flasques d’huile, lanterne à capote, outre, pied-de-biche et cinq jours de rations. Phosphore et prière à portée de main. Charge initiale d’environ 36,72 kg sur 60 kg. Charge actuelle exacte à vérifier : corde déployée, coffre et contenus déposés au RDC lors du dernier état attesté; monnaie et acquisitions détaillées dans Inventaire.md.
 
@@ -83,4 +83,4 @@ Cette œuvre inclut du matériel issu du System Reference Document 5.2.1 (« SRD
 
 ## État au point de reprise
 
-Niveau 2 (Roublarde 1 / Clerc 1), 325/900 PX, 17/17 PV, CA 14 (cuir clouté), DV 2/2, Bouclier de la foi 1/1, emplacements 2/2. Dernier repos long : nuit du 21 au 22 Lin au Broc Fendu. Arc court et 20 flèches achetés (+4, 1d6+2). 22 Lin 643 vers 16 h 30, au bastion de Rouillegrève, dans l'escalier de l'intendance en sortant de chez l'arpenteuse Odile Varenne. Engagée au rôle des auxiliaires du lieutenant Sorel pour le relevé des bornes de la route nord : départ le 24 Lin à 6 h, porte nord, 2 po par jour payées au retour. Soirée du 22 et journée du 23 libres. Prochaine décision libre.
+Niveau 2 (Roublarde 1 / Clerc 1), 325/900 PX, 17/17 PV, CA 14 (cuir clouté), DV 2/2, Bouclier de la foi 1/1, emplacements 2/2, aucun épuisement. Dernier repos long : nuit du 24 au 25 Lin, au bivouac de la borne B3. 25 Lin 643, 15 h 35, rive nord de la Saulaie, à quinze minutes en aval du bac du Gué des Saules, devant Firmin le pêcheur. Relevé des bornes en cours avec Odile Varenne et Hugo Brac (B1 à B5 conformes) ; mesure de B6 le 26. Parchemin de Soins écrit le 23 (sur Mitza) ; potion de guérison confiée à Odile jusqu'au retour. 4 rations, 20 flèches.

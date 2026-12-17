@@ -376,3 +376,85 @@ En approchant, tu vois les restes d'un feu derrière le mur, des cendres froides
 « Trois règles. On marche à mon pas, et mon pas n'est pas rapide. »
 
 « Et là-bas, on n'accepte rien de personne. Ni un verre, ni un service, ni un cadeau. Un relevé, ça doit sentir le propre. »
+
+## RP-000045 — La dalle du Gué-Brun
+
+Sous les herbes, une pierre affleure horizontalement. En écartant la végétation, tu découvres :
+
+    Une rainure parfaitement rectiligne, parallèle au chemin.
+    Deux anciens trous de fixation.
+    Des marques d'usure importantes, sans inscription lisible.
+
+La borne prolonge le talus du pré. Huit mètres en amont, la rainure de la dalle suit le chemin de halage. Les deux trous servaient vraisemblablement à fixer un repère provisoire de chantier.
+
+L'explication la plus probable est que la vigie de la tour ait pris un repère provisoire de chantier pour la véritable limite territoriale, provoquant une fausse alerte.
+
+L'acte civil ne permet toutefois pas de prouver définitivement cette correspondance.
+
+## RP-000046 — Aubin et la femme au cheval
+
+— Trapue, les cheveux bruns, une petite tresse qui lui arrive à la nuque. Des épaules de déménageur.
+
+Il se pince l'oreille entre deux doigts.
+
+— Et surtout, ça. Le lobe de l’oreille gauche, fendu en deux. Comme si on lui avait arraché une boucle d'oreille.
+
+— Enfin, maintenant que je sais où chercher, j'irai donner cette information à la milice. On verra bien quelle excuse ils me trouveront cette fois.
+
+## RP-000047 — Le registre des dépenses de l'intendance
+
+    Gué-Brun. Deux journées de cheval. Vérification du bornage sur avis du poste du Corbeau.
+
+— C'est tout ce que j'ai. Ici, on consigne les dépenses. Pour les rapports des officiers et les ordres de mission, c'est aux archives militaires qu'il faudrait chercher. Et ça, c'est du ressort du capitaine Merce.
+
+— Quant au capitaine Merce, je vous conseille d'avoir une meilleure raison que la curiosité pour lui demander d'ouvrir ses archives.
+
+## RP-000048 — Basile et le piquet de chantier
+
+— J'étais aux écuries du bastion, dans ces années-là. Je me souviens des cavaliers qui sont rentrés de cette affaire. On en a entendu parler pendant des semaines !
+
+— Figurez-vous qu'un veilleur avait pris un malheureux piquet de chantier pour une borne de délimitation. L'alerte avait été transmise, les hommes envoyés vérifier… Et tout ça pour un bout de bois !
+
+— Enfin, c'est ce que racontaient les cavaliers à leur retour. J'y étais pas personnellement. Et pour l'année exacte, faudrait pas me demander de le jurer.
+
+## RP-000049 — Odile, le carnet et la potion
+
+— Si le veilleur a confondu un piquet de chantier avec une borne, pourquoi l'arpenteur a-t-il dû procéder à une rectification officielle ? Une simple vérification aurait pu suffire si la véritable borne n'avait jamais bougé.
+
+— Vous remarquerez une chose. L'alerte est venue de la rive nord. Le carnet établit qu'elle a été reçue et suivie d'un ordre de vérification. Il ne précise pas ici qui a personnellement constaté l'erreur.
+
+— Vous êtes décidément bien obstinée !
+
+Elle accepte finalement la potion, examine le sceau et la range soigneusement dans la poche extérieure de sa sacoche.
+
+— Très bien. Si le flacon est encore plein à notre retour, je vous le rends.
+
+## RP-000050 — La dépression au bord de la Saulaie
+
+Au bord de la berge effondrée, le gazon épouse un creux à peu près de la largeur du pied de la borne.
+
+Environ 75 mètres. Soit une centaine de pas.
+
+Précisément l'écart dénoncé par Brumevaux.
+
+Depuis le creux, une lourde charge a été traînée vers le nord, en direction de la borne actuelle.
+
+Une chose apparaît désormais clairement : si la borne se trouvait autrefois dans la dépression, l'embarcadère se situerait du côté de Brumevaux.
+
+## RP-000051 — Odile et le grand saule
+
+— En 628, j'ai mesuré la distance entre le grand saule et la sixième borne. Cet arbre était déjà remarquable à l'époque. Il est mort depuis, mais il n'a pas changé de place.
+
+— Demain, nous reprendrons cette mesure. Si elle nous conduit à votre dépression, nous creuserons pour retrouver les témoins.
+
+— Quant au passeur, gardons-nous de tirer des conclusions prématurées. Une rivière qui change de lit pose des problèmes autrement plus compliqués qu'une pierre déplacée.
+
+— Une dernière chose, Mitza. Je préférerais que personne ne sache ce que nous cherchons avant d'avoir effectué nos vérifications. Surtout si quelqu'un a intérêt à faire disparaître ces fameux témoins pendant la nuit.
+
+## RP-000052 — Joss sur le bac
+
+— Celui-là est neuf. Et croyez-moi, le bois, les ferrures, le câble… ça coûte une petite fortune.
+
+— Maintenant, voilà que les gens de Brumevaux viennent réclamer leur part. Dix ans que je verse la moitié de mes recettes au bastion et personne n'y trouvait rien à redire.
+
+— Enfin, vous me direz que c'est une affaire de puissants. Nous autres, on essaie juste de gagner notre croûte.

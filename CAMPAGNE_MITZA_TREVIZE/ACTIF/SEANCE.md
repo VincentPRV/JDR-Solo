@@ -6,4 +6,4 @@ Format : `- [date en jeu, heure, lieu] TYPE : fait`, où TYPE vaut RÉVÉLATION,
 
 ## Faits en attente
 
-_(vide : consolidé dans la sauvegarde 5)_
+_(vide : consolidé dans la sauvegarde 6)_

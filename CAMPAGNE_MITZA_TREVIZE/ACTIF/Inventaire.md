@@ -1,6 +1,6 @@
 # Mitza Trevize · Inventaire actif
 
-**37 po, 8 pa, 6 pc · capacité 60 kg · charge initiale 36,72 kg (charge actuelle exacte non calculable, cf. emplacement et poids non fixés)**
+**11 po, 7 pa, 5 pc · capacité 60 kg · charge initiale 36,72 kg (charge actuelle exacte non calculable, cf. emplacement et poids non fixés)**
 
 ## Prière de la garde
 
@@ -52,13 +52,14 @@ Référence des valeurs et des poids — SRD 5.2.1, équipement. Attribution com
 | OBJ-132 | Plaquette de la réserve | 1 | Mitza ; inscription citerne et dalle aux trois encoches |
 | OBJ-133 | Coffre de réserve | 1 | Laissé vide et ouvert au RDC de la Tour du Corbeau |
 | OBJ-123 | Bourse 9 po, 12 pa | 1 | Sur Mitza ; crédit unique dans le solde, ne pas ajouter à nouveau |
-| OBJ-124 | Potion de guérison scellée, non consommée | 1 | Sur Mitza |
+| OBJ-124 | Potion de guérison scellée, non consommée | 1 | Confiée à Odile Varenne le 24 Lin, à rendre au retour si encore pleine |
 | OBJ-125 | Étui de bronze (vide) | 0 | Vendu 1 po 5 pa à l'écrivain public de la Plume de Cuivre, Mérival, le 19 Lin |
 | OBJ-127 | Carnet de signaux (629–630) | 1 | Sur Mitza ; lu |
 | OBJ-129 | Broche de bronze au corbeau | 1 | Sur Mitza ; aucun effet testé |
 | OBJ-140 | Armure de cuir clouté | 1 | Sur soi ; achetée 45 po à Nera le 19 Lin ; CA 12 + Dex (14), 6,5 kg |
 | OBJ-141 | Copie du contrat du Bourdon (convoi du 22 Lin) | 1 | Sac ; rempli et payé 6 po |
 | OBJ-143 | Arc court | 1 | Sur soi ; acheté 25 po à l'armurerie de la garnison le 22 Lin ; 1d6 perforants, 24/96 m, deux mains, botte Ouverture ; +4, 1d6+2 ; 1 kg |
+| OBJ-145 | Parchemin de Soins (niveau 1) | 1 | Dans le livre de prières ; écrit par Mitza au Broc Fendu le 23 Lin (8 h, 25 po, SRD « Écrire des parchemins de sort ») ; DD 13, attaque +5 |
 | OBJ-144 | Flèches | 20 | Sac, sans carquois ; achetées 1 po le 22 Lin ; 0,5 kg |
 
 Coffret de bois de l'armoire laissé vide sur place. Butin des deux hommes de l'écluse (LOT-037, LOT-038) : pris le 19 Lin, 4 po crédités, le reste revendu 60 po 5 pa à Nera Voutefine. Clavette OBJ-023 reprise à Dorel le 20 Lin et remise au garde Corwin à l'écluse. Bourses de Dorel (14 po 7 pa) et de Tess (2 po) créditées ; 25 po donnés à Tess (18) et Niles (7). Armes des Étais laissées au moulin. Aucun autre objet perdu, vendu ou consommé d'après les faits consignés.
@@ -72,3 +73,6 @@ Depuis la sauvegarde 2 : − 5 pa couchage au Dernier Feu − 3 pa petit-déjeun
 Depuis la sauvegarde 3 : 4286 + 400 (bourses de l'écluse) + 6050 (vente à Nera) − 4500 (cuir clouté) + 500 (ancien cuir) − 53 (lit et soupe) − 60 (deux repas) + 1670 (bourses de Dorel et Tess) − 2500 (dons à Tess et Niles) = **57 po 9 pa 3 pc** (5793 pc).
 
 Depuis la sauvegarde 4 : 5793 − 1 (pomme) − 53 (lit et soupe du 20) − 3 (petit déjeuner du 21) − 50 (lit du 21) + 600 (paie du Bourdon) + 100 (herbier d'Ivane) − 2600 (arc court et 20 flèches) = **37 po 8 pa 6 pc** (3786 pc).
+
+
+Depuis la sauvegarde 5 : 3786 − 50 (Broc Fendu, nuit du 22) − 3 (soupe du 23) − 2500 (parchemin de Soins) − 3 (cantine du 23) − 50 (Chambrée) − 3 (cantine du 24) − 2 (bac de Joss) = **11 po 7 pa 5 pc** (1175 pc).

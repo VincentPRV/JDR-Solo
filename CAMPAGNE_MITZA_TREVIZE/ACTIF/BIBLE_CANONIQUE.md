@@ -271,3 +271,36 @@ RP-000043 : « Le 24, six heures, porte nord. »
 ## CAN-066 — Les témoins sous les bornes
 Selon Odile Varenne, chaque borne bien posée a trois témoins enterrés dessous, une tuile cassée en trois ; elle interdit d'accepter quoi que ce soit sur place.
 RP-000044 : « Une tuile cassée en trois. Les morceaux se raccordent. »
+
+## CAN-067 — La dalle du Gué-Brun
+Le soir du 22 Lin, Mitza a trouvé au Gué-Brun, à huit mètres en amont de la vieille borne, une dalle portant une rainure parallèle au chemin de halage et deux trous de fixation. D'après son analyse, c'est sans doute le support d'un repère provisoire de chantier que la vigie aurait pris pour la limite. Ce n'est pas prouvé.
+RP-000045 : « Une rainure parfaitement rectiligne, parallèle au chemin. »
+
+## CAN-068 — La femme qui voulait le cheval d'Aubin
+D'après Aubin Fol, la voleuse du relais était trapue, avait les cheveux bruns, une petite tresse à la nuque et le lobe de l'oreille gauche fendu. Mitza a indiqué la direction de la carrière, et Aubin compte porter l'information à la milice.
+RP-000046 : « Le lobe de l’oreille gauche, fendu en deux. »
+
+## CAN-069 — Le registre des dépenses de l'intendance
+Une ligne de 630 du registre des dépenses du bastion confirme que la garnison a envoyé des cavaliers vérifier le bornage du Gué-Brun sur avis du poste du Corbeau. Les rapports et ordres de mission relèvent des archives militaires du capitaine Merce.
+RP-000047 : « Gué-Brun. Deux journées de cheval. Vérification du bornage sur avis du poste du Corbeau. »
+
+## CAN-070 — Le récit de Basile
+Basile, ancien palefrenier du bastion, rapporte ce que racontaient les cavaliers : un veilleur avait pris un piquet de chantier pour une borne. Il n'y était pas et ne jure pas de l'année.
+RP-000048 : « Figurez-vous qu'un veilleur avait pris un malheureux piquet de chantier pour une borne de délimitation. »
+
+## CAN-071 — Potion confiée à Odile
+Le 24 Lin, Mitza a montré le carnet de signaux à Odile, qui le lui a rendu, puis lui a confié sa potion de guérison pour l'expédition. Odile la rendra si le flacon est encore plein au retour.
+RP-000049 : « Si le flacon est encore plein à notre retour, je vous le rends. »
+
+## CAN-072 — La dépression et la traîne au Gué des Saules
+À environ 75 m au sud de la borne actuelle, au bord de la berge effondrée, Mitza a trouvé un creux de la largeur d'un pied de borne. Des traces anciennes montrent qu'une lourde charge a été traînée de là vers le nord, jusqu'à la borne actuelle. Avec l'ancien emplacement, l'embarcadère serait du côté de Brumevaux.
+RP-000050 : « Environ 75 mètres. Soit une centaine de pas. »
+RP-000050 : « Depuis le creux, une lourde charge a été traînée vers le nord, en direction de la borne actuelle. »
+
+## CAN-073 — Le plan d'Odile
+Odile reprendra le 26 Lin sa mesure de 628 entre le grand saule mort et la sixième borne ; si elle mène à la dépression, on creusera pour trouver les témoins. Elle demande le secret et ne veut pas accuser le passeur trop tôt.
+RP-000051 : « Demain, nous reprendrons cette mesure. Si elle nous conduit à votre dépression, nous creuserons pour retrouver les témoins. »
+
+## CAN-074 — Ce que dit Joss du bac
+Joss Tarrant tient le bac depuis dix ans et verse la moitié de ses recettes au bastion. La crue lui a pris l'ancien bac, le nouveau lui a coûté cher, et Brumevaux réclame sa part.
+RP-000052 : « Dix ans que je verse la moitié de mes recettes au bastion et personne n'y trouvait rien à redire. »
