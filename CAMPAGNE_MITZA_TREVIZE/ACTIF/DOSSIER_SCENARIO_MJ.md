@@ -191,3 +191,7 @@ Si Mitza atteint la brèche sans être repérée, elle entend (Dorel parle en ch
 - Niles : et si la commune payait finalement ? Dorel : « Sercan ? Il compte les clous. Il paiera pas soixante. Il paiera même pas six. »
 - Dorel : départ demain à cinq heures, chemin du nord, Chante-Quille ; un fondeur paiera la pièce au poids, « deux, trois pièces d'or, et c'est déjà ça de pris sur eux ». Ou on la revend plus tard « par un batelier ».
 - Niles : Tess veut sa part et partir de son côté ; Dorel : « Elle aura sa part quand on aura vendu. » La pièce est « dans mon sac, et le sac ne me quitte pas ».
+
+### REN-013 — Moulin Bréhal (rencontre combinée fixée avant l'Initiative, 20 Lin vers 14 h 25)
+Participants : Mitza (PJ-001, 17/17 PV, CA 14, cachée contre la brèche est) ; Dorel (NPC-007, CA 11, 11 PV, couteau, RDC au feu à 1,5 m de la brèche une fois Mitza entrée), Niles (NPC-008, CA 11, 11 PV, marteau léger, contre la meule à 4,5 m), Tess (NPC-009, CA 12, 11 PV, arbalète/cimeterre, étage fenêtre sud, trappe à ≈ 3 m de la fenêtre, échelle au centre). Tous trois surpris : Désavantage à l'Initiative. Profils et moral : section Moulin Bréhal ci-dessus, inchangés. XP : seule Tess rapporte 25 PX si neutralisée (Dorel et Niles déjà comptés le 19). Butin : section ci-dessus.
+Initiatives des PNJ (Désavantage, +1) : Dorel 5/7 → 6 ; Niles 15/12 → 13 ; Tess 19/16 → 17.
