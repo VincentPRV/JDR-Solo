@@ -154,3 +154,10 @@ Tirages (Avantage, DD13) : 5/17 → 17 R ; 18/1 → 18 R ; 4/20 → 20 R. Vanne 
 
 ### Mérival de nuit, 20 Lin vers 1 h 30 (écrit avant narration)
 Porte est fermée la nuit ; un garde de nuit (figurant : vieux milicien, lanterne, veut finir sa garde au chaud) ouvre le guichet piéton à un voyageur seul et non armé de façon menaçante, après un nom et une raison ; pas de péage. Broc Fendu : Ossa couchée ; son neveu (figurant : garçon de salle ensommeillé, veut retourner dormir) ouvre, loue un des 3 lits libres en chambre modeste 5 pa, sert un bol de soupe réchauffée 3 pc ; pas de repas complet la nuit. Aucune information sur l'écluse ne circule encore dans l'auberge.
+
+### Mérival, 20 Lin 643 matin : ce qui circule au Broc Fendu (écrit avant narration)
+Canaux : le soldat rentré avec Olven (figurant, Bertil, bavard quand il a bu, ne sait que ce qu'il a vu le 19 après-midi) ; Ossa (NPC-014, bavarde, infos publiques) qui tient de Sercan venu dîner tard ; deux jardiniers des Jardins de Sel (figurants, venus vendre au marché) qui ont vu le canal.
+1. Bertil : écluse trouvée vide, porte ouverte, traces de trois personnes vers le nord ; le technicien a trouvé la pièce manquante absente, le levier par terre, et a rouvert la vanne au levier ; deux camarades gardent. Il ignore qu'il y avait eu une ouverture plus tôt.
+2. Jardiniers : l'eau est arrivée vers midi « comme si on avait ouvert », a coulé une heure environ, s'est coupée net, puis est revenue vers quatre heures. Ils disent que les bandits se sont battus entre eux, ou que l'écluse est hantée. Personne ne parle d'une drow.
+3. Ossa : Sercan a dit que le conseil se réunit à 9 h ; il fera afficher ce matin à la chancellerie un avis (fixé ici, affichage 8 h) : « Restitution de la clavette de la vanne B à la Chancellerie du Pont : 10 po. Renseignement menant à Dorel Mainsèches, ancien contremaître : 2 po. » Et une pièce neuve sera commandée si rien d'ici demain (12 po, 2 jours). Moyens : réserve de 20 po votée pour les artisans.
+Petit-déjeuner : repas courant 3 pa.
