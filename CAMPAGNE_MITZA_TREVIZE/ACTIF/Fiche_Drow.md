@@ -12,7 +12,7 @@ Sa personnalité, ses convictions et ses buts t’appartiennent. Aucun destin d�
 
 ## Orientation envisagée
 
-Roublarde niveau 1 uniquement. Devenir prêtresse-guerrière de la Lune est une orientation possible pour guider la création. Aucun niveau futur ni ordre divin fixé.
+Roublarde 1 / Clerc 1 depuis le 19 Lin 643 (prière à la Lune, PV fixes). Devenir prêtresse-guerrière de la Lune est une orientation possible pour guider la création. Aucun niveau futur ni ordre divin fixé.
 
 ## Caractéristiques retenues · Achat de 27 points
 
