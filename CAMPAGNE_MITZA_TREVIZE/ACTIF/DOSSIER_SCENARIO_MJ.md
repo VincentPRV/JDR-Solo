@@ -128,3 +128,13 @@ Oracle autonome recrutement plongeur: d20=20. Plongeur engagé, dépense syndica
 
 ### Tess, 19 Lin vers midi — oracle de perception du changement de débit (fixé avant tirage)
 Quand la vanne B passe à pleine ouverture, le débit aval change, visible depuis le toit. Tess (NPC-009) n'a aucun canal sur l'assommage de Dorel et Niles. Oracle caché (annoncer révélerait ce que Mitza ne perçoit pas) : d20 1–10, elle ne remarque rien de concluant sous la pluie et reste au guet; 11–20, elle remarque le changement et descend vers l'atelier chercher Dorel environ 10 min plus tard (pas de fuite tant qu'elle ne sait pas les deux neutralisés, ECH-009). Tirage : d20 = 10 → ne remarque rien pour l'instant. Nouvel oracle seulement sur un fait perceptible nouveau (bruit, appel, absence prolongée : contrôle de routine de ses complices vers 13 h, d'après sa fiche de guetteuse).
+
+### Olven (NPC-044), fiche complète et état de Mérival au 19 Lin vers 14 h (écrit avant la scène où Mitza le retrouve)
+- **Veut** : faire son travail sans se faire tuer, que la vanne B soit remise en service proprement, garder sa place au bureau des eaux.
+- **Refuse** : retourner seul ou sans escorte face à des hommes armés ; signer ou attester ce qu'il n'a pas vu de ses yeux ; promettre une récompense (seul Sercan engage la caisse, sur mandat).
+- **Prix** : aucun pour écouter. Il témoigne de ce qu'il constate lui-même. Il veut une raison crédible avant de changer son plan.
+- **Sans toi** : rapport fait à Sercan vers 11 h 45 (accès refusé par des hommes armés). Sercan, fidèle à sa fiche (éviter la submersion, refuse la violence civile mais le droit est du côté de la commune), demande vers 12 h 30 l'escorte de la patrouille de quatre fantassins arrivée le matin (ECH-016). Départ prévu à 14 h 30 du pont : Olven, son aide et la patrouille, pour une inspection sous escorte. Arrivée prévue vers 15 h 40.
+- **Sait** : Mitza a dit sur la route « j'dois les voir » et s'est dirigée vers l'écluse (EV-000056, vu et entendu). Il ignore tout de ce qui s'est passé ensuite ; aucun canal à Mérival ne signale encore la baisse de l'eau.
+- **Attitude de départ** : Indifférent (aucun service rendu à lui, aucune offense).
+- Classement d'Influence : demande de vérifier ou de constater sur place = Disposé (il y va de toute façon sous escorte) ; demande d'y aller tout de suite sans escorte = Réticent ; demande d'attester sans voir ou de promettre de l'argent = Réticent.
+- Sercan (NPC-004, fiche existante) est au guichet ; récompense uniquement sur mandat et preuve : 18 po rétablissement prouvé ou 8 po preuves seules. Aucun mandat n'a été accepté par Mitza : un paiement a posteriori relève de l'Influence (Hésitant, Sercan préserve les comptes), pas d'un droit.
