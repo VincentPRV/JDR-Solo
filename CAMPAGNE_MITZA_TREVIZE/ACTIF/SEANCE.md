@@ -20,3 +20,4 @@ _(vide : consolidé dans la sauvegarde 7)_
 - [29 Lin] CORRECTION : nuit noire vers 19 h 45 (et non 18 h 30), coucher du soleil vers 19 h 15.
 - [29 Lin, 14 h 30 – 18 h 30, Broc Fendu] SCÈNE : transe dans la salle commune (Ossa ne fait rien payer). Repos long accompli.
 - [29 Lin, 19 h 45] SCÈNE : Mitza quitte Mérival de nuit vers la carrière de la Chaux-Rousse, par le bois qui la borde, pour trouver les brigands.
+- [29 Lin, 21 h 30 – 22 h 15, Bois des Chaufourniers] SCÈNE : Survie DD 10, dé 14 + 3 = 17, réussite. Mitza atteint le bord du front de taille au-dessus de la loge de la carrière de la Chaux-Rousse (L-028), sans être repérée. Elle perçoit la loge, l'odeur de fumée, et entend quelqu'un tousser vers la bouche de la carrière.
