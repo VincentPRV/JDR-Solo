@@ -20,7 +20,7 @@ Le RETEX améliore **le cadre**, jamais le monde : aucun nom, lieu ou fait d'une
 | Le combat où il fallait **tenir dix tours** | Khardûm, retour du joueur | Les combats à objectif (tenir, escorter, fuir, protéger, empêcher un rituel) créent de vraies décisions. À varier, pas à répéter. |
 | Une victoire locale qui **ouvre une suite** (reconquête) | Khardûm, retour du joueur | Une victoire peut élargir l'horizon sans cliffhanger forcé. |
 | Une cité ancrée dans une culture (enjeux nains, forgeron, savoir) | Khardûm, analyse du MJ | Des lieux avec une histoire et des gens singuliers donnent de la matière à long terme. |
-| Ce qui a plu dans Vaudîme | **À demander au joueur** | — |
+| Le personnage **prophète d'un culte**, qui répandait sa foi pour prendre le contrôle des gens et des villes | Retour du joueur (17/12/2026), campagne non précisée : « J'avais bien aimé la mitza qui était la prophète d'un culte, et qui répandait sa foi pour prendre le controle des gens et des villes ... mais bcp trop complaisant » | Un personnage qui a un projet sur le monde (convertir, conquérir, gouverner) plaît. Il ne vaut que si le monde résiste : chaque ralliement se gagne (Influence, fiches des PNJ, pouvoirs en place qui réagissent ; fichier 01). |
 
 ## 3. Problèmes rencontrés et corrections
 ### RETEX-001 — Khardûm (note du joueur : 3,5/5 ; campagne arrêtée ensuite)
@@ -37,7 +37,9 @@ Le RETEX améliore **le cadre**, jamais le monde : aucun nom, lieu ou fait d'une
 | Le lore et des artefacts perdus (la main de momie aux trois bagues) | Pas d'archive du récit réellement raconté | Archive RP mot pour mot, bible reliée (04) | Écrite |
 | **Les six anneaux** : la condition d'accès et les trois anneaux vendus oubliés ; campagne déclarée morte | Lien entre lore, objets, quête et lieu jamais écrit | Une condition = un identifiant, chaque objet le sien, avec son détenteur (00 §19, 03 §1, validateur) | Écrite ; le validateur la détecte (test synthétique réussi) |
 
-### RETEX-002 — Vaudîme, chapitre 1 (17/12/2026 ; campagne en pause)
+### RETEX-002 — Vaudîme, chapitre 1 (17/12/2026 ; campagne arrêtée par le joueur)
+Verdict du joueur à l'arrêt (17/12/2026) : « L'ombre de la dame, c'est sympa mais moyen, j'ai pas envie de pousser plus ». Note sur 5 et raisons du « moyen » : demandées, pas encore données.
+
 | Retour du joueur | Cause probable | Correction (fichier) | Statut |
 |---|---|---|---|
 | « tous sont d'accord avec moi, tous me demandent quoi faire, tous disent oui à ce que je dis… plusieurs actions, 0 jet… c'est fade » | Penchant du MJ à suivre le joueur ; déclarations du personnage traitées comme des faits ; PNJ sans buts écrits ; peur des « engagements implicites » transformée en passivité | Tentative ≠ résultat (00 §2), fiche PNJ avant la scène, Influence du SRD avec refus sans jet, compteurs au /save (01), personnage pas au centre (00 §6, 05 §2) | Écrite |

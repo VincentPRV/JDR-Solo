@@ -9,7 +9,7 @@ Cadre de maîtrise et campagnes de jeu de rôle solo, D&D 2024 (SRD 5.2.1 en fra
 |---|---|
 | `CADRE_JDR_V5/` | Le cadre : instructions du MJ (00), PNJ et influence (01), récompenses et XP (02), préparation (03), registre et sauvegarde (04), direction créative (05), retour d'expérience (06), validateur, modèles de campagne, références, SRD. Mode d'emploi : `CADRE_JDR_V5/LISEZMOI.md`. |
 | `CAMPAGNE_MITZA_TREVIZE/` | Nouvelle campagne. `CREATION/` contient les fichiers de création du personnage (fiche, inventaire, bible de départ, portrait). Le dossier `ACTIF/` sera créé au lancement. |
-| `CAMPAGNE_VAUDIME/` | « La Dîme de Vaudîme », chapitre 1 terminé, en pause. Ancien format (pack V4), conservé tel quel. |
+| `CAMPAGNE_VAUDIME/` | « La Dîme de Vaudîme », arrêtée par le joueur après le chapitre 1 (17/12/2026). Ancien format (pack V4), conservé tel quel. |
 | `AGENTS.md`, `CLAUDE.md` | Les instructions que les assistants lisent en premier. |
 
 ## Jouer
