@@ -21,6 +21,7 @@ Le RETEX améliore **le cadre**, jamais le monde : aucun nom, lieu ou fait d'une
 | Une victoire locale qui **ouvre une suite** (reconquête) | Khardûm, retour du joueur | Une victoire peut élargir l'horizon sans cliffhanger forcé. |
 | Une cité ancrée dans une culture (enjeux nains, forgeron, savoir) | Khardûm, analyse du MJ | Des lieux avec une histoire et des gens singuliers donnent de la matière à long terme. |
 | Le personnage **prophète d'un culte**, qui répandait sa foi pour prendre le contrôle des gens et des villes | Retour du joueur (17/12/2026), campagne non précisée : « J'avais bien aimé la mitza qui était la prophète d'un culte, et qui répandait sa foi pour prendre le controle des gens et des villes ... mais bcp trop complaisant » | Un personnage qui a un projet sur le monde (convertir, conquérir, gouverner) plaît. Il ne vaut que si le monde résiste : chaque ralliement se gagne (Influence, fiches des PNJ, pouvoirs en place qui réagissent ; fichier 01). |
+| Les PNJ qui ont leurs propres buts et résistent (fiches, verrou avant décision) | Mitza, retour du joueur (17/12/2026) : « je remarque que les PNJ sont quand même mieux » | À garder : fiches 01 §1, verrou 01 §3, Influence du SRD. |
 
 ## 3. Problèmes rencontrés et corrections
 ### RETEX-001 — Khardûm (note du joueur : 3,5/5 ; campagne arrêtée ensuite)
@@ -100,3 +101,13 @@ Ajustements validés par le joueur le 17/12/2026 (« corrige ce que tu semble ju
 | Constat | Cause probable | Correction (fichier) | Statut |
 |---|---|---|---|
 | Le MJ ne retrouvait plus les effets du jeton OBJ-122 et a demandé au joueur « la dernière sauvegarde » ; réponse du joueur : « de quoi ? j'ai pas de sauvegarde » | Conversation résumée ; le MJ n'a pas relu le dépôt, où la préparation (29ef17d) et le jeton (49c753a) étaient poussés | Mémoire perdue = relire le dépôt ; jamais de sauvegarde demandée au joueur ; /save puis /transfert quand la conversation oublie (00, 04 §2 bis point 6) | Écrite |
+
+### RETEX-008 — Mitza, « c'est fade » (17–18/12/2026)
+Retours exacts du joueur :
+- « ok, mais pour info ... ca devient quand "epic" ? Car la c'est fade quand même »
+- Sur la carte de choix (A donjons et vrais dangers, B mystères anciens, C histoire de Mitza, D intrigues de pouvoir) : « Tout ... mais en particulier A et D »
+- « je t'arrete, par exemple la ville naine maudite, qui a fait que j'ai modifié le système de campagne, n'était pas vraiment prévu, c'était en dehors de l'axe principale, un point de passage sur une route entre deux villes ... devenu dan sma tête presque la quête princiapl ... elle avait plein de défaut, mais de grosse qualité.. je te dis pas de me faire la même chose, mais faut s'en inspirer. Par exemple je lui aavis donné 3.5/5 ... la sur tout tes evenements, aucun mérite vraiment d'y mettre une note ... mais je remarque que les PNJ sont quand même mieux .. éventuellement si, la quete avec les borne, bien que l'histoire ne ma absoeleutment pas touché, je dirais 2/5 »
+
+| Cause probable (hypothèse MJ) | Correction (fichier) | Test | Statut |
+|---|---|---|---|
+| Le principe « à hauteur d'homme » (00 §6, 05) appliqué trop littéralement : rien que des affaires locales aux vérités banales (un piquet, un chariot, des carriers sans travail) ; vrais dangers évités au niveau 2 ; préparation toujours au plus près de la route immédiate du joueur, sans lieu d'envergure ni étape profonde entre deux villes. « Alterner les échelles » (05 §1) existait mais n'était pas appliqué. | 03 §1 : au moins un lieu ou une menace de vraie envergure par chapitre, une étape profonde sur les routes entre deux lieux importants, des vérités qui ouvrent parfois sur plus grand, un danger réglé au budget du SRD jusqu'à « élevée » plus des menaces à éviter. Appliqué tout de suite au chapitre 2 (la Noyée, Chante-Quille : dossier de la campagne). | La note sur 5 du chapitre 2, demandée à sa fin ; le joueur reparle-t-il de fadeur ? | Écrite ; à tester. |

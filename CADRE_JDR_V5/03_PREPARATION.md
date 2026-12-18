@@ -9,6 +9,7 @@ Chaque liste est bloquante : je ne lance pas la partie concernée tant qu'une ca
 - [ ] Plusieurs issues crédibles : succès, succès partiel, échec, abandon, initiative d'un PNJ. Aucune issue n'est imposée.
 - [ ] Le butin du chapitre selon le fichier 02 (équipement porté, richesses, trésors, avec la raison écrite de tout dépassement d'indicateur), et les éventuelles grandes richesses avec ce qui les rend difficiles à emporter.
 - [ ] Le plancher de progression du fichier 02 : les occasions d'équipement prévues pour le niveau que le personnage atteindra pendant ce chapitre.
+- [ ] **Au moins un lieu ou une menace de vraie envergure** qui existe par lui-même (ancien, dangereux, avec son histoire et ses occupants). Sur une route entre deux lieux importants, une étape préparée avec de la profondeur plutôt qu'un simple trajet résumé. Les vérités des quêtes locales ne sont pas toutes banales : certaines ouvrent sur plus grand. Le danger se règle avec le budget de PX du SRD jusqu'à « élevée », plus des menaces à éviter ou à déjouer (RETEX-008).
 - [ ] **Relecture du canon déjà établi** (noms, dates, objets, promesses, fils ouverts) : toute contradiction avec la nouvelle préparation est résolue avant de jouer, jamais par une réécriture silencieuse.
 
 ## 2. Avant un lieu important (ville, ruine, donjon, forêt)
