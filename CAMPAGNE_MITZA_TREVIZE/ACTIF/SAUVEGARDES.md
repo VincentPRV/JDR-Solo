@@ -12,3 +12,4 @@ Une ligne par /save réussi, la plus récente en bas (cadre V5, fichier 04 §3).
 | 6 | 17/12/2026 | 25 Lin 643 15 h 35 | Gué des Saules, rive nord (Firmin) | EV-000120 | cf40cedf9776 | 4b2031417c6ffe01d79ccf21b0559eba8446aa50 |
 | 7 | 17/12/2026 | 28 Lin 643 vers 12 h 30 | Bastion de Rouillegrève, place | EV-000135 | 2de5af60eaa6 | 8ba9c8b33b672df458d9e22dca6138eab11994cd |
 | 8 | 18/12/2026 | 1 Faîne 643 vers 20 h 15 | Chemin de halage de l'Orvane, au-delà des Jardins de Sel | EV-000158 | 393444c2dd65 | 240e6878f95358bfc973d867db47aa4eb4d167a0 |
+| 9 | 18/12/2026 | 6 Faîne 643 vers 12 h 22 | Chante-Quille, bibliothèque du temple des Seuils | EV-000197 | b000978cae63 | 666327b8103cfcf5121e7c098585d3f408f143d0 |
