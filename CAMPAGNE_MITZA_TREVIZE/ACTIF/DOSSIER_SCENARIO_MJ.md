@@ -686,3 +686,4 @@ Aucun vivant n'y habite. Morts : 9 saumurés marcheurs, environ 170 restes inert
 - Tour 9, fin : Mitza reste sur place. n° 7 contre Bastide : 16 + 3 = 19, touche, 5 + 1 = 6 (Bastide 16 / 32) ; Bastide : 11 + 4 = 15, touche, 4 + 2 = 6 (0 pv) ; Robustesse : 15 + 3 = 18 contre DD 11 : réussi, n° 7 à 1 pv.
 - Noms fixes donnés au joueur (ooc) : le Batelier = n° 7 ; le Prêtre = n° 8 ; la Saunière = n° 6 ; la Jeune femme = n° 9.
 - Tour 10 : Mitza, arc sur le Batelier (premier d20 ; sournoise ; CA 10) : 11 + 4 = 15, touche ; 4 + 2 + 2 = 8 (0 pv) ; Robustesse : 11 + 3 = 14 contre DD 13 : réussi, Batelier à 1 pv. Flèches : 11.
+- Tour 10, fin : Mitza reste sur place. Batelier contre Bastide : 14 + 3 = 17, touche, 6 + 1 = 7 (Bastide 9 / 32) ; Bastide : 7 + 4 = 11, touche, 6 + 2 = 8 (0 pv) ; Robustesse : 18 + 3 = 21 contre DD 13 : réussi, Batelier à 1 pv.
