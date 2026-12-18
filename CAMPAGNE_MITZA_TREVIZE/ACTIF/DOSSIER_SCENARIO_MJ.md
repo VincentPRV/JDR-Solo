@@ -688,3 +688,5 @@ Aucun vivant n'y habite. Morts : 9 saumurés marcheurs, environ 170 restes inert
 - Tour 10 : Mitza, arc sur le Batelier (premier d20 ; sournoise ; CA 10) : 11 + 4 = 15, touche ; 4 + 2 + 2 = 8 (0 pv) ; Robustesse : 11 + 3 = 14 contre DD 13 : réussi, Batelier à 1 pv. Flèches : 11.
 - Tour 10, fin : Mitza reste sur place. Batelier contre Bastide : 14 + 3 = 17, touche, 6 + 1 = 7 (Bastide 9 / 32) ; Bastide : 7 + 4 = 11, touche, 6 + 2 = 8 (0 pv) ; Robustesse : 18 + 3 = 21 contre DD 13 : réussi, Batelier à 1 pv.
 - Tour 11 : Mitza, arc sur le Batelier (premier d20 ; sournoise ; CA 10) : 8 + 4 = 12, touche ; 6 + 2 + 3 = 11 (0 pv) ; Robustesse : 17 + 3 = 20 contre DD 16 : réussi, Batelier à 1 pv. Flèches : 10.
+- Consigne du joueur (18/12) : « je ne bouge pas sans raison » : par défaut, Mitza reste sur place ; ne plus demander à chaque tour.
+- Tour 11, fin : Batelier contre Bastide : 9 + 3 = 12, touche, 3 + 1 = 4 (Bastide 5 / 32) ; Bastide : 5 + 4 = 9, touche, 1 + 2 = 3 (0 pv) ; Robustesse : 13 + 3 = 16 contre DD 8 : réussi, Batelier à 1 pv.
