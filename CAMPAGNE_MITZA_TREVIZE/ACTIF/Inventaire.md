@@ -1,6 +1,6 @@
 # Mitza Trevize · Inventaire actif
 
-**21 po, 7 pa, 3 pc · capacité 60 kg · charge initiale 36,72 kg (charge actuelle exacte non calculable, cf. emplacement et poids non fixés)**
+**16 po, 5 pa, 9 pc · capacité 60 kg · charge initiale 36,72 kg (charge actuelle exacte non calculable, cf. emplacement et poids non fixés)**
 
 ## Prière de la garde
 
@@ -29,12 +29,12 @@ Les prix indiqués sont les tarifs unitaires du SRD en pièces de cuivre, hors r
 | OBJ-013 | Boîte à amadou | 1 | 0,5 | 50 | Sac | Boîte complète. |
 | OBJ-014 | Bougie | 10 | — | 1 | Sac | Bougies intactes. |
 | OBJ-015 | Cloche | 1 | — | 100 | Sac | Battant enveloppé pour le transport. |
-| OBJ-016 | Corde | 1 | 2,5 | 100 | Sac | Intacte, détachée de la poutre et récupérée. |
+| OBJ-016 | Corde | 1 | 2,5 | 100 | Sac | Coupée le 29 Lin à la carrière : un brin d'environ 13 m et un bout d'environ 2 m, gardés tous deux. |
 | OBJ-017 | Huile | 7 | 0,5 | 10 | Sac | Flasques pleines. |
 | OBJ-018 | Lanterne à capote | 1 | 1 | 500 | Extérieur du sac | Éteinte et vide. |
 | OBJ-019 | Outre | 1 | 2,5 | 20 | Ceinture | Pleine au départ, 2 litres d’eau. |
 | OBJ-020 | Pied-de-biche | 1 | 2,5 | 200 | Extérieur du sac | En fer. |
-| OBJ-021 | Rations | 4 | 1 | 50 | Sac | Une journée de nourriture par unité. Une mangée le 21 Lin à midi. |
+| OBJ-021 | Rations | 5 | 1 | 50 | Sac | Une journée de nourriture par unité. Une mangée le 21 Lin à midi, deux achetées le 29 Lin, une mangée le 31 Lin à midi. |
 | OBJ-022 | Phosphore | 1 | — | — | Manche | Petite quantité pour Lumières dansantes, non consommée. Aucun prix distinct indiqué dans le SRD. |
 
 ## Comptes
@@ -48,19 +48,28 @@ Référence des valeurs et des poids — SRD 5.2.1, équipement. Attribution com
 | ID | Objet | Qté | Emplacement / état |
 |---|---|---:|---|
 | OBJ-100 | Copie de contrat signé et payé | 1 | Effets personnels de Mitza ; retour non inclus |
-| OBJ-122 | Jeton de bronze VEILLEUR DE SIGNAUX | 1 | Mitza ; conservé, autorise garde de S3 |
+| OBJ-122 | Jeton de bronze VEILLEUR DE SIGNAUX | 0 | Remis au capitaine Merce le 30 Lin pour la garnison ; reçu OBJ-154 |
 | OBJ-132 | Plaquette de la réserve | 1 | Mitza ; inscription citerne et dalle aux trois encoches |
 | OBJ-133 | Coffre de réserve | 1 | Laissé vide et ouvert au RDC de la Tour du Corbeau |
 | OBJ-123 | Bourse 9 po, 12 pa | 1 | Sur Mitza ; crédit unique dans le solde, ne pas ajouter à nouveau |
 | OBJ-124 | Potion de guérison scellée, non consommée | 1 | Sur Mitza ; confiée à Odile du 24 au 28 Lin, rendue pleine |
 | OBJ-125 | Étui de bronze (vide) | 0 | Vendu 1 po 5 pa à l'écrivain public de la Plume de Cuivre, Mérival, le 19 Lin |
-| OBJ-127 | Carnet de signaux (629–630) | 1 | Sur Mitza ; lu |
-| OBJ-129 | Broche de bronze au corbeau | 1 | Sur Mitza ; aucun effet testé |
+| OBJ-127 | Carnet de signaux (629–630) | 0 | Remis au lieutenant Sorel le 28 Lin pour les archives de la garnison ; reçu OBJ-150 |
+| OBJ-129 | Broche de bronze au corbeau | 0 | Remise au capitaine Merce le 30 Lin ; ajoutée au reçu OBJ-154 |
 | OBJ-140 | Armure de cuir clouté | 1 | Sur soi ; achetée 45 po à Nera le 19 Lin ; CA 12 + Dex (14), 6,5 kg |
 | OBJ-141 | Copie du contrat du Bourdon (convoi du 22 Lin) | 1 | Sac ; rempli et payé 6 po |
 | OBJ-143 | Arc court | 1 | Sur soi ; acheté 25 po à l'armurerie de la garnison le 22 Lin ; 1d6 perforants, 24/96 m, deux mains, botte Ouverture ; +4, 1d6+2 ; 1 kg |
 | OBJ-145 | Parchemin de Soins (niveau 1) | 1 | Dans le livre de prières ; écrit par Mitza au Broc Fendu le 23 Lin (8 h, 25 po, SRD « Écrire des parchemins de sort ») ; DD 13, attaque +5 |
-| OBJ-144 | Flèches | 20 | Sac, sans carquois ; achetées 1 po le 22 Lin ; 0,5 kg |
+| OBJ-144 | Flèches | 19 | Sac, sans carquois ; achetées 1 po le 22 Lin ; une laissée dans le bras de Nella le 29 Lin ; 0,5 kg |
+| OBJ-148 | Sac de couchage | 1 | Sous le paquetage ; acheté 1 po à Rosalie Fauque le 29 Lin ; 3,5 kg |
+| OBJ-149 | Grappin | 1 | Sac ; acheté 2 po à Rosalie Fauque le 29 Lin ; 2 kg |
+| OBJ-150 | Reçu de l'intendance (carnet de signaux) | 1 | Livre de prières ; signé et scellé par Sorel le 28 Lin |
+| OBJ-151 | Pot d'azurite | 1 | Sac ; acheté 4 pa à Anselme le 28 Lin ; pour la larme du masque |
+| OBJ-152 | Gomme arabique | 1 | Sac ; flacon de liant offert par Anselme |
+| OBJ-153 | Pot de poudre de nacre | 1 | Sac ; acheté 5 pa à mère Ganne, bastion, le 30 Lin ; sans effet de règle |
+| OBJ-154 | Reçu du capitaine Merce (jeton et broche) | 1 | Livre de prières ; écrit, scellé et contresigné le 30 Lin |
+| OBJ-155 | Masque rituel blanc | 1 | Boîte de carton, sous le bras ; moulé par Anselme, payé 2 pages ; sans nez ni bouche, larme pas encore peinte ; fragile, non laqué ; sans effet de règle |
+| OBJ-156 | Billet de convocation de Merce | 1 | Livre de prières ; daté du 29 Lin, remis par le commis le 30 Lin |
 
 Coffret de bois de l'armoire laissé vide sur place. Butin des deux hommes de l'écluse (LOT-037, LOT-038) : pris le 19 Lin, 4 po crédités, le reste revendu 60 po 5 pa à Nera Voutefine. Clavette OBJ-023 reprise à Dorel le 20 Lin et remise au garde Corwin à l'écluse. Bourses de Dorel (14 po 7 pa) et de Tess (2 po) créditées ; 25 po donnés à Tess (18) et Niles (7). Armes des Étais laissées au moulin. Aucun autre objet perdu, vendu ou consommé d'après les faits consignés.
 
@@ -78,3 +87,5 @@ Depuis la sauvegarde 4 : 5793 − 1 (pomme) − 53 (lit et soupe du 20) − 3 (p
 Depuis la sauvegarde 5 : 3786 − 50 (Broc Fendu, nuit du 22) − 3 (soupe du 23) − 2500 (parchemin de Soins) − 3 (cantine du 23) − 50 (Chambrée) − 3 (cantine du 24) − 2 (bac de Joss) = **11 po 7 pa 5 pc** (1175 pc).
 
 Depuis la sauvegarde 6 : 1175 − 2 (bac retour, 25 Lin) + 1000 (solde du relevé, Sorel, 28 Lin) = **21 po 7 pa 3 pc** (2173 pc).
+
+Depuis la sauvegarde 7 : 2173 + 50 (page d'essai) − 40 (azurite) − 53 (Broc Fendu, 28 Lin) − 3 (petit déjeuner) − 400 (sac de couchage, 2 rations, grappin) + 200 (lot 1 d'Anselme) − 800 (don à Darsen) − 3 (cantine du bastion) − 50 (nacre) + 700 (lots 2 à 4, moins 5 pa retenus) − 56 (soupe, lit, petit déjeuner) − 3 (dîner du 31 Lin) − 56 (lit, deux repas) = **16 po 5 pa 9 pc** (1659 pc). Le masque a été payé par la retenue d'Anselme (1 po, deux pages), sans sortie de bourse.

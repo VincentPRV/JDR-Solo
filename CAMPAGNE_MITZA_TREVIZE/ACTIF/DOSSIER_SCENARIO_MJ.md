@@ -431,3 +431,11 @@ Plat du jour à 3 pc : chou au lard et pain. Rumeurs (qui ne concernent pas Mitz
   3. L'hospice : « Cherche bras pour rentrer le bois avant l'hiver, 2 pa par jour, nourri. »
   4. La halle aux grains : « Le setier d'orge passe de 4 à 5 pa (gel à Hautes-Tresses). »
   L'annonce de la Plume de Cuivre a été retirée.
+
+## Calendrier (fixé à la sauvegarde 8, le 18/12/2026, avant tout récit qui nomme ces dates)
+Aucun calendrier n'était écrit. On fixe le minimum, cohérent avec ce qui est déjà joué :
+- Le mois de **Lin compte 31 jours**. C'est cohérent avec l'offre B du masque (« prêt le 1er du mois suivant, 4 jours » après le 28 Lin), et le masque a bien été remis le quatrième jour au soir.
+- Le mois qui suit Lin s'appelle **Faîne** (le mois de la glandée et des faînes, avant l'hiver). Les dates jouées « lendemain du 30 Lin (J+1) » et « J+2 » sont donc le **31 Lin 643** et le **1 Faîne 643**.
+- Les échéances déjà écrites « le 5 du mois prochain » ou « vers le 16 du mois suivant » désignent le 5 Faîne et le 16 Faîne.
+- Lune : pleine le 16 Lin, donc nouvelle vers le 31 Lin. Le 1 Faîne au soir, il n'y a pas de lune visible (un fil de croissant couché avec le soleil). Premier quartier vers le 8 Faîne, pleine lune vers le 15 Faîne.
+- Les autres mois de l'année ne sont pas nommés ici, sauf Germe (printemps, déjà au canon). On les nommera quand le jeu en aura besoin, toujours par écrit avant le récit.

@@ -342,3 +342,79 @@ RP-000059 : « Un piquet officiel, peint en rouge, est planté dans l'ancien tro
 Le 28 Lin, Sorel a reçu le relevé et les trois prisonniers, payé 10 po et inscrit Mitza au registre des auxiliaires de confiance de la garnison. Odile a rendu la potion intacte.
 RP-000060 : « j'inscris votre nom au registre des auxiliaires de confiance de la garnison »
 RP-000060 : « Encore plein, comme promis. »
+
+## CAN-084 — Le carnet de signaux remis aux archives
+Le 28 Lin, le lieutenant Sorel a porté au capitaine Merce la demande écrite de Mitza pour lire le rapport de 630 sur le Gué-Brun. Mitza lui a remis le carnet de signaux du Corbeau (629–630) pour les archives de la garnison, contre un reçu scellé de l'intendance.
+RP-000061 : « Vous ne demandez plus une faveur, vous rendez quelque chose. »
+
+## CAN-085 — Le verdict de Dorel Mainsèches
+Le conseil de Mérival du 27 Lin a reconnu Dorel coupable, par onze voix sur douze, de sabotage de la vanne B et d'extorsion : un an de travail forcé à la digue des Jardins de Sel, puis bannissement ; six pièces d'or rendues aux ouvriers, vingt d'indemnité aux Jardins de Sel, Niles non poursuivi. On raconte que Dorel a accusé une drow et que personne ne l'a cru.
+RP-000062 : « Il est condamné à un an de travail forcé à la digue des Jardins de Sel »
+RP-000062 : « Il paraît que Dorel a juré que c'était une drow qui l'avait assommé et ramené. »
+
+## CAN-086 — La prime de Merce
+Le capitaine Merce offre deux pièces d'or par voleur du relais ramené vivant au corps de garde du bastion, une par mort sur preuve. L'affiche de la cantine du bastion porte une note au charbon : quatre voleurs, dont une femme.
+RP-000062 : « Prime de deux pièces d'or par tête pour les voleurs du relais du km 7 »
+
+## CAN-087 — Le contrat de copie d'Anselme Dorge
+Maître Anselme Dorge, écrivain public de la Plume de Cuivre, a engagé Mitza le 28 Lin pour recopier au propre vingt et une pages de lettres elfiques d'un marchand de Chante-Quille, pour un collectionneur de la côte. Mitza a fini les vingt et une pages le 31 Lin ; le compte est soldé.
+RP-000063 : « Mes conditions : cinq pièces d'argent la page, payées par lots de cinq pages livrées. »
+
+## CAN-088 — Ysolde Cramer, masquière de Chante-Quille
+Sur le port de Chante-Quille, une femme nommée Ysolde Cramer fait des masques laqués pour la Fête des Marées, selon Anselme, dont le correspondant lui achète du papier.
+RP-000063 : « Ysolde Cramer, qui fait des masques laqués pour la Fête des Marées »
+
+## CAN-089 — Le masque commandé
+Mitza a commandé à Anselme un masque rituel blanc, sans nez ni bouche, moulé par lui en papier mâché et gesso, avec une surface lisse sur tout le côté gauche pour la larme bleue qu'elle peindra elle-même. Prix : deux pages de copie.
+RP-000063 : « je vous le moule moi-même »
+
+## CAN-090 — Le repaire de la Chaux-Rousse
+Le 29 Lin au soir, Mitza a trouvé les voleurs du relais dans la loge des carriers de la Chaux-Rousse, au pied du front de taille : trois dormeurs et une guetteuse à l'entrée.
+RP-000064 : « Trois dorment dans la loge, un veille à l'entrée : cela fait quatre. »
+
+## CAN-091 — Les voleurs du relais vaincus
+Dans la nuit du 29 Lin, Mitza a assommé la guetteuse, pris aux dormeurs leurs arbalètes et deux cimeterres, assommé les deux hommes, puis rattrapé dans le bois la femme à la tresse, blessée d'une flèche, qui s'est rendue. Personne n'est mort.
+RP-000066 : « Dernière chance. Suis-moi. »
+RP-000066 : « Darsen… Il est vivant ? Dis-moi au moins ça. »
+
+## CAN-092 — Darsen Creux et les carriers renvoyés
+Le chef de la bande, Darsen Creux, et ses compagnons Nella, Vesk et Rime sont d'anciens carriers de la Chaux-Rousse, renvoyés au printemps par un certain Rasle. Ils ont volé le tonneau et les trois pièces d'Aubin et le grain d'un paysan de Hautes-Tresses, sans tuer personne. Rime nourrit son frère Tiel, douze ans, chez une tante à Hautes-Tresses.
+RP-000068 : « Rasle nous a jetés au printemps, quand la ville a arrêté de commander de la chaux pour la digue. »
+
+## CAN-093 — Le projet de la bande
+Sous la menace, Darsen a avoué que la bande comptait arrêter au relais un chariot du Bourdon pour passer l'hiver, sans connaître la date du prochain convoi. Ce n'était qu'un projet.
+RP-000068 : « on comptait sur le tronc en travers et quatre arbalètes pour leur faire peur »
+
+## CAN-094 — Ithra'lys velan, aen sorith
+Formule elfique liturgique de Sélithre, créée à la demande du joueur ; elle signifie : La lumière de la Lune vous suit ; nulle ombre ne vous cache. Même racine Ithra que les autres formules. Sans effet magique.
+RP-000069 : « Ithra'lys velan, aen sorith. »
+
+## CAN-095 — La bande libérée
+Mitza a libéré les quatre voleurs sans rien prendre, leur laissant armes, argent, grain, poisson et pièces d'Aubin, puis a donné huit pièces d'or à Darsen pour la prime sur la tête des brigands. Darsen a promis que la bande quitterait la vallée avant l'aube.
+RP-000069 : « J'ai dit qu'on quitterait la vallée. On la quittera. Avant l'aube. »
+
+## CAN-096 — Le rapport de 630 du brigadier Ourlé
+Lu par Mitza devant Merce le 30 Lin : l'alerte du Corbeau sur le Gué-Brun venait d'un piquet de chantier des ouvriers du halage, fausse alerte ; mais la vraie borne avait été heurtée par un chariot de pierres et décalée d'environ trois pas, d'où l'acte de rectification de 630. Merce dit qu'en 630 la garde des signaux est restée dans la tour faute du jeton perdu ; il la croyait éteinte.
+RP-000070 : « C'était donc une fausse alerte. »
+RP-000070 : « Veilleur réprimandé. Pas de suite. »
+
+## CAN-097 — L'ordre de mission de 630
+Ordre du 3 Germe 630 au brigadier Tavin Ourlé : vérifier la borne du Gué-Brun signalée par le Corbeau, constater sans rien déplacer, ne pas franchir l'Orvane. Signé par Merce, alors lieutenant, pour le capitaine Aldebert Vosse, mort en 636.
+RP-000070 : « Pour le capitaine Aldebert Vosse, Merce, lieutenant. »
+
+## CAN-098 — Jeton et broche rendus à la garnison
+Le 30 Lin, Mitza a remis au capitaine Merce le jeton de commande de la garde des signaux et la broche au corbeau, contre un reçu scellé. Merce pourrait l'employer comme guide s'il fait réoccuper la tour au printemps. Il a noté, sans la croire sur parole, sa phrase sur la fin des attaques de convois ; l'affiche de prime reste en place.
+RP-000071 : « Vous, vous êtes venue me rendre trois choses que je n'aurais jamais retrouvées. »
+RP-000071 : « Si je fais réoccuper cette tour au printemps, il me faudra quelqu'un qui connaît le chemin et qui sait tenir sa langue. »
+
+## CAN-099 — L'issue de la réunion de bornage, selon la rumeur
+Selon les charretiers revenus du bastion le 31 Lin : la borne retourne sur la ligne de 630, Brumevaux passe le bac gratuitement pendant un an, le passeur sera jugé par le capitaine, et ses deux aides font dix jours de corvée de route.
+RP-000073 : « La borne retourne là où l'arpenteur de six cent trente l'avait mise »
+
+## CAN-100 — Le masque rituel
+Remis par Anselme le 1 Faîne : blanc mat, sans nez ni bouche, yeux en amande, une bande lisse sur le côté gauche pour la larme, deux rubans de lin noir. La larme n'est pas encore peinte.
+RP-000074 : « Il n'a ni nez ni bouche, rien qu'une courbe douce là où devrait être le visage »
+
+## CAN-109 — Chante-Quille selon Anselme
+Chante-Quille est à trente-deux kilomètres en aval de Mérival, par le chemin de halage : port des salines, plus de quatre mille âmes, chantiers de barques, marché tous les jours. Hubert Lassan, correspondant d'Anselme et commanditaire de la copie, y vit rue des Cordiers. Brumevaux, ville franche murée d'environ deux mille six cents habitants, est à une quarantaine de kilomètres par le bastion et le Gué des Saules.
+RP-000075 : « Mon correspondant y vit, celui des lettres, Hubert Lassan, rue des Cordiers. »

@@ -12,15 +12,15 @@
     "reference_git": "885aa2a5adf1a8274698f133bfff943432b9153e"
   },
   "etat": {
-    "date": "28 Lin 643",
-    "heure": "vers 12 h 30",
-    "lieu_id": "L-009",
+    "date": "1 Faîne 643",
+    "heure": "vers 20 h 15",
+    "lieu_id": "L-029",
     "chapitre_id": "CH-001",
     "combat_id": null,
-    "dernier_evenement": "EV-000135",
-    "dernier_rp": "RP-000060",
-    "action_en_attente": "Place du bastion de Rouillegrève, après la paie de Sorel et le retour de la potion. Hugo propose d'aller boire. Aucun engagement en cours ; réunion de bornage le 30 Lin sans Mitza. 17/17 PV, 400 PX, 2173 pc.",
-    "temps_ecoule_depuis_creation": "Du 18 Lin 07:10 au 28 Lin vers 12 h 30, environ 245 h"
+    "dernier_evenement": "EV-000158",
+    "dernier_rp": "RP-000075",
+    "action_en_attente": "Chemin de halage de l'Orvane, au-delà des Jardins de Sel, de nuit (nuit noire, pas de lune), en route vers Chante-Quille : environ 26 km restants, arrivée prévue vers 2 h sans marche forcée. Aucun engagement en cours. 17/17 PV, 500 PX, 1659 pc. Le chemin et Chante-Quille sont à préparer au dossier avant de reprendre (règle 24).",
+    "temps_ecoule_depuis_creation": "Du 18 Lin 07:10 au 1 Faîne vers 20 h 15 (Lin compte 31 jours), environ 349 h"
   },
   "pj": [
     {
@@ -38,7 +38,7 @@
         "ca": 14,
         "pv_max": 17,
         "pv_actuels": 17,
-        "xp": 400,
+        "xp": 500,
         "prochain_niveau": 900,
         "initiative": 2,
         "caracteristiques": {
@@ -75,8 +75,8 @@
           "emplacements": "2/2 niveau 1 (Clerc)",
           "epuisement": 0,
           "inspiration": "non acquise",
-          "munitions": 20,
-          "rations": 4,
+          "munitions": 19,
+          "rations": 5,
           "eau_l": 2
         },
         "sens": "Vision dans le noir 36 m",
@@ -104,9 +104,9 @@
           "Acolyte : Assistance, Thaumaturgie ; Lumières dansantes ; Bouclier de la foi 1/repos long",
           "Clerc 1 (Thaumaturge) : sorts mineurs flamme sacrée, lumière, résistance, stabilisation ; préparés soins, mot de guérison, rayon traçant, sanctuaire ; DD 13, attaque +5 ; armures intermédiaires et boucliers ; Religion et Arcanes +3 (Ordre)"
         ],
-        "etat": "17/17 PV, CA 14 (cuir clouté). 22 Lin 643 vers 16 h 30, bastion de Rouillegrève, engagée pour le relevé des bornes (départ 24 Lin 6 h)."
+        "etat": "17/17 PV, CA 14 (cuir clouté). 1 Faîne 643 vers 20 h 15, chemin de halage en aval des Jardins de Sel, en route vers Chante-Quille. Dernier repos long : nuit du 30 Lin (fin vers 1 h le 31)."
       },
-      "dernier_evenement_etat": "EV-000135"
+      "dernier_evenement_etat": "EV-000158"
     }
   ],
   "pnj": [
@@ -217,12 +217,12 @@
       "connaissances": "A lu chiffres sur trafic; rumeur non vérifiée sur Étais. Ne commandite pas vol.",
       "attitude": "Indifférent",
       "lieu_id": "L-012",
-      "interaction": "21 Lin : engage Mitza et Hugo Brac comme guides du convoi du 22 (6 po chacun).",
+      "interaction": "21 Lin : engage Mitza et Hugo Brac comme guides du convoi du 22 (6 po chacun). 30 Lin : convoi livré sans perte ; affiche le suivant.",
       "prochaine_action": {
-        "date": "après 22 Lin 643",
-        "action": "Autres convois par la route."
+        "date": "4 Faîne 643",
+        "action": "Convoi Mérival – Rouillegrève à l'aube, deux guides à 6 po."
       },
-      "dernier_evenement_etat": "EV-000094"
+      "dernier_evenement_etat": "EV-000156"
     },
     {
       "id": "NPC-007",
@@ -353,21 +353,22 @@
     },
     {
       "id": "NPC-014",
-      "source_event": null,
+      "source_event": "EV-000078",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Ossa Meunette",
       "role": "aubergiste humaine",
       "histoire": "Tenancière, perruche bruyante, manque de place",
       "motivation": "Encaisser, garder établissement calme; refuse crédit inconnu, expulse agresseur. Infos publiques gratuites si conversation banale. Voix chaleureuse et bavarde.",
       "connaissances": "Connaît prix horaires annonces; Varrik client, pas vérité fraude.",
-      "attitude": "Indifférente",
+      "attitude": "Amicale",
       "lieu_id": "L-012",
-      "interaction": "aucune",
+      "interaction": "28 Lin – 1 Faîne : sert Mitza, la laisse faire sa transe de l'après-midi du 29 sans payer.",
       "prochaine_action": {
         "date": "18 Lin 643 08:00",
         "action": "Prépare soupes, accueille caravanes."
-      }
+      },
+      "dernier_evenement_etat": "EV-000157"
     },
     {
       "id": "NPC-015",
@@ -389,21 +390,22 @@
     },
     {
       "id": "NPC-016",
-      "source_event": null,
+      "source_event": "EV-000110",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "actif",
       "nom": "Sollan Merce",
       "role": "capitaine de Rouillegrève",
-      "histoire": "Quarantenaire, famille extérieure, tient état ravitaillement",
-      "motivation": "Empêcher famine frontière; refuse réquisition sans ordre sauf urgence réelle; ne confie pas commandement à inconnue. Voix militaire; prix seulement selon mandat.",
-      "connaissances": "Rapports intendance: stocks 12 jours; incursion non confirmée. Ignore Mitza. Archives militaires (rapport de 630 du Gué-Brun) sous sa garde ; ignore la curiosité de Mitza.",
-      "attitude": "Indifférent",
+      "histoire": "40 ans, sec, méthodique, cheveux ras, yeux gris. Lieutenant en 630 sous le capitaine Aldebert Vosse (mort en 636), il a signé l'ordre de mission du Gué-Brun.",
+      "motivation": "Empêcher famine frontière; refuse réquisition sans ordre sauf urgence réelle; ne confie pas commandement à inconnue. Voix militaire; prix seulement selon mandat. Tient à ce qui appartient à la garnison ; doit décider avant l'hiver s'il fait raser ou réoccuper la tour du Corbeau.",
+      "connaissances": "Rapport de Sorel (Mitza en bien). Sait que Mitza a exploré la tour du Corbeau et rendu carnet, jeton et broche ; sait par elle que la garde des signaux fonctionne encore. A noté sa phrase sur la fin des attaques de convois, sans preuve.",
+      "attitude": "Indifférent, estime (actes vus : carnet, jeton et broche rendus)",
       "lieu_id": "L-009",
-      "interaction": "aucune",
+      "interaction": "30 Lin : laisse lire le rapport et l'ordre de mission de 630 ; reçoit jeton et broche contre reçu ; garde l'affiche de prime jusqu'à preuve.",
       "prochaine_action": {
-        "date": "19 Lin 643 06:00",
-        "action": "Envoie patrouille vers Mérival, arrivée vers 10h."
-      }
+        "date": "avant l'hiver 643",
+        "action": "Écrit à la place forte : raser ou réoccuper la tour du Corbeau ; s'il la réoccupe au printemps, pense à Mitza comme guide. Juge Joss Tarrant."
+      },
+      "dernier_evenement_etat": "EV-000153"
     },
     {
       "id": "NPC-017",
@@ -579,14 +581,14 @@
       "histoire": "Premier attelage, expérience 12 ans",
       "motivation": "Livrer, refuse combattre sauf survie",
       "connaissances": "Témoin tentative de vol 14 Lin",
-      "lieu_id": "L-009",
+      "lieu_id": "L-003",
       "attitude": "indifférent",
       "interaction": "22 Lin : premier attelage du convoi, paie les guides au bastion.",
       "prochaine_action": {
         "date": "18 Lin 643 après 16:10",
         "action": "Livraison intacte; fin du trajet."
       },
-      "dernier_evenement_etat": "EV-000096"
+      "dernier_evenement_etat": "EV-000156"
     },
     {
       "id": "NPC-027",
@@ -605,7 +607,7 @@
         "date": "18 Lin 643 après 16:10",
         "action": "Livraison intacte; fin du trajet."
       },
-      "dernier_evenement_etat": "EV-000105"
+      "dernier_evenement_etat": "EV-000156"
     },
     {
       "id": "NPC-028",
@@ -623,79 +625,84 @@
       "prochaine_action": {
         "date": "18 Lin 643 après 16:10",
         "action": "Livraison intacte; fin du trajet."
-      }
+      },
+      "dernier_evenement_etat": "EV-000150"
     },
     {
       "id": "NPC-029",
       "source_event": "EV-000020",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "actif",
+      "statut": "libre",
       "nom": "Darsen Creux",
       "role": "Bandit du relais",
-      "histoire": "Ex-contremaître",
+      "histoire": "Ancien contremaître de la carrière de la Chaux-Rousse, renvoyé au printemps 643 par maître Rasle ; massif, grisonnant, la quarantaine.",
       "motivation": "Vivres et argent; refuse tuer pour un sac si retrait possible",
-      "connaissances": "Convoi perçu selon positions; aucune identité PJ connue.",
-      "lieu_id": "L-019",
-      "attitude": "menaçante si opportunité",
-      "interaction": "Opposition non neutralisée ; convoi passé sans combat.",
+      "connaissances": "A vu Mitza (drow aux cheveux blancs, deux lames, voit dans le noir) vaincre la bande, l'interroger au nom de la Lune et la libérer ; ignore son nom.",
+      "lieu_id": "L-028",
+      "attitude": "Sidéré puis reconnaissant ; tient parole",
+      "interaction": "29–30 Lin, carrière de la Chaux-Rousse : neutralisé(e) par Mitza, fouillé(e), interrogé(e), libéré(e) sans rien perdre. A reçu 8 po de Mitza « pour la prime sur la tête des brigands ».",
       "prochaine_action": {
-        "date": "18 Lin 643 15:15 puis 16:00",
-        "action": "Abandon du guet si aucune proie, retour carrière distincte à 800 m nord; résultat hors champ à vérifier."
-      }
+        "date": "30 Lin 643 vers 4 h",
+        "action": "Quitte la vallée avec la bande par le bois vers Brumevaux, avec grain et poisson (oracle 4)."
+      },
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "NPC-030",
       "source_event": "EV-000020",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "actif",
+      "statut": "libre",
       "nom": "Nella Ore",
       "role": "Bandit du relais",
-      "histoire": "Bandit",
+      "histoire": "Ancienne carrière de la Chaux-Rousse ; trapue, courte tresse brune, lobe gauche fendu.",
       "motivation": "Capturer cheval si sûre; fuit si Darsen tombe",
-      "connaissances": "Convoi perçu selon positions; aucune identité PJ connue.",
-      "lieu_id": "L-019",
-      "attitude": "menaçante si opportunité",
-      "interaction": "Opposition non neutralisée ; convoi passé sans combat.",
+      "connaissances": "A vu Mitza (drow aux cheveux blancs, deux lames, voit dans le noir) vaincre la bande, l'interroger au nom de la Lune et la libérer ; ignore son nom.",
+      "lieu_id": "L-028",
+      "attitude": "Méfiante, humiliée, ne remercie pas",
+      "interaction": "29–30 Lin, carrière de la Chaux-Rousse : neutralisé(e) par Mitza, fouillé(e), interrogé(e), libéré(e) sans rien perdre. Flèche dans le haut du bras, 5 PV au moment de la libération.",
       "prochaine_action": {
-        "date": "18 Lin 643 15:15 puis 16:00",
-        "action": "Abandon du guet si aucune proie, retour carrière distincte à 800 m nord; résultat hors champ à vérifier."
-      }
+        "date": "30 Lin 643 vers 4 h",
+        "action": "Quitte la vallée avec la bande par le bois vers Brumevaux, avec grain et poisson (oracle 4)."
+      },
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "NPC-031",
       "source_event": "EV-000020",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "actif",
+      "statut": "libre",
       "nom": "Vesk Lorn",
       "role": "Bandit du relais",
-      "histoire": "Bandit impulsif",
+      "histoire": "Jeune carrier renvoyé, dégingandé ; « un gamin » selon Darsen.",
       "motivation": "Récupérer part, frappe si menacé, ne poursuit pas hors relais",
-      "connaissances": "Convoi perçu selon positions; aucune identité PJ connue.",
-      "lieu_id": "L-019",
-      "attitude": "menaçante si opportunité",
-      "interaction": "Opposition non neutralisée ; convoi passé sans combat.",
+      "connaissances": "A vu Mitza (drow aux cheveux blancs, deux lames, voit dans le noir) vaincre la bande, l'interroger au nom de la Lune et la libérer ; ignore son nom.",
+      "lieu_id": "L-028",
+      "attitude": "Perdu, ne comprend rien",
+      "interaction": "29–30 Lin, carrière de la Chaux-Rousse : neutralisé(e) par Mitza, fouillé(e), interrogé(e), libéré(e) sans rien perdre. Assommé puis réveillé ligoté.",
       "prochaine_action": {
-        "date": "18 Lin 643 15:15 puis 16:00",
-        "action": "Abandon du guet si aucune proie, retour carrière distincte à 800 m nord; résultat hors champ à vérifier."
-      }
+        "date": "30 Lin 643 vers 4 h",
+        "action": "Quitte la vallée avec la bande par le bois vers Brumevaux, avec grain et poisson (oracle 4)."
+      },
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "NPC-032",
       "source_event": "EV-000020",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "actif",
+      "statut": "libre",
       "nom": "Rime Toval",
       "role": "Bandit du relais",
-      "histoire": "Guetteuse",
+      "histoire": "Jeune carrière renvoyée, maigre ; nourrit son frère Tiel, 12 ans, chez une tante à Hautes-Tresses.",
       "motivation": "Nourrir frère; refuse combat désespéré",
-      "connaissances": "Convoi perçu selon positions; aucune identité PJ connue.",
-      "lieu_id": "L-019",
-      "attitude": "menaçante si opportunité",
-      "interaction": "Opposition non neutralisée ; convoi passé sans combat.",
+      "connaissances": "A vu Mitza (drow aux cheveux blancs, deux lames, voit dans le noir) vaincre la bande, l'interroger au nom de la Lune et la libérer ; ignore son nom.",
+      "lieu_id": "L-028",
+      "attitude": "Reconnaissante, en larmes",
+      "interaction": "29–30 Lin, carrière de la Chaux-Rousse : neutralisé(e) par Mitza, fouillé(e), interrogé(e), libéré(e) sans rien perdre. Assommée, ligotée et bâillonnée, puis libérée.",
       "prochaine_action": {
-        "date": "18 Lin 643 15:15 puis 16:00",
-        "action": "Abandon du guet si aucune proie, retour carrière distincte à 800 m nord; résultat hors champ à vérifier."
-      }
+        "date": "30 Lin 643 vers 4 h",
+        "action": "Quitte la vallée avec la bande par le bois vers Brumevaux, avec grain et poisson (oracle 4). Détour par Hautes-Tresses chez son frère Tiel."
+      },
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "NPC-033",
@@ -819,9 +826,10 @@
       "attitude": "non hostile envers porteur autorisé",
       "interaction": "Mitza a neutralisé opposition à son passage, pas destruction.",
       "prochaine_action": {
-        "date": "18 Lin 643 après 20:57",
-        "action": "Reprend garde, laisse accès à Mitza avec jeton; reste intact."
-      }
+        "date": "jusqu'à l'arrivée de la garnison",
+        "action": "Garde la salle S3 ; laisse passer le seul porteur du jeton OBJ-122 (désormais le capitaine Merce ou son envoyé)."
+      },
+      "dernier_evenement_etat": "EV-000153"
     },
     {
       "id": "NPC-040",
@@ -937,18 +945,19 @@
       "source_event": "EV-000052",
       "source": "Dossier MJ, compléments (Plume de Cuivre)",
       "statut": "actif",
-      "nom": "Écrivain public de la Plume de Cuivre (nom inconnu)",
-      "role": "Écrivain public, Mérival",
-      "histoire": "Vend papier, copies et cartes courantes.",
-      "motivation": "Éviter les achats invendables ; ne garantit pas l'authenticité d'objets non vérifiés.",
-      "connaissances": "Horaires des archives, cartes courantes ; ignore la provenance de l'étui.",
+      "nom": "Anselme Dorge",
+      "role": "Écrivain public de la Plume de Cuivre, Mérival",
+      "histoire": "60 ans, presbyte, mains tremblantes, méticuleux, un peu radin, bavard sur les encres. Lit l'elfique.",
+      "motivation": "Livrer la copie au collectionneur Hubert Lassan avant le 5 Faîne ; ne paie jamais d'avance.",
+      "connaissances": "Sait que Mitza calligraphie l'elfique « à l'ancienne » ; lui a moulé un masque rituel sans poser de question ; sait qu'elle part pour Chante-Quille.",
       "lieu_id": "L-003",
-      "attitude": "indifférent",
-      "interaction": "A acheté l'étui de bronze OBJ-125 à Mitza pour 1 po 5 pa, le 19 Lin vers 10 h 40.",
+      "attitude": "Amical (travail soigné, contrat tenu)",
+      "interaction": "28 Lin – 1 Faîne : contrat de copie de 21 pages exécuté et soldé ; masque rituel moulé et remis ; adieux.",
       "prochaine_action": {
-        "date": "quotidien",
-        "action": "Poursuit son commerce."
-      }
+        "date": "avant le 5 Faîne 643",
+        "action": "Envoie la copie à Hubert Lassan par la barge de Chante-Quille."
+      },
+      "dernier_evenement_etat": "EV-000158"
     },
     {
       "id": "NPC-047",
@@ -981,11 +990,12 @@
       "connaissances": "Rien de Mitza.",
       "attitude": "Indifférente",
       "lieu_id": "L-003",
-      "interaction": "21 Lin : propose deux masques, refusés.",
+      "interaction": "21 Lin : propose deux masques, refusés. 29 Lin : retient ses fils Bastien et Joran, qui voulaient monter à la carrière (oracle d100 39).",
       "prochaine_action": {
-        "date": "21 Lin 643",
-        "action": "Harnais du Bourdon."
-      }
+        "date": "2 Faîne 643",
+        "action": "Ses fils veulent monter à la carrière ; ils trouveraient la loge vide."
+      },
+      "dernier_evenement_etat": "EV-000156"
     },
     {
       "id": "NPC-049",
@@ -1035,12 +1045,12 @@
       "connaissances": "Plainte de Brumevaux (cent pas), droit du bac en jeu ; escorte de Mitza avec Brac (constat de Morvan).",
       "attitude": "Indifférent, estime professionnelle",
       "lieu_id": "L-009",
-      "interaction": "28 Lin : reçoit relevé et prisonniers ; paie 10 po ; inscrit Mitza au registre des auxiliaires de confiance.",
+      "interaction": "28 Lin : reçoit relevé et prisonniers ; paie 10 po ; inscrit Mitza au registre des auxiliaires de confiance. Porte à Merce la demande d'archives de Mitza ; reçoit le carnet de signaux contre reçu.",
       "prochaine_action": {
         "date": "30 Lin 643",
         "action": "Réunion de bornage avec Brumevaux ; juge l'affaire Tarrant."
       },
-      "dernier_evenement_etat": "EV-000135"
+      "dernier_evenement_etat": "EV-000136"
     },
     {
       "id": "NPC-052",
@@ -1075,16 +1085,16 @@
       "lieu_id": "L-009",
       "interaction": "27 Lin : arrêté par Mitza sur la berge ; avoue le vol commandé du carnet ; propose le partage du droit de bac. 28 Lin : corps de garde du bastion.",
       "prochaine_action": {
-        "date": "30 Lin 643",
-        "action": "Son offre de partage lue à la réunion de bornage ; sort décidé par Sorel."
+        "date": "après le 30 Lin 643",
+        "action": "Jugé au bastion par le capitaine Merce (issue de la réunion de bornage)."
       },
-      "dernier_evenement_etat": "EV-000135"
+      "dernier_evenement_etat": "EV-000156"
     },
     {
       "id": "NPC-054",
       "source_event": "EV-000118",
       "source": "Dossier MJ, Q-010",
-      "statut": "prisonnier",
+      "statut": "corvee",
       "nom": "Gaut",
       "role": "Aide de Joss",
       "histoire": "Voir dossier MJ Q-010. A une fille à Brumevaux ; Joss lui doit trois mois de gages.",
@@ -1094,16 +1104,16 @@
       "lieu_id": "L-009",
       "interaction": "27 Lin : assommé par Mitza pendant le vol du carnet ; 28 Lin : corps de garde.",
       "prochaine_action": {
-        "date": "30 Lin 643",
-        "action": "Sort décidé par Sorel."
+        "date": "vers le 9 Faîne 643",
+        "action": "Relâché après dix jours de corvée de route."
       },
-      "dernier_evenement_etat": "EV-000135"
+      "dernier_evenement_etat": "EV-000156"
     },
     {
       "id": "NPC-055",
       "source_event": "EV-000118",
       "source": "Dossier MJ, Q-010",
-      "statut": "prisonnier",
+      "statut": "corvee",
       "nom": "Pierrot",
       "role": "Aide de Joss",
       "histoire": "Voir dossier MJ Q-010.",
@@ -1113,10 +1123,10 @@
       "lieu_id": "L-009",
       "interaction": "27 Lin : assommé par Mitza pendant le vol du carnet ; 28 Lin : corps de garde.",
       "prochaine_action": {
-        "date": "30 Lin 643",
-        "action": "Sort décidé par Sorel."
+        "date": "vers le 9 Faîne 643",
+        "action": "Relâché après dix jours de corvée de route."
       },
-      "dernier_evenement_etat": "EV-000135"
+      "dernier_evenement_etat": "EV-000156"
     },
     {
       "id": "NPC-056",
@@ -1133,9 +1143,9 @@
       "interaction": "26–27 Lin : arrive, mesure, signe le procès-verbal avec Odile.",
       "prochaine_action": {
         "date": "30 Lin 643",
-        "action": "Présente le relevé au conseil de Brumevaux puis à la réunion de bornage."
+        "action": "Réunion de bornage tenue : compromis (borne sur la ligne de 630, passage gratuit au bac un an pour Brumevaux)."
       },
-      "dernier_evenement_etat": "EV-000133"
+      "dernier_evenement_etat": "EV-000156"
     },
     {
       "id": "NPC-057",
@@ -1148,13 +1158,13 @@
       "motivation": "Gagner sa vie ; bière correcte.",
       "connaissances": "A escorté le convoi du 22 avec Mitza.",
       "attitude": "Indifférent",
-      "lieu_id": "L-009",
-      "interaction": "24–28 Lin : relevé, garde, tient Joss sous sa lance ; baptise la mule Pervenche.",
+      "lieu_id": "L-003",
+      "interaction": "30 Lin : guide du convoi du Bourdon avec Mathurin ; retrouve Mitza sur la route et l'accompagne au bastion ; ne pose pas de question sur la carrière.",
       "prochaine_action": {
-        "date": "24 Lin 643 06:00",
-        "action": "Départ du relevé."
+        "date": "31 Lin 643",
+        "action": "Rentre à Mérival avec les chariots vides."
       },
-      "dernier_evenement_etat": "EV-000135"
+      "dernier_evenement_etat": "EV-000154"
     },
     {
       "id": "NPC-058",
@@ -1167,13 +1177,13 @@
       "motivation": "Récupérer son tonneau et 3 po.",
       "connaissances": "Volé au relais le 20 au soir par quatre, dont une femme qui voulait son cheval.",
       "attitude": "Indifférent",
-      "lieu_id": "L-003",
-      "interaction": "23 Lin : décrit la voleuse au cheval ; apprend de Mitza la direction de la carrière ; ira à la milice.",
+      "lieu_id": "L-004",
+      "interaction": "23 Lin : décrit la voleuse au cheval ; apprend de Mitza la direction de la carrière ; ira à la milice. 31 Lin : abandonne sa plainte ; part à l'aube du 1 Faîne pour Hautes-Tresses.",
       "prochaine_action": {
-        "date": "23 Lin 643",
-        "action": "Porte l'information de la carrière à la milice de Mérival."
+        "date": "1 Faîne 643",
+        "action": "Rentre chez lui à Hautes-Tresses."
       },
-      "dernier_evenement_etat": "EV-000105"
+      "dernier_evenement_etat": "EV-000157"
     },
     {
       "id": "NPC-059",
@@ -1285,6 +1295,101 @@
         "action": "Rentre à Brumevaux avec Mérac, rapport à sa garde."
       },
       "dernier_evenement_etat": "EV-000133"
+    },
+    {
+      "id": "NPC-065",
+      "source_event": "EV-000141",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "nom": "Rosalie Fauque",
+      "role": "Mercière-quincaillère, marché de Mérival",
+      "histoire": "Ronde et bavarde, parle de la pluie ; prix à la craie, ne marchande pas.",
+      "motivation": "Vendre ; ne pose pas de question quand on la paie.",
+      "connaissances": "Connaît Mitza de vue ; lui a vendu sac de couchage, rations et grappin le 29 Lin.",
+      "attitude": "Indifférente",
+      "lieu_id": "L-003",
+      "interaction": "29 Lin, 7 h : vente.",
+      "prochaine_action": {
+        "date": "quotidien",
+        "action": "Tient son échoppe dès 7 h."
+      },
+      "dernier_evenement_etat": "EV-000141"
+    },
+    {
+      "id": "NPC-066",
+      "source_event": "EV-000150",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "nom": "Mathurin",
+      "role": "Vieux guide du Bourdon",
+      "histoire": "60 ans, œil gauche voilé, arbalète.",
+      "motivation": "Gagner sa paie ; plus de convoi avant le printemps sans paie double.",
+      "connaissances": "A vu Mitza rejoindre le convoi le 30 Lin ; s'en méfie.",
+      "attitude": "Méfiant",
+      "lieu_id": "L-003",
+      "interaction": "30 Lin : guide du convoi ; braque son arbalète sur Mitza puis la baisse.",
+      "prochaine_action": {
+        "date": "30 Lin 643",
+        "action": "Rentre à Mérival."
+      },
+      "dernier_evenement_etat": "EV-000154"
+    },
+    {
+      "id": "NPC-067",
+      "source_event": "EV-000154",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "nom": "Mère Ganne",
+      "role": "Herboriste-apothicaire du bastion",
+      "histoire": "70 ans, minuscule, sourde d'une oreille ; fournit l'infirmerie de maître Aldric.",
+      "motivation": "Vendre ses simples.",
+      "connaissances": "A vendu à Mitza de la poudre de nacre pour une peinture.",
+      "attitude": "Indifférente",
+      "lieu_id": "L-009",
+      "interaction": "30 Lin : vend un pot de nacre, 5 pa.",
+      "prochaine_action": {
+        "date": "quotidien",
+        "action": "Tient son échoppe au marché des fournisseurs."
+      },
+      "dernier_evenement_etat": "EV-000154"
+    },
+    {
+      "id": "NPC-068",
+      "source_event": "EV-000158",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Hubert Lassan",
+      "role": "Collectionneur, correspondant d'Anselme à Chante-Quille",
+      "histoire": "Vit rue des Cordiers à Chante-Quille ; a confié à Anselme les lettres elfiques à copier (12 po) ; achète du papier à Ysolde Cramer.",
+      "motivation": "Recevoir la copie avant le 5 Faîne.",
+      "connaissances": "Sait par une lettre d'Anselme que la copiste a une main « ancienne et sûre » ; ignore qui elle est.",
+      "attitude": "Inconnue",
+      "lieu_id": "L-010",
+      "interaction": "aucune",
+      "prochaine_action": {
+        "date": "vers le 5 Faîne 643",
+        "action": "Reçoit la copie par la barge."
+      },
+      "dernier_evenement_etat": "EV-000158"
+    },
+    {
+      "id": "NPC-069",
+      "source_event": "EV-000139",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Ysolde Cramer",
+      "role": "Masquière du port de Chante-Quille",
+      "histoire": "Fait des masques laqués pour la Fête des Marées : théâtre, noces, deuil.",
+      "motivation": "Inconnue.",
+      "connaissances": "Rien de Mitza.",
+      "attitude": "Inconnue",
+      "lieu_id": "L-010",
+      "interaction": "aucune (citée par Anselme)",
+      "prochaine_action": {
+        "date": "quotidien",
+        "action": "Travaille au port."
+      },
+      "dernier_evenement_etat": "EV-000139"
     }
   ],
   "factions": [
@@ -1509,7 +1614,8 @@
       "source": "Journal de séance consolidé / préparation du dossier MJ",
       "statut": "visite",
       "nom": "Ancien relais du km 7",
-      "description": "Ancien péage de la route Mérival–Rouillegrève. Demi-obstacle sur accotement, fossé, ruine et bosquet; trajet géométrique dans dossier MJ."
+      "description": "Ancien péage de la route Mérival–Rouillegrève. Demi-obstacle sur accotement, fossé, ruine et bosquet; trajet géométrique dans dossier MJ.",
+      "dernier_evenement_etat": "EV-000150"
     },
     {
       "id": "L-020",
@@ -1585,6 +1691,24 @@
       "statut": "visite",
       "nom": "Gué-Brun",
       "description": "Rive nord de l'Orvane, 2 km en aval du pont de Mérival, ancien chemin de halage ; vieille borne au bout d'un pré, dalle à rainure 8 m en amont."
+    },
+    {
+      "id": "L-028",
+      "source_event": "EV-000143",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "visite",
+      "nom": "Carrière de la Chaux-Rousse et Bois des Chaufourniers",
+      "description": "Carrière de pierre à chaux de la commune de Mérival, fermée au printemps 643, à 800 m au nord du relais du km 7 (60 m de dénivelé). Front de taille de 12 m en hémicycle au nord, loge des carriers en pierre adossée au front, four à chaux froid, déblais, bouche en tranchée au sud. Bois de chênes et de noisetiers autour et au-dessus. Plan détaillé au dossier MJ.",
+      "dernier_evenement_etat": "EV-000149"
+    },
+    {
+      "id": "L-029",
+      "source_event": "EV-000158",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Chemin de halage de l'Orvane (Jardins de Sel – Chante-Quille)",
+      "description": "Chemin de halage le long de l'Orvane en aval des Jardins de Sel, environ 26 km jusqu'à Chante-Quille ; la vallée s'élargit, roselières. Détail à préparer au dossier MJ avant la suite.",
+      "dernier_evenement_etat": "EV-000158"
     }
   ],
   "connexions": [
@@ -1700,12 +1824,12 @@
     },
     {
       "id": "CONN-012",
-      "source_event": null,
+      "source_event": "EV-000158",
       "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "statut": "actif",
       "origine_id": "L-003",
       "destination_id": "L-010",
-      "conditions": "rive aval, route et barge",
+      "conditions": "Digue, écluse des Deux Mains, Jardins de Sel, puis chemin de halage (L-029) ; barge tous les trois ou quatre jours.",
       "distance": "32 km"
     },
     {
@@ -1797,6 +1921,16 @@
       "destination_id": "L-020",
       "conditions": "Ancien chemin militaire, ruisseau et crête",
       "distance": "6 km"
+    },
+    {
+      "id": "CONN-022",
+      "source_event": "EV-000143",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "origine_id": "L-019",
+      "destination_id": "L-028",
+      "conditions": "Piste des charrois (15 min, surveillée depuis la bouche) ou bois par le flanc est (environ 1,1 km hors sentier, Survie DD 10).",
+      "distance": "800 m"
     }
   ],
   "objets": [
@@ -2076,17 +2210,17 @@
       "source": "CREATION/ (consolidation de départ)",
       "statut": "porte",
       "nom": "Corde",
-      "description": "Corde intacte, détachée de la poutre et récupérée par Mitza (correction du joueur).",
+      "description": "Corde de chanvre de 15 m, coupée le 29 Lin à la carrière : un brin d'environ 13 m et un bout d'environ 2 m, gardés tous deux.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-005",
+      "lieu_id": "L-029",
       "valeur": 100,
       "poids_kg": 2.5,
       "emplacement": "Sac",
-      "dernier_evenement_etat": "EV-000036"
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-017",
@@ -2166,17 +2300,17 @@
       "source": "CREATION/ (consolidation de départ)",
       "statut": "porte",
       "nom": "Rations",
-      "description": "Une journée de nourriture par unité.",
-      "quantite": 4,
+      "description": "Une journée de nourriture par unité. 4 + 2 achetées le 29 Lin − 1 mangée le 31 Lin à midi.",
+      "quantite": 5,
       "unite": "unité",
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-020",
+      "lieu_id": "L-029",
       "valeur": 40,
       "poids_kg": 1.0,
       "emplacement": "Sac",
-      "dernier_evenement_etat": "EV-000095"
+      "dernier_evenement_etat": "EV-000155"
     },
     {
       "id": "OBJ-022",
@@ -3046,356 +3180,378 @@
     },
     {
       "id": "OBJ-101",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Bourse de 2 po",
       "description": "Monnaie individuelle",
       "quantite": 1,
       "unite": "bourse",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-029",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-029",
       "valeur": 200,
-      "poids_kg": 0.02
+      "poids_kg": 0.02,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-102",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Armure de cuir",
       "description": "Profil SRD",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-029",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-029",
       "valeur": 1000,
-      "poids_kg": 5
+      "poids_kg": 5,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-103",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Cimeterre",
       "description": "Profil SRD",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-029",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-029",
       "valeur": 2500,
-      "poids_kg": 1.5
+      "poids_kg": 1.5,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-104",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Arbalète légère",
       "description": "Profil SRD",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-029",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-029",
       "valeur": 2500,
-      "poids_kg": 2.5
+      "poids_kg": 2.5,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-105",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Carreaux",
       "description": "Munitions fixées",
       "quantite": 10,
       "unite": "carreau",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-029",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-029",
       "valeur": 5,
-      "poids_kg": null
+      "poids_kg": null,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-106",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Bourse de 2 po",
       "description": "Monnaie individuelle",
       "quantite": 1,
       "unite": "bourse",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-030",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-030",
       "valeur": 200,
-      "poids_kg": 0.02
+      "poids_kg": 0.02,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-107",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Armure de cuir",
       "description": "Profil SRD",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-030",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-030",
       "valeur": 1000,
-      "poids_kg": 5
+      "poids_kg": 5,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-108",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Cimeterre",
       "description": "Profil SRD",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-030",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-030",
       "valeur": 2500,
-      "poids_kg": 1.5
+      "poids_kg": 1.5,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-109",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "depose",
       "nom": "Arbalète légère",
-      "description": "Profil SRD",
+      "description": "Arbalète légère de Nella, échappée dans les fougères du bois au-dessus du flanc ouest le 29 Lin ; laissée là par Mitza ; récupération par la bande non établie.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-030",
-      "lieu_id": "L-019",
-      "porteur_id": "NPC-030",
+      "lieu_id": "L-028",
+      "porteur_id": null,
       "valeur": 2500,
-      "poids_kg": 2.5
+      "poids_kg": 2.5,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-110",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Carreaux",
       "description": "Munitions fixées",
       "quantite": 10,
       "unite": "carreau",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-030",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-030",
       "valeur": 5,
-      "poids_kg": null
+      "poids_kg": null,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-111",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Bourse de 2 po",
       "description": "Monnaie individuelle",
       "quantite": 1,
       "unite": "bourse",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-031",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-031",
       "valeur": 200,
-      "poids_kg": 0.02
+      "poids_kg": 0.02,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-112",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Armure de cuir",
       "description": "Profil SRD",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-031",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-031",
       "valeur": 1000,
-      "poids_kg": 5
+      "poids_kg": 5,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-113",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Cimeterre",
       "description": "Profil SRD",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-031",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-031",
       "valeur": 2500,
-      "poids_kg": 1.5
+      "poids_kg": 1.5,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-114",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Arbalète légère",
       "description": "Profil SRD",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-031",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-031",
       "valeur": 2500,
-      "poids_kg": 2.5
+      "poids_kg": 2.5,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-115",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Carreaux",
       "description": "Munitions fixées",
       "quantite": 10,
       "unite": "carreau",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-031",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-031",
       "valeur": 5,
-      "poids_kg": null
+      "poids_kg": null,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-116",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Bourse de 2 po",
       "description": "Monnaie individuelle",
       "quantite": 1,
       "unite": "bourse",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-032",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-032",
       "valeur": 200,
-      "poids_kg": 0.02
+      "poids_kg": 0.02,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-117",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Armure de cuir",
       "description": "Profil SRD",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-032",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-032",
       "valeur": 1000,
-      "poids_kg": 5
+      "poids_kg": 5,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-118",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Cimeterre",
       "description": "Profil SRD",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-032",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-032",
       "valeur": 2500,
-      "poids_kg": 1.5
+      "poids_kg": 1.5,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-119",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Arbalète légère",
       "description": "Profil SRD",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-032",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-032",
       "valeur": 2500,
-      "poids_kg": 2.5
+      "poids_kg": 2.5,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-120",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Carreaux",
       "description": "Munitions fixées",
       "quantite": 10,
       "unite": "carreau",
       "provenance": "Dossier MJ Q-007, lot fixé avant rencontre",
       "proprietaire": "NPC-032",
-      "lieu_id": "L-019",
+      "lieu_id": "L-028",
       "porteur_id": "NPC-032",
       "valeur": 5,
-      "poids_kg": null
+      "poids_kg": null,
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-121",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "detenu",
       "nom": "Sacs de grain volés",
-      "description": "Deux sacs de 25kg, abri de carrière distinct",
+      "description": "Deux sacs de 25 kg (un plein, un à moitié vide), volés au paysan de Hautes-Tresses ; trouvés dans la loge le 30 Lin, laissés à la bande.",
       "quantite": 2,
       "unite": "sac",
       "provenance": "Lot préfixé Q-007",
       "proprietaire": "Paysan non identifié de Hautes-Tresses",
-      "lieu_id": "L-019",
-      "porteur_id": null,
+      "lieu_id": "L-028",
+      "porteur_id": "NPC-029",
       "valeur": "non fixée",
       "poids_kg": 25,
-      "emplacement": "abri de la carrière distinct à 800m nord; pas au relais"
+      "emplacement": "Emporté par la bande (oracle 4)",
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "OBJ-122",
       "source_event": "EV-000028",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "porte",
+      "statut": "remis",
       "nom": "Jeton du veilleur",
-      "description": "Disque bronze au corbeau et trois clous ; inscription VEILLEUR DE SIGNAUX ; autorise passage, conservé par Mitza.",
+      "description": "Disque bronze au corbeau et trois clous ; inscription VEILLEUR DE SIGNAUX. Remis par Mitza au capitaine Merce le 30 Lin, contre reçu (OBJ-154).",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Tiroir table renversée du RDC S1",
-      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
-      "lieu_id": "L-020",
-      "porteur_id": "PJ-001",
+      "proprietaire": "Garnison de Rouillegrève",
+      "lieu_id": "L-009",
+      "porteur_id": "NPC-016",
       "valeur": 200,
-      "poids_kg": 0
+      "poids_kg": 0,
+      "dernier_evenement_etat": "EV-000153"
     },
     {
       "id": "OBJ-123",
@@ -3472,18 +3628,18 @@
       "id": "OBJ-127",
       "source_event": "EV-000035",
       "source": "Armoire S3 (LOT-107), pris par Mitza",
-      "statut": "porte",
+      "statut": "remis",
       "nom": "Carnet de signaux",
-      "description": "Notes de signaux 629–630 en commun ; alerte rive nord attribuée à une erreur de bornage, ordre de vérification. Lu et analysé par Mitza.",
+      "description": "Notes de signaux 629–630. Remis par Mitza au lieutenant Sorel le 28 Lin pour les archives de la garnison, contre reçu (OBJ-150) ; aux archives du capitaine Merce.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Préparation Q-008",
-      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
+      "proprietaire": "Garnison de Rouillegrève",
       "lieu_id": "L-009",
-      "porteur_id": "PJ-001",
+      "porteur_id": "NPC-016",
       "valeur": 400,
       "poids_kg": 0.5,
-      "dernier_evenement_etat": "EV-000114"
+      "dernier_evenement_etat": "EV-000136"
     },
     {
       "id": "OBJ-128",
@@ -3506,18 +3662,18 @@
       "id": "OBJ-129",
       "source_event": "EV-000035",
       "source": "Armoire S3 (LOT-107), pris par Mitza",
-      "statut": "porte",
+      "statut": "remis",
       "nom": "Broche bronze au corbeau",
-      "description": "Broche de bronze au corbeau, même emblème que le jeton ; usage ornemental apparent, aucun effet testé.",
+      "description": "Broche de bronze au corbeau, insigne du chef de poste selon Merce. Remise au capitaine Merce le 30 Lin, ajoutée au reçu OBJ-154.",
       "quantite": 1,
       "unite": "unité",
       "provenance": "Préparation Q-008",
-      "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
-      "lieu_id": "L-020",
-      "porteur_id": "PJ-001",
+      "proprietaire": "Garnison de Rouillegrève",
+      "lieu_id": "L-009",
+      "porteur_id": "NPC-016",
       "valeur": 800,
       "poids_kg": 0.2,
-      "dernier_evenement_etat": "EV-000035"
+      "dernier_evenement_etat": "EV-000153"
     },
     {
       "id": "OBJ-131",
@@ -3646,16 +3802,17 @@
       "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
       "statut": "porte",
       "nom": "Flèches",
-      "description": "Empennées de gris ; sans carquois.",
-      "quantite": 20,
+      "description": "Empennées de gris ; sans carquois. Une flèche laissée dans le bras de Nella le 29 Lin.",
+      "quantite": 19,
       "unite": "flèche",
       "provenance": "Armurerie de la garnison, 1 po",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-009",
+      "lieu_id": "L-029",
       "valeur": 100,
       "poids_kg": 0.5,
-      "emplacement": "Sac"
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000146"
     },
     {
       "id": "OBJ-145",
@@ -3705,6 +3862,204 @@
       "lieu_id": "L-009",
       "valeur": 2600,
       "poids_kg": 2.75
+    },
+    {
+      "id": "OBJ-148",
+      "source_event": "EV-000141",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Sac de couchage",
+      "description": "Roulé et ficelé sous le paquetage.",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Rosalie Fauque, Mérival, 1 po",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-029",
+      "valeur": 100,
+      "poids_kg": 3.5,
+      "emplacement": "Sous le paquetage",
+      "dernier_evenement_etat": "EV-000141"
+    },
+    {
+      "id": "OBJ-149",
+      "source_event": "EV-000141",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Grappin",
+      "description": "Grappin de fer ; sert avec la corde OBJ-016.",
+      "quantite": 1,
+      "unite": "unité",
+      "provenance": "Rosalie Fauque, Mérival, 2 po",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-029",
+      "valeur": 200,
+      "poids_kg": 2,
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000141"
+    },
+    {
+      "id": "OBJ-150",
+      "source_event": "EV-000136",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Reçu de l'intendance",
+      "description": "Reçu signé et scellé par le lieutenant Sorel : carnet de signaux du Corbeau (629–630) remis pour les archives.",
+      "quantite": 1,
+      "unite": "feuille",
+      "provenance": "Lieutenant Sorel, 28 Lin",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-029",
+      "valeur": 0,
+      "poids_kg": 0,
+      "emplacement": "Livre de prières",
+      "dernier_evenement_etat": "EV-000136"
+    },
+    {
+      "id": "OBJ-151",
+      "source_event": "EV-000139",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Pot d'azurite",
+      "description": "Petit pot de grès bouché de cire, pigment bleu profond pour enluminure.",
+      "quantite": 1,
+      "unite": "pot",
+      "provenance": "Anselme Dorge, 4 pa",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-029",
+      "valeur": 40,
+      "poids_kg": 0.1,
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000139"
+    },
+    {
+      "id": "OBJ-152",
+      "source_event": "EV-000139",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Gomme arabique",
+      "description": "Flacon de liant pour les pigments, offert par Anselme.",
+      "quantite": 1,
+      "unite": "flacon",
+      "provenance": "Anselme Dorge, offert",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-029",
+      "valeur": 0,
+      "poids_kg": 0.1,
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000139"
+    },
+    {
+      "id": "OBJ-153",
+      "source_event": "EV-000154",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Pot de poudre de nacre",
+      "description": "Coquilles de moules de rivière broyées ; fait briller un pigment, sans effet de règle.",
+      "quantite": 1,
+      "unite": "pot",
+      "provenance": "Mère Ganne, bastion, 5 pa",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-029",
+      "valeur": 50,
+      "poids_kg": 0.1,
+      "emplacement": "Sac",
+      "dernier_evenement_etat": "EV-000154"
+    },
+    {
+      "id": "OBJ-154",
+      "source_event": "EV-000153",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Reçu du capitaine Merce",
+      "description": "Reçu écrit et scellé : jeton de commande de la garde des signaux et broche de bronze au corbeau remis pour la garnison, contresigné.",
+      "quantite": 1,
+      "unite": "feuille",
+      "provenance": "Capitaine Merce, 30 Lin",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-029",
+      "valeur": 0,
+      "poids_kg": 0,
+      "emplacement": "Livre de prières",
+      "dernier_evenement_etat": "EV-000153"
+    },
+    {
+      "id": "OBJ-155",
+      "source_event": "EV-000157",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Masque rituel blanc",
+      "description": "Papier mâché et gesso, blanc mat, sans nez ni bouche, yeux en amande, bande lisse sur le côté gauche pour la larme (non peinte), deux rubans de lin noir. Fragile, non laqué. Sans effet de règle.",
+      "quantite": 1,
+      "unite": "masque",
+      "provenance": "Moulé par Anselme Dorge, payé 1 po (2 pages)",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-029",
+      "valeur": 100,
+      "poids_kg": 0.3,
+      "emplacement": "Boîte de carton, sous le bras",
+      "dernier_evenement_etat": "EV-000157"
+    },
+    {
+      "id": "OBJ-156",
+      "source_event": "EV-000151",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Billet de convocation de Merce",
+      "description": "Convocation du 29 Lin à la tour du commandement ; au dos : monter aux heures de service.",
+      "quantite": 1,
+      "unite": "feuille",
+      "provenance": "Commis de l'intendance, 30 Lin",
+      "proprietaire": "PJ-001",
+      "porteur_id": "PJ-001",
+      "lieu_id": "L-029",
+      "valeur": 0,
+      "poids_kg": 0,
+      "emplacement": "Livre de prières",
+      "dernier_evenement_etat": "EV-000151"
+    },
+    {
+      "id": "OBJ-157",
+      "source_event": "EV-000147",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "detenu",
+      "nom": "Tonneau de poisson salé d'Aubin",
+      "description": "Environ un tiers restant ; volé à Aubin Fol le 20 Lin ; laissé à la bande.",
+      "quantite": 1,
+      "unite": "tonneau",
+      "provenance": "Aubin Fol (volé)",
+      "proprietaire": "NPC-058",
+      "porteur_id": "NPC-029",
+      "lieu_id": "L-028",
+      "valeur": 0,
+      "poids_kg": null,
+      "emplacement": "Emporté par la bande",
+      "dernier_evenement_etat": "EV-000147"
+    },
+    {
+      "id": "OBJ-158",
+      "source_event": "EV-000147",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "detenu",
+      "nom": "Boîte de fer-blanc et 3 po d'Aubin",
+      "description": "Trois pièces d'or dans un chiffon ; volées à Aubin Fol le 20 Lin ; laissées à la bande.",
+      "quantite": 1,
+      "unite": "boîte",
+      "provenance": "Aubin Fol (volé)",
+      "proprietaire": "NPC-058",
+      "porteur_id": "NPC-029",
+      "lieu_id": "L-028",
+      "valeur": 300,
+      "poids_kg": 0.1,
+      "emplacement": "Emporté par la bande",
+      "dernier_evenement_etat": "EV-000147"
     }
   ],
   "lots": [
@@ -4012,12 +4367,12 @@
     },
     {
       "id": "LOT-101",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "laisse",
       "nom": "Équipement de Darsen Creux",
       "provenance": "Dossier MJ Q-007",
-      "acces": "Sur porteur ; aucune saisie",
+      "acces": "Fouillé par Mitza le 30 Lin, rien pris ; laissé à la bande, emporté vers Brumevaux",
       "proprietaire": "NPC-029",
       "objet_ids": [
         "OBJ-101",
@@ -4025,16 +4380,17 @@
         "OBJ-103",
         "OBJ-104",
         "OBJ-105"
-      ]
+      ],
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "LOT-102",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "laisse",
       "nom": "Équipement de Nella Ore",
       "provenance": "Dossier MJ Q-007",
-      "acces": "Sur porteur ; aucune saisie",
+      "acces": "Fouillé par Mitza le 30 Lin, rien pris ; laissé à la bande, emporté vers Brumevaux",
       "proprietaire": "NPC-030",
       "objet_ids": [
         "OBJ-106",
@@ -4042,16 +4398,17 @@
         "OBJ-108",
         "OBJ-109",
         "OBJ-110"
-      ]
+      ],
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "LOT-103",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "laisse",
       "nom": "Équipement de Vesk Lorn",
       "provenance": "Dossier MJ Q-007",
-      "acces": "Sur porteur ; aucune saisie",
+      "acces": "Fouillé par Mitza le 30 Lin, rien pris ; laissé à la bande, emporté vers Brumevaux",
       "proprietaire": "NPC-031",
       "objet_ids": [
         "OBJ-111",
@@ -4059,16 +4416,17 @@
         "OBJ-113",
         "OBJ-114",
         "OBJ-115"
-      ]
+      ],
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "LOT-104",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "laisse",
       "nom": "Équipement de Rime Toval",
       "provenance": "Dossier MJ Q-007",
-      "acces": "Sur porteur ; aucune saisie",
+      "acces": "Fouillé par Mitza le 30 Lin, rien pris ; laissé à la bande, emporté vers Brumevaux",
       "proprietaire": "NPC-032",
       "objet_ids": [
         "OBJ-116",
@@ -4076,20 +4434,22 @@
         "OBJ-118",
         "OBJ-119",
         "OBJ-120"
-      ]
+      ],
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "LOT-105",
-      "source_event": null,
+      "source_event": "EV-000147",
       "source": "Dossier scénario MJ, préparation antérieure",
-      "statut": "prepare",
+      "statut": "laisse",
       "nom": "Ravitaillement volé",
       "provenance": "Préparation Q-007",
-      "acces": "Abri carrière distinct, pas découvert",
+      "acces": "Fouillé par Mitza le 30 Lin, rien pris ; laissé à la bande, emporté vers Brumevaux",
       "proprietaire": "Paysan non identifié de Hautes-Tresses",
       "objet_ids": [
         "OBJ-121"
-      ]
+      ],
+      "dernier_evenement_etat": "EV-000149"
     },
     {
       "id": "LOT-106",
@@ -4183,15 +4543,15 @@
       "source": "CREATION/ (consolidation de départ)",
       "statut": "actif",
       "nom": "Bourse Mitza, cuivre équivalent",
-      "solde_pc": 2173,
+      "solde_pc": 1659,
       "proprietaire": "PJ-001",
       "detail": {
-        "po": 21,
-        "pa": 7,
-        "pc": 3
+        "po": 16,
+        "pa": 5,
+        "pc": 9
       },
-      "calcul": "1175 − 2 (bac retour 25 Lin) + 1000 (solde du relevé, Sorel) = 2173 pc",
-      "dernier_evenement_etat": "EV-000135"
+      "calcul": "2173 + 50 (essai) − 40 (azurite) − 53 (Broc Fendu, 28 Lin) − 3 − 400 (sac de couchage, 2 rations, grappin) + 200 (lot 1) − 800 (don à Darsen) − 3 (cantine) − 50 (nacre) + 700 (lots 2 à 4, 5 pa retenus) − 56 (soupe, lit, petit déjeuner) − 3 (dîner du 31 Lin) − 56 (lit, deux repas) = 1659 pc",
+      "dernier_evenement_etat": "EV-000157"
     }
   ],
   "canon": [
@@ -5184,6 +5544,204 @@
       "description": "10 po ; registre des auxiliaires de confiance ; potion rendue.",
       "visibilite": "public",
       "rp_id": "RP-000060"
+    },
+    {
+      "id": "CAN-084",
+      "source_event": "EV-000136",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le carnet de signaux remis aux archives",
+      "type": "objet",
+      "description": "Carnet de signaux remis à Sorel pour les archives contre reçu ; demande de lecture du rapport de 630 portée à Merce.",
+      "visibilite": "public",
+      "rp_id": "RP-000061"
+    },
+    {
+      "id": "CAN-085",
+      "source_event": "EV-000138",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le verdict de Dorel Mainsèches",
+      "type": "revelation",
+      "description": "Coupable, un an de travail forcé à la digue des Jardins de Sel puis bannissement ; accusation d'une drow non crue.",
+      "visibilite": "public",
+      "rp_id": "RP-000062"
+    },
+    {
+      "id": "CAN-086",
+      "source_event": "EV-000138",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "La prime de Merce",
+      "type": "condition",
+      "description": "2 po par voleur du relais vivant, 1 po par mort ; note au charbon : quatre dont une femme.",
+      "visibilite": "public",
+      "rp_id": "RP-000062"
+    },
+    {
+      "id": "CAN-087",
+      "source_event": "EV-000139",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le contrat de copie d'Anselme Dorge",
+      "type": "promesse",
+      "description": "21 pages elfiques à 5 pa la page par lots de cinq ; fini et soldé le 31 Lin.",
+      "visibilite": "public",
+      "rp_id": "RP-000063"
+    },
+    {
+      "id": "CAN-088",
+      "source_event": "EV-000139",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Ysolde Cramer, masquière de Chante-Quille",
+      "type": "revelation",
+      "description": "Masques laqués pour la Fête des Marées, sur le port.",
+      "visibilite": "public",
+      "rp_id": "RP-000063"
+    },
+    {
+      "id": "CAN-089",
+      "source_event": "EV-000139",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le masque commandé",
+      "type": "promesse",
+      "description": "Masque blanc moulé par Anselme, sans nez ni bouche, surface lisse côté gauche pour la larme ; 2 pages.",
+      "visibilite": "public",
+      "rp_id": "RP-000063"
+    },
+    {
+      "id": "CAN-090",
+      "source_event": "EV-000143",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le repaire de la Chaux-Rousse",
+      "type": "revelation",
+      "description": "Loge des carriers : trois dormeurs et une guetteuse.",
+      "visibilite": "public",
+      "rp_id": "RP-000064"
+    },
+    {
+      "id": "CAN-091",
+      "source_event": "EV-000146",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Les voleurs du relais vaincus",
+      "type": "condition",
+      "description": "Quatre neutralisés, aucun mort.",
+      "visibilite": "public",
+      "rp_id": "RP-000066"
+    },
+    {
+      "id": "CAN-092",
+      "source_event": "EV-000148",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Darsen Creux et les carriers renvoyés",
+      "type": "revelation",
+      "description": "Carriers renvoyés au printemps par Rasle ; vol d'Aubin et du grain ; personne de tué.",
+      "visibilite": "public",
+      "rp_id": "RP-000068"
+    },
+    {
+      "id": "CAN-093",
+      "source_event": "EV-000148",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le projet de la bande",
+      "type": "revelation",
+      "description": "Arrêter un chariot du Bourdon au relais, sans date connue ; projet abandonné.",
+      "visibilite": "public",
+      "rp_id": "RP-000068"
+    },
+    {
+      "id": "CAN-094",
+      "source_event": "EV-000149",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Ithra'lys velan, aen sorith",
+      "type": "legende",
+      "description": "Formule récurrente : La lumière de la Lune vous suit ; nulle ombre ne vous cache.",
+      "visibilite": "public",
+      "rp_id": "RP-000069"
+    },
+    {
+      "id": "CAN-095",
+      "source_event": "EV-000149",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "La bande libérée",
+      "type": "promesse",
+      "description": "Libérée sans rien perdre, 8 po données à Darsen ; promesse de quitter la vallée.",
+      "visibilite": "public",
+      "rp_id": "RP-000069"
+    },
+    {
+      "id": "CAN-096",
+      "source_event": "EV-000152",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le rapport de 630 du brigadier Ourlé",
+      "type": "revelation",
+      "description": "Fausse alerte sur un piquet ; vraie borne décalée de trois pas par un chariot ; garde des signaux laissée faute du jeton.",
+      "visibilite": "public",
+      "rp_id": "RP-000070"
+    },
+    {
+      "id": "CAN-097",
+      "source_event": "EV-000152",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "L'ordre de mission de 630",
+      "type": "revelation",
+      "description": "3 Germe 630, signé Merce pour le capitaine Vosse (mort en 636).",
+      "visibilite": "public",
+      "rp_id": "RP-000070"
+    },
+    {
+      "id": "CAN-098",
+      "source_event": "EV-000153",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Jeton et broche rendus à la garnison",
+      "type": "objet",
+      "description": "Remis à Merce contre reçu ; emploi possible au printemps ; affiche maintenue.",
+      "visibilite": "public",
+      "rp_id": "RP-000071"
+    },
+    {
+      "id": "CAN-099",
+      "source_event": "EV-000156",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "L'issue de la réunion de bornage, selon la rumeur",
+      "type": "revelation",
+      "description": "Borne sur la ligne de 630, bac gratuit un an pour Brumevaux, Joss jugé par Merce, aides à la corvée.",
+      "visibilite": "public",
+      "rp_id": "RP-000073"
+    },
+    {
+      "id": "CAN-100",
+      "source_event": "EV-000157",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le masque rituel",
+      "type": "objet",
+      "description": "Remis le 1 Faîne, larme non peinte.",
+      "visibilite": "public",
+      "rp_id": "RP-000074"
+    },
+    {
+      "id": "CAN-109",
+      "source_event": "EV-000158",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Chante-Quille selon Anselme",
+      "type": "revelation",
+      "description": "Port des salines à 32 km en aval ; Hubert Lassan rue des Cordiers ; Brumevaux à une quarantaine de km.",
+      "visibilite": "public",
+      "rp_id": "RP-000075"
     }
   ],
   "quetes": [
@@ -5313,10 +5871,10 @@
       "id": "Q-008",
       "source_event": "EV-000025",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "ouverte",
+      "statut": "terminee",
       "titre": "Tour du Corbeau (exploration indépendante)",
       "objectif": "Explorer librement la tour; aucun mandat Ysarn.",
-      "prochaine_etape": "Gué-Brun vu (dalle à rainure, repère de chantier probable) ; registre de 630 et récit de Basile confirment l'envoi de cavaliers. Piste libre : rapport aux archives militaires du capitaine Merce.",
+      "prochaine_etape": "Rapport et ordre de mission de 630 lus chez Merce (fausse alerte et petit déplacement réel, rien de caché) ; carnet, jeton et broche rendus à la garnison contre reçus. Merce décidera de raser ou réoccuper la tour ; emploi possible de Mitza au printemps, sans engagement.",
       "canon_ids": [
         "CAN-027",
         "CAN-028",
@@ -5330,14 +5888,18 @@
         "CAN-036",
         "CAN-067",
         "CAN-069",
-        "CAN-070"
+        "CAN-070",
+        "CAN-084",
+        "CAN-096",
+        "CAN-097",
+        "CAN-098"
       ],
       "dependance_ids": [
         "DEP-004",
         "DEP-005"
       ],
       "visible": true,
-      "dernier_evenement_etat": "EV-000111"
+      "dernier_evenement_etat": "EV-000153"
     },
     {
       "id": "Q-009",
@@ -5376,13 +5938,52 @@
         "CAN-080",
         "CAN-081",
         "CAN-082",
-        "CAN-083"
+        "CAN-083",
+        "CAN-099"
       ],
       "dependance_ids": [
         "DEP-006"
       ],
       "visible": true,
-      "dernier_evenement_etat": "EV-000135"
+      "dernier_evenement_etat": "EV-000156"
+    },
+    {
+      "id": "Q-011",
+      "source_event": "EV-000136",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "terminee",
+      "titre": "Les voleurs du relais",
+      "objectif": "Prime de Merce sur la bande du relais du km 7 (initiative libre de Mitza).",
+      "prochaine_etape": "Bande neutralisée sans mort, puis libérée par Mitza sans prime ; partie vers Brumevaux. Affiche maintenue par Merce jusqu'à preuve ou un mois sans vol.",
+      "canon_ids": [
+        "CAN-086",
+        "CAN-090",
+        "CAN-091",
+        "CAN-092",
+        "CAN-093",
+        "CAN-094",
+        "CAN-095"
+      ],
+      "dependance_ids": [],
+      "visible": true,
+      "dernier_evenement_etat": "EV-000153"
+    },
+    {
+      "id": "Q-012",
+      "source_event": "EV-000139",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "terminee",
+      "titre": "Les lettres d'Anselme",
+      "objectif": "Copier au propre 21 pages elfiques pour la Plume de Cuivre ; obtenir le masque rituel.",
+      "prochaine_etape": "21 pages copiées, compte soldé, masque remis. Anselme envoie la copie à Hubert Lassan. Anselme a demandé à Mitza de saluer Lassan de sa part si elle va à Chante-Quille (aucun engagement de sa part).",
+      "canon_ids": [
+        "CAN-087",
+        "CAN-089",
+        "CAN-100"
+      ],
+      "dependance_ids": [],
+      "visible": true,
+      "dernier_evenement_etat": "EV-000157"
     }
   ],
   "dependances": [
@@ -5473,7 +6074,7 @@
         "CAN-031",
         "CAN-033"
       ],
-      "prochaine_etape": "Possession PJ du jeton, accès confirmé, franchissement reste choix PJ; gardien intact."
+      "prochaine_etape": "Jeton OBJ-122 remis au capitaine Merce le 30 Lin (EV-000153) : la garnison le détient et peut désormais passer la garde ou la désactiver. Mitza n'a plus le jeton et la garde ne la laisserait plus passer."
     },
     {
       "id": "DEP-005",
@@ -6082,7 +6683,7 @@
       "id": "ECH-050",
       "source_event": "EV-000105",
       "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
-      "statut": "prepare",
+      "statut": "accomplie",
       "titre": "Aubin porte à la milice de Mérival la direction de la carrière de la Chaux-Rousse.",
       "responsable": "NPC-058",
       "date_prevue": "23 Lin 643"
@@ -6109,10 +6710,64 @@
       "id": "ECH-053",
       "source_event": "EV-000135",
       "source": "Sauvegarde 7, journal de séance (SEANCE.md) consolidé",
-      "statut": "prepare",
-      "titre": "Réunion de bornage bastion – Brumevaux : relevé signé, offre de partage de Tarrant ; sort de la borne et du droit de bac.",
+      "statut": "accomplie",
+      "titre": "Réunion de bornage bastion – Brumevaux : relevé signé, offre de partage de Tarrant ; sort de la borne et du droit de bac. Issue : borne remise sur la ligne de 630 ; passage gratuit au bac un an pour Brumevaux ; Joss jugé par Merce ; Gaut et Pierrot à dix jours de corvée.",
       "responsable": "NPC-051",
       "date_prevue": "30 Lin 643"
+    },
+    {
+      "id": "ECH-054",
+      "source_event": "EV-000156",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "prepare",
+      "titre": "Les cousins Corroy (Bastien et Joran) montent à la carrière de la Chaux-Rousse ; ils trouvent la loge vide.",
+      "responsable": "NPC-048",
+      "date_prevue": "2 Faîne 643"
+    },
+    {
+      "id": "ECH-055",
+      "source_event": "EV-000156",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "prepare",
+      "titre": "Gaut et Pierrot relâchés après dix jours de corvée de route.",
+      "responsable": "NPC-016",
+      "date_prevue": "vers le 9 Faîne 643"
+    },
+    {
+      "id": "ECH-056",
+      "source_event": "EV-000153",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "prepare",
+      "titre": "Merce écrit à la place forte : raser ou réoccuper la tour du Corbeau.",
+      "responsable": "NPC-016",
+      "date_prevue": "avant l'hiver 643"
+    },
+    {
+      "id": "ECH-057",
+      "source_event": "EV-000153",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "prepare",
+      "titre": "L'affiche de prime de Merce est retirée s'il n'y a eu aucun vol sur la route depuis un mois (dernier vol connu : 20 Lin), ou plus tôt sur preuve.",
+      "responsable": "NPC-016",
+      "date_prevue": "vers le 20 Faîne 643"
+    },
+    {
+      "id": "ECH-058",
+      "source_event": "EV-000156",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "prepare",
+      "titre": "Convoi du Bourdon Mérival – Rouillegrève, deux guides à 6 po.",
+      "responsable": "NPC-006",
+      "date_prevue": "4 Faîne 643 à l'aube"
+    },
+    {
+      "id": "ECH-059",
+      "source_event": "EV-000157",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "prepare",
+      "titre": "Anselme envoie la copie des lettres à Hubert Lassan, à Chante-Quille, par la barge.",
+      "responsable": "NPC-046",
+      "date_prevue": "avant le 5 Faîne 643"
     }
   ],
   "profils": [
@@ -7469,13 +8124,13 @@
       "id": "PROF-029",
       "source_event": "EV-000020",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "actif",
+      "statut": "vaincu",
       "acteur_id": "NPC-029",
       "source_bloc": "SRD Bandit p275",
       "fiche": {
         "ca": 12,
         "pv_max": 11,
-        "pv_actuels": 11,
+        "pv_actuels": 1,
         "caracteristiques": {
           "FOR": 11,
           "DEX": 12,
@@ -7512,19 +8167,20 @@
         "vitesse": "9m",
         "sens": "PP10, commun/argot",
         "xp": 25
-      }
+      },
+      "dernier_evenement_etat": "EV-000146"
     },
     {
       "id": "PROF-030",
       "source_event": "EV-000020",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "actif",
+      "statut": "vaincu",
       "acteur_id": "NPC-030",
       "source_bloc": "SRD Bandit p275",
       "fiche": {
         "ca": 12,
         "pv_max": 11,
-        "pv_actuels": 11,
+        "pv_actuels": 5,
         "caracteristiques": {
           "FOR": 11,
           "DEX": 12,
@@ -7561,19 +8217,20 @@
         "vitesse": "9m",
         "sens": "PP10, commun/argot",
         "xp": 25
-      }
+      },
+      "dernier_evenement_etat": "EV-000146"
     },
     {
       "id": "PROF-031",
       "source_event": "EV-000020",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "actif",
+      "statut": "vaincu",
       "acteur_id": "NPC-031",
       "source_bloc": "SRD Bandit p275",
       "fiche": {
         "ca": 12,
         "pv_max": 11,
-        "pv_actuels": 11,
+        "pv_actuels": 1,
         "caracteristiques": {
           "FOR": 11,
           "DEX": 12,
@@ -7610,19 +8267,20 @@
         "vitesse": "9m",
         "sens": "PP10, commun/argot",
         "xp": 25
-      }
+      },
+      "dernier_evenement_etat": "EV-000146"
     },
     {
       "id": "PROF-032",
       "source_event": "EV-000020",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "actif",
+      "statut": "vaincu",
       "acteur_id": "NPC-032",
       "source_bloc": "SRD Bandit p275",
       "fiche": {
         "ca": 12,
         "pv_max": 11,
-        "pv_actuels": 11,
+        "pv_actuels": 1,
         "caracteristiques": {
           "FOR": 11,
           "DEX": 12,
@@ -7659,7 +8317,8 @@
         "vitesse": "9m",
         "sens": "PP10, commun/argot",
         "xp": 25
-      }
+      },
+      "dernier_evenement_etat": "EV-000146"
     },
     {
       "id": "PROF-026",
@@ -8533,6 +9192,37 @@
       "xp": 50,
       "xp_attribues": 50,
       "resultat": "Embuscade ; Gaut et Pierrot assommés ; 50 PX."
+    },
+    {
+      "id": "REN-015",
+      "source_event": "EV-000146",
+      "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
+      "statut": "resolue",
+      "objectif": "Neutraliser les voleurs du relais dans leur repaire (initiative de Mitza ; prime de Merce affichée)",
+      "terrain": "Carrière de la Chaux-Rousse (L-028), nuit, obscurité totale, bruine ; loge, fond, sente ouest et taillis",
+      "participant_ids": [
+        "PJ-001",
+        "NPC-029",
+        "NPC-030",
+        "NPC-031",
+        "NPC-032"
+      ],
+      "profil_ids": [
+        "PROF-029",
+        "PROF-030",
+        "PROF-031",
+        "PROF-032"
+      ],
+      "lot_ids": [
+        "LOT-101",
+        "LOT-102",
+        "LOT-103",
+        "LOT-104",
+        "LOT-105"
+      ],
+      "xp": 100,
+      "xp_attribues": 100,
+      "resultat": "Rime, Vesk et Darsen assommés, Nella rendue ; aucun mort ; 100 PX ; bande libérée sans prime."
     }
   ],
   "chapitres": [

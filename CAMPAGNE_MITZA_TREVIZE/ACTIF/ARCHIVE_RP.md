@@ -548,3 +548,200 @@ Un piquet officiel, peint en rouge, est planté dans l'ancien trou.
 — Encore plein, comme promis.
 
 — Vous avez de bons yeux, Mitza. Et vous ne parlez pas pour rien dire. Si un jour vous voulez apprendre à tenir une chaîne pour de vrai, vous savez où je loge.
+
+## RP-000061 — Le carnet rendu
+
+— C'est franc, dit-il simplement. Il appréciera.
+
+— Reçu. « Remis par l'auxiliaire Mitza au lieutenant Sorel, pour les archives de la garnison, un carnet de signaux du poste du Corbeau, années 629–630, en bon état. » Gardez-le. Dans cette maison, ce qui n'est pas écrit n'a pas existé.
+
+— Je le lui donne ce soir, avec votre demande. Ça change le ton de la lettre. Vous ne demandez plus une faveur, vous rendez quelque chose.
+
+## RP-000062 — Le verdict de Dorel
+
+« Séance du conseil de Mérival du 27 Lin 643.
+Dorel Mainsèches, ancien contremaître, est reconnu coupable, par onze voix sur douze, de sabotage d'un ouvrage commun (vanne B de l'écluse des Deux Mains) et d'extorsion par demande de rançon.
+Il est condamné à un an de travail forcé à la digue des Jardins de Sel, sous la garde de la milice, puis au bannissement de la ville et de ses faubourgs.
+Ses biens saisis (outillage) sont vendus ; six pièces d'or sont restituées aux ouvriers dont il avait retenu les gages.
+Le conseil accorde vingt pièces d'or d'indemnité aux habitants des Jardins de Sel, sur le fonds communal.
+Le témoin Niles n'est pas poursuivi. »
+
+— Mon cousin était au fond de la salle. Il paraît que Dorel a juré que c'était une drow qui l'avait assommé et ramené. Une drow ! Personne l'a cru. Même Sercan a levé les yeux au ciel.
+
+« Prime de deux pièces d'or par tête pour les voleurs du relais du km 7, ramenés vivants au corps de garde du bastion. Une pièce d'or par tête pour un mort, sur preuve. »
+
+## RP-000063 — Anselme Dorge et le masque
+
+— Anselme Dorge, pour vous servir. Vous venez pour l'annonce, j'espère, et pas pour me revendre un autre étui ?
+
+— Vingt et une pages. La correspondance d'un marchand elfe de Chante-Quille, mort il y a quarante ans. Un collectionneur de la côte me les a confiées pour une copie au propre, et il me paie douze pièces d'or à la livraison, avant le cinq du mois prochain.
+
+— Mes conditions : cinq pièces d'argent la page, payées par lots de cinq pages livrées.
+
+— Hm. Vous faites des boucles à l'ancienne, sur les finales. Le collectionneur va adorer.
+
+— Je ne fais pas de masques, moi. Mais je connais quelqu'un qui en fait. À Chante-Quille, il y a une femme sur le port, Ysolde Cramer, qui fait des masques laqués pour la Fête des Marées. Des masques de théâtre, de noces, de deuil. Mon correspondant lui achète du papier.
+
+— La seconde : je vous le moule moi-même. Du papier, de la colle et du gesso, ça, je sais faire, mes mains tremblent pour une plume, pas pour un moule.
+
+— Comme ça ? Je vous ménagerai la surface bien lisse sur toute la hauteur, côté gauche, pour que la couleur file sans accroc.
+
+## RP-000064 — Au-dessus de la Chaux-Rousse
+
+Le taillis s'ouvre brusquement. À tes pieds, le sol s'arrête net : le front de taille plonge à pic dans la carrière, douze mètres de pierre claire striée de rouille et luisante de pluie.
+
+C'est de là-bas, de l'entrée de la carrière où la piste arrive, que monte une toux étouffée. Puis tu entends le froissement d'un tissu mouillé. Quelqu'un est assis dans le noir, en bas, et ne dort pas.
+
+Trois dorment dans la loge, un veille à l'entrée : cela fait quatre. C'est le compte de la bande du relais.
+
+## RP-000065 — La guetteuse
+
+Trois pas sur le gravier mouillé, et tu es dans son dos avant qu'elle ait fini de caler son arbalète. Le pommeau de ta lame la frappe derrière l'oreille, net. Elle n'a pas le temps de crier.
+
+N'importe qui la prendrait pour une guetteuse qui s'est assoupie à son poste.
+
+## RP-000066 — Dernière chance
+
+— Doucement. Doucement, l'elfe. Personne n'est mort ici. C'est la prime que tu veux ? Écoute-moi d'abord. On a l'argent du marchand, les trois pièces, je te les rends. Et on quitte la vallée cette nuit. Tu ne nous revois jamais. Personne n'a besoin de saigner pour deux pièces d'or.
+
+— Pas la corde, l'elfe. Pas pour du poisson.
+
+— Reviens !
+
+— Jamais ! crache-t-elle, et sa voix tremble autant de rage que de peur. Tu les as tués, sale…
+
+— Personne n'est mort. À toi de voir.
+
+— Ils sont KO. Si tu continues comme ça, tu risques la mort.
+
+— Dernière chance. Suis-moi.
+
+— D'accord… D'accord. Je viens.
+
+— Darsen… Il est vivant ? Dis-moi au moins ça. Et Vesk, et la petite ?
+
+## RP-000067 — Ils sont vivants
+
+— Tous sont vivants. Ithra'lys sehn, aen dhaor. À la lumière de la Lune, nul ne ment.
+
+— Bouge pas, Rime. Bouge pas. Ils sont vivants. Elle l'a juré.
+
+Rien d'autre. Pas de cachette, pas de trésor, rien qu'une bande de carriers affamés qui vivaient sur du poisson volé et du grain pris à un paysan.
+
+## RP-000068 — Parle
+
+— Ithra'lys sehn, aen dhaor. À la lumière de la Lune, nul ne ment.
+
+— Parle.
+
+— Darsen. Darsen Creux. On était carriers ici, tous les quatre. Rasle nous a jetés au printemps, quand la ville a arrêté de commander de la chaux pour la digue. Huit gars dehors, pas un sou. L'hiver arrive. Le tonneau et les trois pièces du marchand, c'est nous, le vingt. Le grain, c'est un paysan de Hautes-Tresses. Mais on n'a jamais tué personne, je le jure sur ta lune. Le petit, là, Vesk, c'est un gamin. La petite, elle porte du grain à son frère. Laisse partir les deux filles. Je paierai pour elles, je trouverai.
+
+— Nella. Je voulais le cheval du marchand, pour le revendre à Brumevaux. C'est tout. J'ai rien d'autre à te dire. Enlève-moi cette flèche.
+
+— Rime… Mon frère, Tiel, il a douze ans, il est chez ma tante à Hautes-Tresses. Je lui portais du grain. J'ai jamais tiré sur personne, jamais…
+
+— Nul ne ment à la Lune.
+
+— Pas de sang : on comptait sur le tronc en travers et quatre arbalètes pour leur faire peur. Avec ça, on passait l'hiver.
+
+— Voilà. Ta lune est contente ? Maintenant, ça n'arrivera plus.
+
+*Correction du MJ, notée comme telle : Darsen ne pouvait pas connaître la date du convoi du 30 (l'affiche du relais était la prime de Merce). La bande comptait guetter au relais le prochain chariot du Bourdon, sans savoir quand il passerait.*
+
+## RP-000069 — Ithra'lys velan, aen sorith
+
+— Ithra'lys velan, aen sorith.
+
+La lumière de la Lune vous suit ; nulle ombre ne vous cache.
+
+— On… on peut partir ? C'est tout ?
+
+— Pourquoi ? demande-t-elle, d'une voix dure. Qu'est-ce que tu veux en échange ?
+
+— J'ai dit qu'on quitterait la vallée. On la quittera. Avant l'aube.
+
+— Pour la prime sur la tête des brigands.
+
+— … Ils sont morts, alors. Les brigands.
+
+*Formule nouvelle, inventée à la demande du joueur : Ithra'lys velan, aen sorith, « La lumière de la Lune vous suit ; nulle ombre ne vous cache ». Même racine Ithra, la Lune. Parole liturgique, sans effet magique.*
+
+## RP-000070 — Le rapport de 630
+
+— Le carnet de signaux est aux archives. C'est franc, et je n'oublie pas ce qui est franc. Vous pouvez lire ce rapport ici, devant moi. Pas de copie, pas de notes. Il ne sort pas de cette pièce.
+
+Le brigadier Tavin Ourlé, deux cavaliers, 4 et 5 Germe 630.
+- Le veilleur du Corbeau avait signalé « borne déplacée au Gué-Brun ». Sur place, le brigadier a trouvé que ce qu'il avait vu de sa tour n'était qu'un piquet de chantier, planté sur la dalle à rainure par les ouvriers de Mérival qui refaisaient le chemin de halage. C'était donc une fausse alerte.
+- Mais en vérifiant, il a constaté que la vraie borne avait été heurtée par un chariot de pierres du même chantier : elle s'était inclinée et décalée d'environ trois pas. Il a demandé un arpenteur civil. C'est de là que vient l'acte de rectification de 630.
+
+En marge : « Veilleur réprimandé. Pas de suite. »
+
+— Voilà votre vieille histoire. Un piquet, un chariot maladroit et un veilleur trop zélé. Rien de plus.
+
+« Ordre au brigadier Tavin Ourlé. Avec deux cavaliers, se rendre au Gué-Brun dès demain, vérifier la borne de limite signalée déplacée par le poste du Corbeau (signal du 3 Germe). Constater, ne rien déplacer, ne pas franchir l'Orvane, rapporter sous trois jours. Le 3 Germe 630. Pour le capitaine Aldebert Vosse, Merce, lieutenant. »
+
+— Le capitaine Vosse est mort en six cent trente-six, ajoute-t-il, comme s'il anticipait ta question. Il n'y a rien d'autre dans ce dossier. Vous pouvez le refermer.
+
+— Les gens veulent toujours qu'il y ait autre chose. Un complot, un trésor, un mort sous la pierre. Neuf fois sur dix, il n'y a qu'un chariot de cailloux. Si vous cherchez autre chose, ce n'est pas dans mes archives.
+
+— La garde des signaux. Je l'avais oubliée, celle-là. En six cent trente, on n'a pas pu l'emmener : le jeton de commande était perdu sous une poutre tombée, et personne n'a voulu s'approcher sans lui. Je la croyais éteinte depuis longtemps. Treize ans…
+
+## RP-000071 — Le jeton et la broche
+
+— Treize ans sous une poutre.
+
+— Reçu. « Remis par l'auxiliaire Mitza au capitaine Merce, pour la garnison, le jeton de commande de la garde des signaux du poste du Corbeau. » Gardez-le avec l'autre. Dans cette garnison, ce qui n'est pas écrit n'a pas existé.
+
+— Si je fais réoccuper cette tour au printemps, il me faudra quelqu'un qui connaît le chemin et qui sait tenir sa langue. Je m'en souviendrai.
+
+— Elle était dans l'armoire de la salle des signaux, je suppose. L'insigne du chef de poste.
+
+— « … ainsi qu'une broche de bronze au corbeau, de même provenance. »
+
+— La plupart des gens que je reçois ici me demandent quelque chose. Vous, vous êtes venue me rendre trois choses que je n'aurais jamais retrouvées.
+
+— J'ai entendu un murmure cette nuit, dans la forêt… Les attaques de convois vont s'arrêter. En tout cas, de la part de ce groupe-là.
+
+— Les murmures ne passent pas devant le conseil, auxiliaire, et ils ne remplissent pas les registres. L'affiche restera clouée jusqu'à ce que j'aie une preuve, ou un mois entier sans un sac volé sur cette route.
+
+— Mais je l'ai noté.
+
+## RP-000072 — La dernière page
+
+— Ah. Je commençais à croire que vous aviez trouvé mieux payé.
+
+— C'est du beau travail. Le collectionneur aura sa copie bien avant le cinq.
+
+— Je retiens une pièce d'or en tout, deux pages : le prix du masque. Vous me le paierez en le prenant. Il sera sec demain soir.
+
+## RP-000073 — L'issue de la réunion de bornage
+
+« Un compromis, comme les soldats l'avaient parié. La borne retourne là où l'arpenteur de six cent trente l'avait mise, et ceux de Brumevaux passent le bac gratis pendant un an pour la peine. »
+
+Le passeur sera jugé au bastion par le capitaine. Ses deux costauds s'en tirent avec dix jours de corvée sur la route.
+
+« La Chancellerie, c'est un mur. Mon poisson, mes trois pièces, envolés. Tant pis. »
+
+« Dans deux jours, on monte quand même, à la carrière. »
+
+## RP-000074 — Le masque
+
+Dedans, sur un lit de chiffons, il y a le masque. Il est d'un blanc mat et pur, lisse comme une coquille d'œuf. Il n'a ni nez ni bouche, rien qu'une courbe douce là où devrait être le visage, et deux yeux en amande, découpés net. Sur le côté gauche, de la paupière jusqu'au bord du menton, Anselme a poncé une bande plus fine et plus lisse que le reste, prête à recevoir la couleur. À l'intérieur, deux rubans de lin noir pour l'attacher.
+
+— Le gesso est sec à cœur, dit-il. Votre azurite tiendra dessus comme sur du vélin. Prenez une plume, pas un pinceau, vous avez la main pour ça.
+
+— Payé. Les deux pages que j'ai gardées.
+
+— C'est un beau visage, pour quelqu'un qui n'en montre pas.
+
+## RP-000075 — Les adieux d'Anselme
+
+— Adieu, alors. Ce soir ? De nuit ? Enfin, vous, la nuit…
+
+— Plus grosse que Mérival, il y en a deux qui comptent. Chante-Quille, en descendant la vallée, à trente-deux kilomètres. C'est le port des salines : plus de quatre mille âmes, des chantiers de barques, un marché tous les jours. Mon correspondant y vit, celui des lettres, Hubert Lassan, rue des Cordiers. Une barge descend tous les trois ou quatre jours. À pied, comptez une grosse journée par le chemin de halage.
+
+— Et Brumevaux, au nord, de l'autre côté de la frontière : une ville franche, murée, d'à peu près deux mille six cents habitants, tenue par des marchands. Mais c'est plus loin, une quarantaine de kilomètres : il faut remonter au bastion, prendre la route nord jusqu'au Gué des Saules, puis faire encore une heure de marche. Et on y paie aux ponts.
+
+— Si vous allez à Chante-Quille, saluez Lassan de ma part. Il saura qui a fait la copie, je lui ai écrit que la main était « ancienne et sûre ».
+
+Au-delà, la vallée s'élargit. Le chemin de halage file droit le long de l'Orvane, entre l'eau noire à ta droite et les roselières qui bruissent à ta gauche.
