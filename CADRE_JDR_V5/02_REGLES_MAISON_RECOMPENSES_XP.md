@@ -56,6 +56,8 @@ Je propose aussi des récompenses qui n'augmentent pas les dégâts : un droit d
   - Un **allié avec un profil de PNJ ou de monstre** (garde, mercenaire, bandit…) n'a pas de niveaux dans le SRD : pas de partage, le personnage garde toute l'XP. Faire évoluer un tel allié vers un profil plus fort serait une règle maison, que je n'applique pas sans l'accord du joueur.
 - Je compare l'XP à la table des niveaux du SRD à chaque gain et j'annonce le passage de niveau dès qu'il arrive.
 - Un défi sans créature (piège, course, rituel) peut rapporter l'XP d'une créature de difficulté comparable, fixée dans la préparation.
+- **Je l'applique vraiment** (RETEX-010) : chaque épreuve préparée qui comporte un vrai risque (plongée, piège, escalade dangereuse, rituel, poursuite) reçoit son XP dans le dossier avant le jeu. Une épreuve sans risque n'en rapporte pas.
+- **XP d'objectif** (règle maison validée par le joueur le 18/12/2026) : la résolution d'une quête importante rapporte une XP fixée dans la préparation, avant le jeu. Barème : le budget « modéré » du SRD pour le niveau du personnage quand la quête est fixée (niveau 2 : 150 PX), jusqu'au budget « élevé » pour une quête majeure de chapitre (niveau 2 : 200 PX). Une résolution partielle rapporte la moitié. Elle n'est jamais rétroactive : une quête résolue avant d'avoir son XP fixée n'en rapporte pas.
 
 ## 7. Contrôle à chaque /lootcheck et /save
 J'affiche : la monnaie, les objets acquis, les occasions proposées et refusées, la comparaison avec le plancher du niveau, et tout dépassement d'indicateur avec sa raison écrite. Les indicateurs servent à repérer un déséquilibre, pas à couper un butin cohérent. Une erreur se corrige par écrit, sans retirer après coup un objet déjà joué.

@@ -10,6 +10,15 @@ Chaque liste est bloquante : je ne lance pas la partie concernée tant qu'une ca
 - [ ] Le butin du chapitre selon le fichier 02 (équipement porté, richesses, trésors, avec la raison écrite de tout dépassement d'indicateur), et les éventuelles grandes richesses avec ce qui les rend difficiles à emporter.
 - [ ] Le plancher de progression du fichier 02 : les occasions d'équipement prévues pour le niveau que le personnage atteindra pendant ce chapitre.
 - [ ] **Au moins un lieu ou une menace de vraie envergure** qui existe par lui-même (ancien, dangereux, avec son histoire et ses occupants). Sur une route entre deux lieux importants, une étape préparée avec de la profondeur plutôt qu'un simple trajet résumé. Les vérités des quêtes locales ne sont pas toutes banales : certaines ouvrent sur plus grand. Le danger se règle avec le budget de PX du SRD jusqu'à « élevée », plus des menaces à éviter ou à déjouer (RETEX-008).
+- [ ] **Les attentes du joueur (18/12/2026, RETEX-009 et 010)** :
+  1. Des monstres et des combats réguliers et variés, pas seulement des gens ordinaires désarmés : chaque affaire importante a au moins un adversaire qui se défend vraiment (armé, compétent, avec un plan).
+  2. Une quête importante n'a pas qu'une poignée d'adversaires, sans tomber dans la horde systématique : le nombre suit la logique du lieu et des occupants.
+  3. Des donjons quand le lieu s'y prête vraiment (jamais forcés) : petits, moyens, ou épiques en plusieurs paliers qu'on fait en plusieurs fois. Un donjon a une âme : une histoire qu'on ressent dans les lieux, un mystère, un moment mémorable (section 2 bis).
+  4. L'XP prévue : XP de chaque rencontre, des épreuves risquées et des quêtes importantes, fixée au dossier avant le jeu (fichier 02 §6).
+  5. Au moins une ou deux figures marquantes et compétentes par région (classe SRD, quête propre, raison de voyager) qui pourraient rejoindre le personnage par intérêt réel, jamais acquises d'avance.
+  6. Des donjons jouables seul et d'autres pensés pour un groupe, et le dire en jeu par des signes (taille, garnison, réputation).
+  7. Un fil central lisible par chapitre ; des éléments croisés sont permis s'ils restent clairs (qui veut quoi, ce qui est réglé, ce qui reste). Quand une piste se ferme, la fiction le dit nettement.
+  8. Des monstres forts par moments, mais balisés : toute menace au-delà du budget « élevé » du SRD est annoncée avant par la fiction (rumeurs, avertissements, traces, victimes) pour que le personnage n'entre jamais dans la fosse aux lions sans le savoir, et une fuite reste possible.
 - [ ] **Relecture du canon déjà établi** (noms, dates, objets, promesses, fils ouverts) : toute contradiction avec la nouvelle préparation est résolue avant de jouer, jamais par une réécriture silencieuse.
 
 ## 2. Avant un lieu important (ville, ruine, donjon, forêt)
