@@ -111,3 +111,10 @@ Retours exacts du joueur :
 | Cause probable (hypothèse MJ) | Correction (fichier) | Test | Statut |
 |---|---|---|---|
 | Le principe « à hauteur d'homme » (00 §6, 05) appliqué trop littéralement : rien que des affaires locales aux vérités banales (un piquet, un chariot, des carriers sans travail) ; vrais dangers évités au niveau 2 ; préparation toujours au plus près de la route immédiate du joueur, sans lieu d'envergure ni étape profonde entre deux villes. « Alterner les échelles » (05 §1) existait mais n'était pas appliqué. | 03 §1 : au moins un lieu ou une menace de vraie envergure par chapitre, une étape profonde sur les routes entre deux lieux importants, des vérités qui ouvrent parfois sur plus grand, un danger réglé au budget du SRD jusqu'à « élevée » plus des menaces à éviter. Appliqué tout de suite au chapitre 2 (la Noyée, Chante-Quille : dossier de la campagne). | La note sur 5 du chapitre 2, demandée à sa fin ; le joueur reparle-t-il de fadeur ? | Écrite ; à tester. |
+
+### RETEX-009 — Mitza, compagnons et donjons (18/12/2026)
+Retour exact du joueur : « dans la camapgne avec mon nain, j'aais recruter plusieurs perso et c'était sympoa ...c'était pas la meme histoire et j'dis pas que je souhaite la même chose mais a un moment donné si je veux des donjons digne faut pas que jereste seul »
+
+| Cause probable (hypothèse MJ) | Correction (fichier) | Test | Statut |
+|---|---|---|---|
+| Aucun PNJ préparé avec une raison crédible de suivre durablement Mitza ; les aventuriers rencontrés (Ancre Rouge) sont liés par contrat et paie | À chaque préparation de région (03, 05) : prévoir au moins une ou deux figures marquantes et compétentes (classe SRD, quête propre, raison de voyager) qui pourraient rejoindre Mitza par intérêt réel, jamais acquises d'avance (00 §3, 05 compagnons) ; dimensionner les donjons pour un groupe quand un recrutement est plausible | Dans la prochaine région préparée, au moins une recrue possible écrite au dossier avant la rencontre | Ouvert |
