@@ -418,3 +418,91 @@ RP-000074 : « Il n'a ni nez ni bouche, rien qu'une courbe douce là où devrait
 ## CAN-109 — Chante-Quille selon Anselme
 Chante-Quille est à trente-deux kilomètres en aval de Mérival, par le chemin de halage : port des salines, plus de quatre mille âmes, chantiers de barques, marché tous les jours. Hubert Lassan, correspondant d'Anselme et commanditaire de la copie, y vit rue des Cordiers. Brumevaux, ville franche murée d'environ deux mille six cents habitants, est à une quarantaine de kilomètres par le bastion et le Gué des Saules.
 RP-000075 : « Mon correspondant y vit, celui des lettres, Hubert Lassan, rue des Cordiers. »
+
+
+## CAN-110 — La Veilleuse des Gords
+La vieille des Gords (Perrine) allume la lampe de la Lanterne, sur le pont de la Noyée, les nuits où l'eau couvre les bornes. Elle y va seule et met en garde : pas de lumière, ne pas suivre ce qui bouge.
+RP-000076 : « Personne ne va avec la Veilleuse. »
+RP-000076 : « Et ce qui bouge, ne le suis pas. »
+RP-000076 : « La marée n'a pas de fidèles. Elle a des noyés. »
+
+## CAN-111 — Le cri gravé du Beffroi
+Dans la salle des poids du Beffroi, quelqu'un a gravé au couteau, en commun très ancien, un cri par-dessus la table de mesures du roi.
+RP-000078 : « ILS NOIENT LE PUITS ET NOUS AVEC »
+
+## CAN-112 — Les nuits de bornes
+Selon les Gords, les nuits où l'eau couvre les bornes, les noyés de la Noyée se lèvent et vont à la lumière ; la vieille allume la Lanterne pour les mener au pont. Mitza leur a dit que les neuf reposaient ; Benoît l'a vérifié le soir même.
+RP-000080 : « Les nuits où l'eau couvre les bornes, dit-il lentement, les noyés de la Noyée se lèvent. »
+RP-000080 : « Ils vont à la lumière, ajoute Hélène »
+
+## CAN-113 — Les deux lumières
+Selon la vieille des Gords, le conte a mélangé deux lumières : la lampe fixe du pont, qui a mené mille gens à la rive la nuit de la noyade, et une lumière qui bouge et mène à l'eau, apparue avant l'aube au-dessus de la brèche ; un enfant l'a suivie et la Veilleuse a couru après lui. Gildas, son fils, en est mort.
+RP-000081 : « Il y a **deux** lumières. Le conte les a mélangées, pas nous. »
+RP-000081 : « L'autre bouge. Elle mène à l'eau. »
+
+## CAN-114 — La larme du masque
+Mitza a peint la larme de son masque rituel aux Gords : azurite, gomme arabique et poudre de nacre ; il reste de quoi faire une retouche.
+RP-000082 : « Tu t'installes près du feu du fumoir, le masque blanc sur les genoux. »
+
+## CAN-115 — Les chaînes coupées de la vanne
+Dans la maison de vanne sans toit, les deux chaînes de la vanne ont été coupées au burin, à la même hauteur : ni la mer ni le temps ne l'ont fait. Une présence froide et invisible s'y tenait.
+RP-000084 : « Les deux chaînes sont coupées à la même hauteur, au **burin**, à coups de marteau. »
+
+## CAN-116 — La lampe et les os de la Fosse
+Au fond de la Fosse, au pied de la fente de la vanne : une lanterne de bronze à capote, les os d'un adulte qui tient encore un petit enfant, et un masque d'os lisse sans traits près du crâne de l'adulte.
+RP-000085 : « Il y a un bras, et contre ce bras, un tout petit crâne, pas plus gros que tes deux mains. L'adulte le tient encore serré. »
+
+## CAN-117 — La lampe rendue à la Veilleuse
+Mitza a tenu parole et rendu la lampe de la première Veilleuse à la vieille des Gords, qui l'allumera désormais. Pour elle, le Feu-Menteur ne se tue pas : on ne le suit pas.
+RP-000086 : « Tu as tenu parole. Ici, ça compte. »
+RP-000086 : « On le tue pas. Ça fait cent ans qu'on dit qu'on va le tuer. »
+
+## CAN-118 — Les os à la Maison des Veilles
+Mère Ombeline a reçu les os de la Fosse dans la chapelle de la Maison des Veilles ; ils seront veillés jusqu'à la Procession des Lampes du 15.
+RP-000088 : « Cent quatre-vingt-douze ans qu'on chante qu'elle a couru dans la nuit avec sa lampe. Et personne n'est jamais allé la chercher. »
+
+## CAN-119 — Le sursis de l'intendante
+L'intendante de la Couronne a sursis à la démolition de la Lanterne jusqu'aux Assises du Sel (16 Faîne) et interdit d'arrêter la vieille avant son audition. Mitza est témoin, joignable jusqu'au 16.
+RP-000090 : « Je ne dis pas que je crois aux morts. Je ne dis pas le contraire. »
+RP-000090 : « Restez joignable jusqu'aux Assises, le seize. »
+
+## CAN-120 — Maître Quentel
+Le fermier des Sels ne paie pas les histoires : pas de nom, pas de prime. La Noyée est fermée par décret ; qui y est pris une nuit de passage est traité en complice. Il offre de payer les renseignements vérifiés.
+RP-000091 : « Mais je ne paie pas les histoires. »
+RP-000091 : « Pas de nom. Bien. Pas de prime. »
+
+## CAN-121 — Le décret et le Registre du Grand Puits
+Chez Lassan : le décret de 431 ne parle pas de la révolte ; un fragment du Registre du Grand Puits parle de galeries de main inconnue sous l'eau douce.
+RP-000092 : « Pour la sûreté du royaume, Saunemare est rendue à la mer. »
+RP-000092 : « Plus bas, des galeries de main inconnue. Les hommes refusent de redescendre. »
+
+## CAN-122 — La Compagnie de l'Ancre Rouge
+Selon Fulbert : quatre aventuriers logés au Grand Mât, payés par Quentel pour fouiller la Noyée ; la chevalière Isarde Montbrun, frère Aimery, prêtre des Seuils, le gnome Fennec, magicien, et l'archère naine Brunhild Ferhaut.
+RP-000093 : « Il y a la cheffe, une chevalière, **Isarde Montbrun**. »
+
+## CAN-123 — La légende des Aufroy
+La légende telle que la famille de Perrine la garde : le sel à payer deux fois, la vanne ouverte par les soldats au sommet de la grande marée, la Veilleuse qui mène plus de mille gens à la rive, ceux des caves de la Halle jamais sortis, puis l'autre lumière et l'enfant.
+RP-000094 : « Un jour, le roi a voulu qu'on paie le sel deux fois, pour sa guerre. »
+RP-000094 : « Deux lumières. Une qui ne bouge pas et qui mène à la rive, une qui bouge et qui mène à l'eau. »
+
+## CAN-124 — Le linteau de la Lanterne
+Au-dessus de la chapelle de la Lanterne : une silhouette encapuchonnée au visage lisse, lampe à la main, et une devise en vieux commun.
+RP-000095 : « QUI TIENT LA LAMPE N'A POINT DE VISAGE, AFIN QUE TOUS LA PUISSENT TENIR »
+
+## CAN-125 — Les Saumures et le rôle de 431
+Sous la Halle aux Sels, trois voûtes noyées gardent environ 170 morts. Mitza en a remonté un anneau de nage, puis le contenu du coffre des comptes et un rôle de la gabelle de guerre de 431.
+RP-000097 : « Tu fais glisser l'anneau le long de l'os. »
+
+## CAN-126 — Le tiers du découvreur
+Mitza a remis à l'Intendance 1 200 sols d'argent d'Argance, 30 écus d'or et le rôle de 431 ; elle a reçu le tiers d'usage, 50 po, et un reçu scellé. La copie des noms ira à mère Ombeline avant la Procession.
+RP-000100 : « **cinquante pièces d'or** neuves, dans une bourse de cuir »
+RP-000100 : « Dites-le-moi avant, pas après. »
+
+## CAN-127 — Frère Aimery
+Frère Aimery, prêtre des Seuils, accompagnera Mitza contre le Feu-Menteur, sans paie ; il doit être rentré le 16 au soir.
+RP-000104 : « Je tiens une masse, et je m'en sers mieux qu'on ne croirait. »
+
+## CAN-128 — Le Traité des morts sans seuil
+Au temple des Seuils, le Traité des morts sans seuil décrit le feu errant : il appelle celui qui marche seul, fuit le nombre, se cache le jour au lieu d'une mort, fuit blessé, ne quitte pas une proie qui se meurt.
+RP-000107 : « Trois lances ensemble, il ne vient pas. »
+RP-000107 : « Il ne laisse point une proie qui se meurt qu'il n'ait bu son dernier souffle. »

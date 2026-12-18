@@ -1,6 +1,6 @@
 # Mitza Trevize
 **Fiche active · PJ-001 · 1 Faîne 643, vers 20 h 15**  
-Elfe drow • Roublarde 1 / Clerc 1 (niveau 2) • 500 / 900 PX
+Elfe drow • Roublarde 1 / Clerc 1 (niveau 2) • 800 / 900 PX
 
 ## Ce que tu as établi
 
@@ -61,7 +61,7 @@ Sagesse pour le lignage et le don. DD 13, attaque de sort +5. Aucun emplacement 
 
 Multiclassage SRD : PV fixes 5 + 2 (17 PV max). Formation aux armures intermédiaires et aux boucliers. **Ordre divin : Thaumaturge** (un sort mineur de plus ; +3 aux tests d'Intelligence (Arcanes et Religion)). Sorts de clerc par la Sagesse : DD 13, attaque +5. **2 emplacements de niveau 1.**
 - Sorts mineurs de clerc : flamme sacrée, lumière, résistance, stabilisation (Assistance et Thaumaturgie déjà connus par Acolyte).
-- Sorts préparés (modifiables après un repos long) : soins, mot de guérison, rayon traçant, sanctuaire.
+- Sorts préparés (modifiables après un repos long) : soins, mot de guérison, rayon traçant, injonction (depuis le 4 Faîne).
 
 ### Sort de niveau 1 validé · Initié à la magie (Clerc)
 
@@ -83,10 +83,10 @@ Cette œuvre inclut du matériel issu du System Reference Document 5.2.1 (« SRD
 
 ## État au point de reprise
 
-Niveau 2 (Roublarde 1 / Clerc 1), 500/900 PX, 17/17 PV, CA 14 (cuir clouté), DV 2/2, Bouclier de la foi 1/1, emplacements 2/2, aucun épuisement. Dernier repos long : nuit du 30 Lin, au Broc Fendu (fin vers 1 h le 31 Lin) ; la transe de la nuit du 31 n'a compté que comme repos court. 1 Faîne 643 vers 20 h 15, de nuit, sur le chemin de halage de l'Orvane au-delà des Jardins de Sel, en route vers Chante-Quille (environ 26 km, arrivée prévue vers 2 h). Voleurs du relais neutralisés puis libérés (+100 PX) ; carnet de signaux, jeton et broche rendus à la garnison contre reçus ; copie d'Anselme achevée et payée ; masque rituel reçu, larme pas encore peinte (azurite, gomme arabique et nacre dans le sac). Potion de guérison et parchemin de Soins sur Mitza. 5 rations, 19 flèches, corde en deux brins (13 m et 2 m), grappin, sac de couchage. Aucun engagement en cours. *Calendrier : Lin compte 31 jours ; le mois suivant est Faîne.*
+Niveau 2 (Roublarde 1 / Clerc 1), 800/900 PX, 17/17 PV, CA 14 (cuir clouté), DV 2/2, Bouclier de la foi 1/1, emplacements 2/2, aucun épuisement. Dernier repos long : nuit du 5 au 6 Faîne, au Grand Mât. 6 Faîne 643 vers 12 h 22, bibliothèque du temple des Seuils, à Chante-Quille, avec frère Aimery. Les neuf morts de la Noyée détruits (+300 PX) ; la lampe de la première Veilleuse rendue à Perrine ; os, biens des noyés et masque de la Veilleuse remis à la Veille d'Argile ; trésor des Saumures et rôle de 431 remis à l'Intendance (tiers de 50 po, reçu scellé) ; relevés livrés à Lassan. Le Feu-Menteur (feu follet) court toujours ; frère Aimery l'affrontera avec Mitza. Anneau de nage au doigt (vitesse de nage 12 m) ; pierre porte-bonheur non harmonisée. Potion de guérison et parchemin de Soins consommés. Masque rituel peint (larme bleue nacrée). 5 rations, 14 flèches. Engagement : témoin de l'intendante jusqu'aux Assises du 16 Faîne. *Calendrier : Lin compte 31 jours ; le mois suivant est Faîne.*
 
 **Routine d'attaque à deux lames (choix du joueur, 26 Lin)** : épée courte d'abord (attaque principale, 1d6+2, botte Ouverture : Avantage à l'attaque suivante contre la cible), puis cimeterre en attaque supplémentaire Légère dans l'action Attaque grâce à Coup double (1d6, sans modificateur).
 
-**Formules liturgiques** : *Thael'vaen Ithra* (« Que mes lames servent la Lune ») ; *Ithra'lys sehn, aen dhaor* (« À la lumière de la Lune, nul ne ment ») ; *Ithra'lys velan, aen sorith* (« La lumière de la Lune vous suit ; nulle ombre ne vous cache »).
+**Formules liturgiques** : *Thael'vaen Ithra* (« Que mes lames servent la Lune ») ; *Ithra'lys sehn, aen dhaor* (« À la lumière de la Lune, nul ne ment ») ; *Ithra'lys velan, aen sorith* (« La lumière de la Lune vous suit ; nulle ombre ne vous cache ») ; *Ithra aen dorin nyth ; ilys nyth* (« La Lune ne chasse pas la nuit ; elle l'éclaire »).
 
 **Habitude de Mitza** (choix du joueur, 29 Lin) : elle prie la Lune avant d'agir. C'est du jeu de rôle, sans effet de règle.

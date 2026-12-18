@@ -12,15 +12,15 @@
     "reference_git": "885aa2a5adf1a8274698f133bfff943432b9153e"
   },
   "etat": {
-    "date": "1 Faîne 643",
-    "heure": "vers 20 h 15",
-    "lieu_id": "L-029",
-    "chapitre_id": "CH-001",
+    "date": "6 Faîne 643",
+    "heure": "vers 12 h 22",
+    "lieu_id": "L-010",
+    "chapitre_id": "CH-002",
     "combat_id": null,
-    "dernier_evenement": "EV-000158",
-    "dernier_rp": "RP-000075",
-    "action_en_attente": "Chemin de halage de l'Orvane, au-delà des Jardins de Sel, de nuit (nuit noire, pas de lune), en route vers Chante-Quille : environ 26 km restants, arrivée prévue vers 2 h sans marche forcée. Aucun engagement en cours. 17/17 PV, 500 PX, 1659 pc. Le chemin et Chante-Quille sont à préparer au dossier avant de reprendre (règle 24).",
-    "temps_ecoule_depuis_creation": "Du 18 Lin 07:10 au 1 Faîne vers 20 h 15 (Lin compte 31 jours), environ 349 h"
+    "dernier_evenement": "EV-000197",
+    "dernier_rp": "RP-000108",
+    "action_en_attente": "Bibliothèque du temple des Seuils, Chante-Quille, 6 Faîne vers 12 h 22. Mitza vient de proposer une bête blessée comme appât pour le Feu-Menteur ; frère Aimery approuve et demande « Quand voulez-vous le faire ? ». Rien n'est daté. Chèvre ou brebis 1 po au marché du port ; portes fermées 22 h – 6 h ; lune couchée vers 21–22 h. Fils : billet de Quentel attendu au Grand Mât vers 17 h ; Mitza témoin jusqu'aux Assises du 16 (prévenir l'intendante avant de redescendre dans la Noyée) ; Aimery rentré le 16 au soir. 17/17 PV, 2 emplacements, Bouclier de la foi, 800/900 PX, 7026 pc (70 po 2 pa 6 pc), 14 flèches.",
+    "temps_ecoule_depuis_creation": "Du 18 Lin 07:10 au 6 Faîne vers 12 h 22 (Lin compte 31 jours), environ 461 h"
   },
   "pj": [
     {
@@ -38,7 +38,7 @@
         "ca": 14,
         "pv_max": 17,
         "pv_actuels": 17,
-        "xp": 500,
+        "xp": 800,
         "prochain_niveau": 900,
         "initiative": 2,
         "caracteristiques": {
@@ -75,7 +75,7 @@
           "emplacements": "2/2 niveau 1 (Clerc)",
           "epuisement": 0,
           "inspiration": "non acquise",
-          "munitions": 19,
+          "munitions": 14,
           "rations": 5,
           "eau_l": 2
         },
@@ -102,9 +102,9 @@
           "Attaque sournoise 1d6/tour si conditions",
           "Ascendance féerique, Transe, expertise",
           "Acolyte : Assistance, Thaumaturgie ; Lumières dansantes ; Bouclier de la foi 1/repos long",
-          "Clerc 1 (Thaumaturge) : sorts mineurs flamme sacrée, lumière, résistance, stabilisation ; préparés soins, mot de guérison, rayon traçant, sanctuaire ; DD 13, attaque +5 ; armures intermédiaires et boucliers ; Religion et Arcanes +3 (Ordre)"
+          "Clerc 1 (Thaumaturge) : sorts mineurs flamme sacrée, lumière, résistance, stabilisation ; préparés soins, mot de guérison, rayon traçant, injonction (depuis le 4 Faîne) ; DD 13, attaque +5 ; armures intermédiaires et boucliers ; Religion et Arcanes +3 (Ordre)"
         ],
-        "etat": "17/17 PV, CA 14 (cuir clouté). 1 Faîne 643 vers 20 h 15, chemin de halage en aval des Jardins de Sel, en route vers Chante-Quille. Dernier repos long : nuit du 30 Lin (fin vers 1 h le 31)."
+        "etat": "17/17 PV, CA 14 (cuir clouté). 6 Faîne 643 vers 12 h 22, bibliothèque du temple des Seuils, Chante-Quille, avec frère Aimery. Dernier repos long : nuit du 5 au 6 Faîne. Anneau de nage porté ; pierre porte-bonheur non harmonisée. 800/900 PX."
       },
       "dernier_evenement_etat": "EV-000158"
     }
@@ -1361,8 +1361,8 @@
       "nom": "Hubert Lassan",
       "role": "Collectionneur, correspondant d'Anselme à Chante-Quille",
       "histoire": "Vit rue des Cordiers à Chante-Quille ; a confié à Anselme les lettres elfiques à copier (12 po) ; achète du papier à Ysolde Cramer.",
-      "motivation": "Recevoir la copie avant le 5 Faîne.",
-      "connaissances": "Sait par une lettre d'Anselme que la copiste a une main « ancienne et sûre » ; ignore qui elle est.",
+      "motivation": "Son exposition de la Fête (13 Faîne).",
+      "connaissances": "Le récit de Mitza (Noyée, morts, graffito, rôle de 431) ; il a les quatre relevés.",
       "attitude": "Inconnue",
       "lieu_id": "L-010",
       "interaction": "aucune",
@@ -1370,7 +1370,7 @@
         "date": "vers le 5 Faîne 643",
         "action": "Reçoit la copie par la barge."
       },
-      "dernier_evenement_etat": "EV-000158"
+      "dernier_evenement_etat": "EV-000189"
     },
     {
       "id": "NPC-069",
@@ -1390,6 +1390,253 @@
         "action": "Travaille au port."
       },
       "dernier_evenement_etat": "EV-000139"
+    },
+    {
+      "id": "NPC-070",
+      "source_event": "EV-000160",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Perrine Aufroy",
+      "role": "La Veilleuse des Gords, 79 ans",
+      "histoire": "Allume la lampe de la Lanterne les nuits de bornes depuis 52 ans ; son fils Gildas est mort dans la Fosse il y a neuf ans. A reçu de Mitza la lampe de la première Veilleuse (3 Faîne).",
+      "motivation": "Tenir la lampe jusqu'à sa mort ; ravoir Jory ; qu'on ne suive pas le Feu-Menteur.",
+      "connaissances": "Sait que Mitza a détruit les neuf marcheurs, remonté la lampe, le masque et les os, plongé dans les Saumures et promis de « tout rendre ». Ignore le pouvoir de la lampe.",
+      "attitude": "Respect (« Tu as tenu parole »).",
+      "lieu_id": "L-030"
+    },
+    {
+      "id": "NPC-071",
+      "source_event": "EV-000160",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Hélène Aufroy",
+      "role": "Veuve de Gildas, belle-fille de Perrine, mère d'Annick",
+      "histoire": "Fumoir des Gords ; son mari a suivi la lumière il y a neuf ans.",
+      "motivation": "Protéger sa fille ; que Perrine cesse d'aller au pont.",
+      "connaissances": "Ce que Mitza a dit aux Gords le 2 et le 3.",
+      "attitude": "Méfiante, sèche.",
+      "lieu_id": "L-030"
+    },
+    {
+      "id": "NPC-072",
+      "source_event": "EV-000160",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Benoît Tessier",
+      "role": "Pêcheur d'anguilles des Gords",
+      "histoire": "A vérifié le soir du 2 que les neuf morts du Beffroi étaient couchés.",
+      "motivation": "Que le hameau soit tranquille.",
+      "connaissances": "Les neuf morts détruits (vus de ses yeux).",
+      "attitude": "Prudent, reconnaissant.",
+      "lieu_id": "L-030"
+    },
+    {
+      "id": "NPC-074",
+      "source_event": "EV-000162",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Raoul Bastide",
+      "role": "Sergent de la Ferme des Sels",
+      "histoire": "Assiégé au Beffroi la nuit du 1er ; sauvé par Mitza (deux Mot de guérison) ; a perdu Royer ; rapport honnête à Quentel ; blâmé.",
+      "motivation": "Ne pas mentir dans un rapport ; payer sa dette à Mitza sans trahir son pain.",
+      "connaissances": "Ce que Mitza lui a raconté la nuit du 1er et au Grenier le 4 (aucun nom).",
+      "attitude": "Dette de vie envers Mitza.",
+      "lieu_id": "L-010"
+    },
+    {
+      "id": "NPC-095",
+      "source_event": "EV-000170",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Le Feu-Menteur",
+      "role": "Feu follet du marais est de la Noyée",
+      "histoire": "La lumière qui bouge ; a mis Mitza deux fois à terre le 3 Faîne, blessé, a fui ; repaire diurne : maison de vanne.",
+      "motivation": "Se nourrir des égarés.",
+      "connaissances": "Connaît Mitza et l'évite.",
+      "attitude": "Hostile.",
+      "lieu_id": "L-034"
+    },
+    {
+      "id": "NPC-096",
+      "source_event": "EV-000179",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Ambroise Quentel",
+      "role": "Fermier des Sels de Chante-Quille",
+      "histoire": "A entendu Mitza le 4 à midi ; la fait suivre ; a payé l'Ancre Rouge pour fouiller la Noyée.",
+      "motivation": "Le monopole du sel ; des noms de contrebandiers.",
+      "connaissances": "Le récit de Mitza (sans noms) ; rapports d'Isarde et de Mathurin ; le message de Mitza du 6.",
+      "attitude": "Hostile froid, paie les renseignements.",
+      "lieu_id": "L-010"
+    },
+    {
+      "id": "NPC-097",
+      "source_event": "EV-000178",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Mélisende Vauclair",
+      "role": "Intendante de la Couronne à Chante-Quille",
+      "histoire": "A sursis à la démolition de la Lanterne jusqu'aux Assises ; a reçu le trésor des Saumures et le rôle de 431 (5 Faîne).",
+      "motivation": "Qu'on ne meure plus dans la Noyée ; que personne n'y fasse la loi à la place du roi.",
+      "connaissances": "Les témoignages de Mitza des 4 et 5 Faîne ; le trésor ; le rôle sous scellé.",
+      "attitude": "Neutre, attentive ; Mitza est son témoin.",
+      "lieu_id": "L-010"
+    },
+    {
+      "id": "NPC-102",
+      "source_event": "EV-000175",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Mère Ombeline",
+      "role": "Supérieure de la Veille d'Argile",
+      "histoire": "Garde le Registre des Noyés (140 noms) ; a reçu les os, l'amulette, l'argent rendu et le masque de la première Veilleuse.",
+      "motivation": "La Procession, la Lanterne debout, des noms pour son registre.",
+      "connaissances": "Le récit de Mitza (os, Fosse, argent à l'Intendance, rôle de 431).",
+      "attitude": "Amicale.",
+      "lieu_id": "L-010"
+    },
+    {
+      "id": "NPC-105",
+      "source_event": "EV-000187",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Isarde Montbrun",
+      "role": "Chevalière, cheffe de la Compagnie de l'Ancre Rouge",
+      "histoire": "Payée par Quentel pour fouiller la Noyée (5 Faîne) ; escorte le chantier Ombreuil le 17.",
+      "motivation": "Des gens capables ; ne pas se battre sans paie.",
+      "connaissances": "Ce que Mitza a dit au croisement et à la table le 5.",
+      "attitude": "Respect prudent.",
+      "lieu_id": "L-010"
+    },
+    {
+      "id": "NPC-110",
+      "source_event": "EV-000178",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Élie Darbon",
+      "role": "Secrétaire de l'intendante",
+      "histoire": "A rédigé le sursis et le reçu ; portera la copie des noms à mère Ombeline avant le 15.",
+      "motivation": "Servir l'Intendance.",
+      "connaissances": "Trésor, rôle, témoignages.",
+      "attitude": "Courtois.",
+      "lieu_id": "L-010"
+    },
+    {
+      "id": "NPC-113",
+      "source_event": "EV-000181",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Fulbert",
+      "role": "Garde-sel hors service, bavard, à la Sirène Borgne",
+      "histoire": "A renseigné Mitza sur l'Ancre Rouge.",
+      "motivation": "Boire et parler.",
+      "connaissances": "Les rumeurs du corps de garde.",
+      "attitude": "Bavard.",
+      "lieu_id": "L-010"
+    },
+    {
+      "id": "NPC-114",
+      "source_event": "EV-000174",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Thibaut Ravel",
+      "role": "Garde-sel du Poste du Sel",
+      "histoire": "A ouvert la nasse le 3 et le sac le 5 ; tient le registre du poste.",
+      "motivation": "Faire son service.",
+      "connaissances": "Passages de Mitza (3, 4 et 5 Faîne).",
+      "attitude": "Indifférent.",
+      "lieu_id": "L-029"
+    },
+    {
+      "id": "NPC-115",
+      "source_event": "EV-000174",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Margaux Lise",
+      "role": "Garde-sel du Poste du Sel",
+      "histoire": "A inscrit le nom de Mitza au registre.",
+      "motivation": "Faire son service.",
+      "connaissances": "Passages de Mitza.",
+      "attitude": "Indifférente.",
+      "lieu_id": "L-029"
+    },
+    {
+      "id": "NPC-116",
+      "source_event": "EV-000175",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Frère Gwenolé",
+      "role": "Frère lai de la Veille d'Argile",
+      "histoire": "A accompagné Mitza des Gords à Chante-Quille le 5.",
+      "motivation": "Servir la mère Ombeline.",
+      "connaissances": "Ce qu'il a vu aux Gords et sur la levée le 5.",
+      "attitude": "Bienveillant.",
+      "lieu_id": "L-010"
+    },
+    {
+      "id": "NPC-117",
+      "source_event": "EV-000195",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Mathurin",
+      "role": "Garde-sel en civil",
+      "histoire": "Suit Mitza sur ordre de Quentel ; repéré le 6.",
+      "motivation": "Faire son rapport sans ennuis.",
+      "connaissances": "Où loge Mitza, qui elle voit.",
+      "attitude": "Gêné.",
+      "lieu_id": "L-010"
+    },
+    {
+      "id": "NPC-118",
+      "source_event": "EV-000187",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Frère Aimery",
+      "role": "Prêtre des Seuils, membre de l'Ancre Rouge",
+      "histoire": "A dit les rites sur les morts des Saumures ; accompagnera Mitza contre le Feu-Menteur, sans paie, rentré le 16 au soir.",
+      "motivation": "Délivrer les Gords du Feu-Menteur ; respecter les morts ; ne pas mentir.",
+      "connaissances": "Les neuf marcheurs, le trésor, le repaire, le traité.",
+      "attitude": "Bienveillant, allié.",
+      "lieu_id": "L-010"
+    },
+    {
+      "id": "NPC-119",
+      "source_event": "EV-000187",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Fennec",
+      "role": "Magicien gnome de l'Ancre Rouge",
+      "histoire": "Connaît Détection de l'invisibilité ; ne vient pas sans paie (Isarde).",
+      "motivation": "Les objets anciens, la curiosité.",
+      "connaissances": "L'anneau, la pierre, le feu follet invisible.",
+      "attitude": "Curieux.",
+      "lieu_id": "L-010"
+    },
+    {
+      "id": "NPC-120",
+      "source_event": "EV-000187",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Brunhild Ferhaut",
+      "role": "Archère naine de l'Ancre Rouge",
+      "histoire": "Pas sans paie.",
+      "motivation": "Être payée.",
+      "connaissances": "Ce qui s'est dit à la table le 5.",
+      "attitude": "Indifférente.",
+      "lieu_id": "L-010"
+    },
+    {
+      "id": "NPC-121",
+      "source_event": "EV-000190",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Berthe Kervadec",
+      "role": "Patronne du Grand Mât",
+      "histoire": "Loue chambre et repas à Mitza (13 pa).",
+      "motivation": "Tenir son auberge.",
+      "connaissances": "Rien de particulier.",
+      "attitude": "Commerçante.",
+      "lieu_id": "L-010"
     }
   ],
   "factions": [
@@ -1535,11 +1782,11 @@
     },
     {
       "id": "L-010",
-      "source_event": null,
-      "source": "Dossier MJ, chapitre 1",
-      "statut": "prepare",
+      "source_event": "EV-000175",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
       "nom": "Port de Chante-Quille",
-      "description": "Bourg maritime aval (environ 4200 habitants), chantiers navals et salines, horizon commercial; navigation vers d’autres terres."
+      "description": "Bourg maritime aval (environ 4200 habitants), chantiers navals et salines, horizon commercial; navigation vers d’autres terres. Lieux connus : Porte de l'Orvane, Degrés de la Veille et Maison des Veilles, rue Haute, Hôtel de l'Intendance, place et Grenier à sel, rue des Cordiers (Lassan), quai des Barques, Sirène Borgne, la Butte, le Grand Mât, temple des Seuils."
     },
     {
       "id": "L-011",
@@ -1709,6 +1956,54 @@
       "nom": "Chemin de halage de l'Orvane (Jardins de Sel – Chante-Quille)",
       "description": "Chemin de halage le long de l'Orvane en aval des Jardins de Sel, environ 26 km jusqu'à Chante-Quille ; la vallée s'élargit, roselières. Détail à préparer au dossier MJ avant la suite.",
       "dernier_evenement_etat": "EV-000158"
+    },
+    {
+      "id": "L-030",
+      "source_event": "EV-000160",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Les Gords",
+      "description": "Hameau de pêcheurs d'anguilles sur la levée, à 600 m en amont de la Noyée, rive de l'Orvane ; on n'y allume rien les nuits de bornes."
+    },
+    {
+      "id": "L-031",
+      "source_event": "EV-000162",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Saunemare, dite la Noyée",
+      "description": "Ville noyée par décret en 431, domaine de la Couronne ; quai, Grand-Rue, place, Halle aux Sels, Grand Puits ; noyée à chaque marée."
+    },
+    {
+      "id": "L-032",
+      "source_event": "EV-000161",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "La Lanterne",
+      "description": "Tour carrée sur une pile du pont en ruine de la Noyée, grille de fer, escalier à vis, chapelle, plate-forme à cage et réflecteur."
+    },
+    {
+      "id": "L-033",
+      "source_event": "EV-000162",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Le Beffroi",
+      "description": "Haute tour sur la place de la Noyée ; salle des poids au premier, dépôt de sel de contrebande."
+    },
+    {
+      "id": "L-034",
+      "source_event": "EV-000169",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "La Vanne du Roi et la Fosse",
+      "description": "Ancienne digue de mer à l'est, maison de vanne sans toit aux chaînes coupées ; la Fosse, trou d'eau tournant au pied de la vanne. Repaire diurne du Feu-Menteur."
+    },
+    {
+      "id": "L-035",
+      "source_event": "EV-000185",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "connu",
+      "nom": "Les Saumures",
+      "description": "Trois voûtes noyées sous la Halle aux Sels, environ 170 morts de 431 ; coffre des comptes vidé."
     }
   ],
   "connexions": [
@@ -2216,7 +2511,7 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-029",
+      "lieu_id": null,
       "valeur": 100,
       "poids_kg": 2.5,
       "emplacement": "Sac",
@@ -2306,7 +2601,7 @@
       "provenance": "CREATION/Inventaire.md",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-029",
+      "lieu_id": null,
       "valeur": 40,
       "poids_kg": 1.0,
       "emplacement": "Sac",
@@ -3577,19 +3872,19 @@
       "id": "OBJ-124",
       "source_event": "EV-000030",
       "source": "Journal de séance consolidé / préparation du dossier MJ",
-      "statut": "porte",
+      "statut": "consomme",
       "nom": "Potion de guérison",
-      "description": "Flacon scellé marqué SOINS, non consommé ; confié à Odile du 24 au 28 Lin, rendu plein.",
-      "quantite": 1,
+      "description": "Flacon scellé marqué SOINS, non consommé ; confié à Odile du 24 au 28 Lin, rendu plein. Bue par Mitza au bord de la Fosse, le 3 Faîne vers 2 h.",
+      "quantite": 0,
       "unite": "unité",
       "provenance": "Cache de secours LOT-106",
       "proprietaire": "Ancienne garnison / propriété de droit non tranchée",
-      "lieu_id": "L-009",
-      "porteur_id": "PJ-001",
+      "lieu_id": "L-034",
+      "porteur_id": null,
       "valeur": 5000,
       "poids_kg": null,
       "detenteur": "PJ-001",
-      "dernier_evenement_etat": "EV-000135"
+      "dernier_evenement_etat": "EV-000170"
     },
     {
       "id": "OBJ-125",
@@ -3802,34 +4097,35 @@
       "source": "Sauvegarde 5, journal de séance (SEANCE.md) consolidé",
       "statut": "porte",
       "nom": "Flèches",
-      "description": "Empennées de gris ; sans carquois. Une flèche laissée dans le bras de Nella le 29 Lin.",
-      "quantite": 19,
+      "description": "Empennées de gris ; sans carquois. Une flèche laissée dans le bras de Nella le 29 Lin. 10 tirées au Beffroi le 1 Faîne, 5 récupérées, 5 perdues dans l'eau.",
+      "quantite": 14,
       "unite": "flèche",
       "provenance": "Armurerie de la garnison, 1 po",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-029",
+      "lieu_id": null,
       "valeur": 100,
       "poids_kg": 0.5,
       "emplacement": "Sac",
-      "dernier_evenement_etat": "EV-000146"
+      "dernier_evenement_etat": "EV-000163"
     },
     {
       "id": "OBJ-145",
       "source_event": "EV-000107",
       "source": "Sauvegarde 6, séance jouée hors dépôt (22–25 Lin) consolidée",
-      "statut": "porte",
+      "statut": "consomme",
       "nom": "Parchemin de Soins",
-      "description": "Parchemin de sort de niveau 1 écrit par Mitza (calligraphie lunaire) ; Soins, DD 13 et attaque +5 de Mitza ; usage unique, 1 action, contact.",
-      "quantite": 1,
+      "description": "Parchemin de sort de niveau 1 écrit par Mitza (calligraphie lunaire) ; Soins, DD 13 et attaque +5 de Mitza ; usage unique, 1 action, contact. Lu par Mitza au bord de la Fosse, le 3 Faîne ; la feuille s'est effritée.",
+      "quantite": 0,
       "unite": "parchemin",
       "provenance": "Écrit par Mitza au Broc Fendu le 23 Lin, 25 po",
       "proprietaire": "PJ-001",
-      "porteur_id": "PJ-001",
-      "lieu_id": "L-009",
+      "porteur_id": null,
+      "lieu_id": "L-034",
       "valeur": 5000,
       "poids_kg": 0,
-      "emplacement": "Livre de prières"
+      "emplacement": "Livre de prières",
+      "dernier_evenement_etat": "EV-000170"
     },
     {
       "id": "OBJ-146",
@@ -3875,7 +4171,7 @@
       "provenance": "Rosalie Fauque, Mérival, 1 po",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-029",
+      "lieu_id": null,
       "valeur": 100,
       "poids_kg": 3.5,
       "emplacement": "Sous le paquetage",
@@ -3893,7 +4189,7 @@
       "provenance": "Rosalie Fauque, Mérival, 2 po",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-029",
+      "lieu_id": null,
       "valeur": 200,
       "poids_kg": 2,
       "emplacement": "Sac",
@@ -3911,7 +4207,7 @@
       "provenance": "Lieutenant Sorel, 28 Lin",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-029",
+      "lieu_id": null,
       "valeur": 0,
       "poids_kg": 0,
       "emplacement": "Livre de prières",
@@ -3923,17 +4219,17 @@
       "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
       "statut": "porte",
       "nom": "Pot d'azurite",
-      "description": "Petit pot de grès bouché de cire, pigment bleu profond pour enluminure.",
+      "description": "Petit pot de grès bouché de cire, pigment bleu profond pour enluminure. Entamé le 2 Faîne (larme du masque) ; reste de quoi retoucher.",
       "quantite": 1,
       "unite": "pot",
       "provenance": "Anselme Dorge, 4 pa",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-029",
+      "lieu_id": null,
       "valeur": 40,
       "poids_kg": 0.1,
       "emplacement": "Sac",
-      "dernier_evenement_etat": "EV-000139"
+      "dernier_evenement_etat": "EV-000168"
     },
     {
       "id": "OBJ-152",
@@ -3941,17 +4237,17 @@
       "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
       "statut": "porte",
       "nom": "Gomme arabique",
-      "description": "Flacon de liant pour les pigments, offert par Anselme.",
+      "description": "Flacon de liant pour les pigments, offert par Anselme. Entamé le 2 Faîne (larme du masque) ; reste de quoi retoucher.",
       "quantite": 1,
       "unite": "flacon",
       "provenance": "Anselme Dorge, offert",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-029",
+      "lieu_id": null,
       "valeur": 0,
       "poids_kg": 0.1,
       "emplacement": "Sac",
-      "dernier_evenement_etat": "EV-000139"
+      "dernier_evenement_etat": "EV-000168"
     },
     {
       "id": "OBJ-153",
@@ -3959,17 +4255,17 @@
       "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
       "statut": "porte",
       "nom": "Pot de poudre de nacre",
-      "description": "Coquilles de moules de rivière broyées ; fait briller un pigment, sans effet de règle.",
+      "description": "Coquilles de moules de rivière broyées ; fait briller un pigment, sans effet de règle. Entamé le 2 Faîne (larme du masque) ; reste de quoi retoucher.",
       "quantite": 1,
       "unite": "pot",
       "provenance": "Mère Ganne, bastion, 5 pa",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-029",
+      "lieu_id": null,
       "valeur": 50,
       "poids_kg": 0.1,
       "emplacement": "Sac",
-      "dernier_evenement_etat": "EV-000154"
+      "dernier_evenement_etat": "EV-000168"
     },
     {
       "id": "OBJ-154",
@@ -3983,7 +4279,7 @@
       "provenance": "Capitaine Merce, 30 Lin",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-029",
+      "lieu_id": null,
       "valeur": 0,
       "poids_kg": 0,
       "emplacement": "Livre de prières",
@@ -3995,17 +4291,17 @@
       "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
       "statut": "porte",
       "nom": "Masque rituel blanc",
-      "description": "Papier mâché et gesso, blanc mat, sans nez ni bouche, yeux en amande, bande lisse sur le côté gauche pour la larme (non peinte), deux rubans de lin noir. Fragile, non laqué. Sans effet de règle.",
+      "description": "Papier mâché et gesso, blanc mat, sans nez ni bouche, yeux en amande ; larme bleue nacrée peinte par Mitza le 2 Faîne. Rubans de lin noir. Porté la nuit, au combat ou en infiltration. Sans effet de règle.",
       "quantite": 1,
       "unite": "masque",
       "provenance": "Moulé par Anselme Dorge, payé 1 po (2 pages)",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-029",
+      "lieu_id": null,
       "valeur": 100,
       "poids_kg": 0.3,
       "emplacement": "Boîte de carton, sous le bras",
-      "dernier_evenement_etat": "EV-000157"
+      "dernier_evenement_etat": "EV-000168"
     },
     {
       "id": "OBJ-156",
@@ -4019,7 +4315,7 @@
       "provenance": "Commis de l'intendance, 30 Lin",
       "proprietaire": "PJ-001",
       "porteur_id": "PJ-001",
-      "lieu_id": "L-029",
+      "lieu_id": null,
       "valeur": 0,
       "poids_kg": 0,
       "emplacement": "Livre de prières",
@@ -4060,6 +4356,261 @@
       "poids_kg": 0.1,
       "emplacement": "Emporté par la bande",
       "dernier_evenement_etat": "EV-000147"
+    },
+    {
+      "id": "OBJ-159",
+      "source_event": "EV-000163",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "cede",
+      "nom": "60 sols d'argent d'Argance et jeu de poids de laiton",
+      "description": "Pris sur le saumuré à la chaîne de poids ; rendus à la Veille le 3 Faîne.",
+      "quantite": 1,
+      "unite": "lot",
+      "provenance": "Saumuré n° 1 (LOT-112)",
+      "proprietaire": "FAC-005",
+      "lieu_id": "L-010",
+      "porteur_id": "NPC-102",
+      "valeur": 600
+    },
+    {
+      "id": "OBJ-160",
+      "source_event": "EV-000163",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "cede",
+      "nom": "40 sols, 4 écus d'or et anneau de clés d'argent",
+      "description": "Pris sur la femme à la coiffe ; rendus à la Veille.",
+      "quantite": 1,
+      "unite": "lot",
+      "provenance": "Saumuré n° 3 (LOT-112)",
+      "proprietaire": "FAC-005",
+      "lieu_id": "L-010",
+      "porteur_id": "NPC-102",
+      "valeur": 800
+    },
+    {
+      "id": "OBJ-161",
+      "source_event": "EV-000163",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "cede",
+      "nom": "86 sols, 2 écus d'or et deux bagues d'argent",
+      "description": "Dont une bague à cachet (balance) ; rendus à la Veille.",
+      "quantite": 1,
+      "unite": "lot",
+      "provenance": "Saumuré n° 5 (LOT-112)",
+      "proprietaire": "FAC-005",
+      "lieu_id": "L-010",
+      "porteur_id": "NPC-102",
+      "valeur": 1060
+    },
+    {
+      "id": "OBJ-162",
+      "source_event": "EV-000163",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "cede",
+      "nom": "Amulette des seuils en argent",
+      "description": "Portée par le prêtre noyé ; remise à mère Ombeline, déposée avec les os.",
+      "quantite": 1,
+      "unite": "amulette",
+      "provenance": "Saumuré n° 8 (LOT-112)",
+      "proprietaire": "FAC-005",
+      "lieu_id": "L-010",
+      "porteur_id": "NPC-102",
+      "valeur": 100
+    },
+    {
+      "id": "OBJ-163",
+      "source_event": "EV-000185",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "depose",
+      "nom": "Coffre des comptes du sel",
+      "description": "Coffre de fer aux armes d'Argance, vide, resté au fond de la troisième voûte. Son contenu (1 200 sols d'argent, 30 écus d'or) est au coffre de l'Intendance, pièce de l'enquête, depuis le 5 Faîne (reçu OBJ-188).",
+      "quantite": 1,
+      "unite": "coffre",
+      "provenance": "Saumures (LOT-113)",
+      "proprietaire": "Couronne (Intendance)",
+      "lieu_id": "L-035",
+      "porteur_id": null,
+      "valeur": 15000
+    },
+    {
+      "id": "OBJ-165",
+      "source_event": "EV-000185",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Anneau de nage",
+      "description": "Anneau lisse de métal sombre pris au doigt d'un plongeur des Saumures ; SRD, peu courant, sans harmonisation : vitesse de nage 12 m. Non déclaré à l'Intendance.",
+      "quantite": 1,
+      "unite": "anneau",
+      "provenance": "Saumures (LOT-113)",
+      "proprietaire": "PJ-001",
+      "lieu_id": null,
+      "porteur_id": "PJ-001",
+      "valeur": null
+    },
+    {
+      "id": "OBJ-166",
+      "source_event": "EV-000185",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "cede",
+      "nom": "Rôle de la gabelle de guerre de Saunemare, an 431",
+      "description": "Cahier de vélin dans un étui de plomb : environ 400 foyers, « refus » en marge, clos le 12 Faîne 431. Sous scellé à l'Intendance jusqu'aux Assises ; copie des noms promise à la Veille.",
+      "quantite": 1,
+      "unite": "cahier",
+      "provenance": "Saumures (LOT-113)",
+      "proprietaire": "Couronne (Intendance)",
+      "lieu_id": "L-010",
+      "porteur_id": "NPC-097",
+      "valeur": null
+    },
+    {
+      "id": "OBJ-167",
+      "source_event": "EV-000172",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "cede",
+      "nom": "Lampe de la première Veilleuse",
+      "description": "Lanterne de bronze à capote, verres épais ; remontée de la Fosse, rendue à Perrine le 3 Faîne. (Secret MJ : Lanterne de révélation SRD ; personne ne le sait.)",
+      "quantite": 1,
+      "unite": "lanterne",
+      "provenance": "Fosse (LOT-114)",
+      "proprietaire": "NPC-070",
+      "lieu_id": "L-030",
+      "porteur_id": "NPC-070",
+      "valeur": null
+    },
+    {
+      "id": "OBJ-168",
+      "source_event": "EV-000172",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "cede",
+      "nom": "Masque de la première Veilleuse",
+      "description": "Ovale d'os de baleine poli, sans traits ; remis à mère Ombeline le 6 Faîne pour la Procession.",
+      "quantite": 1,
+      "unite": "masque",
+      "provenance": "Fosse (LOT-114)",
+      "proprietaire": "FAC-005",
+      "lieu_id": "L-010",
+      "porteur_id": "NPC-102",
+      "valeur": null
+    },
+    {
+      "id": "OBJ-181",
+      "source_event": "EV-000173",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Nasse d'osier et toile à voile",
+      "description": "Données par Perrine pour porter les os ; portées par Mitza.",
+      "quantite": 1,
+      "unite": "lot",
+      "provenance": "Perrine",
+      "proprietaire": "PJ-001",
+      "lieu_id": null,
+      "porteur_id": "PJ-001",
+      "valeur": null
+    },
+    {
+      "id": "OBJ-182",
+      "source_event": "EV-000189",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Pierre porte-bonheur",
+      "description": "Agate polie noire rubanée d'argent ; SRD, harmonisation requise (repos court) : +1 aux tests de caractéristique et JS. Non harmonisée.",
+      "quantite": 1,
+      "unite": "pierre",
+      "provenance": "Hubert Lassan (paiement des relevés)",
+      "proprietaire": "PJ-001",
+      "lieu_id": null,
+      "porteur_id": "PJ-001",
+      "valeur": null
+    },
+    {
+      "id": "OBJ-183",
+      "source_event": "EV-000180",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Papier de calque et fusain",
+      "description": "10 feuilles et 3 bâtons donnés par Lassan ; une partie utilisée pour les relevés.",
+      "quantite": 1,
+      "unite": "lot",
+      "provenance": "Hubert Lassan",
+      "proprietaire": "PJ-001",
+      "lieu_id": null,
+      "porteur_id": "PJ-001",
+      "valeur": null
+    },
+    {
+      "id": "OBJ-184",
+      "source_event": "EV-000183",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "cede",
+      "nom": "Relevé au calque : grille du Grand Puits",
+      "description": "Relevé exact fait par Mitza ; remis à Lassan le 5 Faîne.",
+      "quantite": 1,
+      "unite": "feuille",
+      "provenance": "Mitza",
+      "proprietaire": "NPC-068",
+      "lieu_id": "L-010",
+      "porteur_id": "NPC-068",
+      "valeur": null
+    },
+    {
+      "id": "OBJ-185",
+      "source_event": "EV-000183",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "cede",
+      "nom": "Relevé au calque : linteau du puits",
+      "description": "Relevé exact fait par Mitza ; remis à Lassan le 5 Faîne.",
+      "quantite": 1,
+      "unite": "feuille",
+      "provenance": "Mitza",
+      "proprietaire": "NPC-068",
+      "lieu_id": "L-010",
+      "porteur_id": "NPC-068",
+      "valeur": null
+    },
+    {
+      "id": "OBJ-186",
+      "source_event": "EV-000183",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "cede",
+      "nom": "Relevé au calque : graffito de la Chambre des Comptes",
+      "description": "Relevé exact fait par Mitza ; remis à Lassan le 5 Faîne.",
+      "quantite": 1,
+      "unite": "feuille",
+      "provenance": "Mitza",
+      "proprietaire": "NPC-068",
+      "lieu_id": "L-010",
+      "porteur_id": "NPC-068",
+      "valeur": null
+    },
+    {
+      "id": "OBJ-187",
+      "source_event": "EV-000183",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "cede",
+      "nom": "Relevé au calque : linteau de la chapelle de la Lanterne",
+      "description": "Relevé exact fait par Mitza ; remis à Lassan le 5 Faîne.",
+      "quantite": 1,
+      "unite": "feuille",
+      "provenance": "Mitza",
+      "proprietaire": "NPC-068",
+      "lieu_id": "L-010",
+      "porteur_id": "NPC-068",
+      "valeur": null
+    },
+    {
+      "id": "OBJ-188",
+      "source_event": "EV-000188",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "porte",
+      "nom": "Reçu scellé de l'Intendance",
+      "description": "Signé Darbon, contresigné et scellé (cire verte) par l'intendante : 1 200 sols, 30 écus, rôle de 431 ; tiers payé.",
+      "quantite": 1,
+      "unite": "reçu",
+      "provenance": "Intendance",
+      "proprietaire": "PJ-001",
+      "lieu_id": null,
+      "porteur_id": "PJ-001",
+      "valeur": null
     }
   ],
   "lots": [
@@ -4534,6 +5085,37 @@
       "objet_ids": [
         "OBJ-146"
       ]
+    },
+    {
+      "id": "LOT-112",
+      "source_event": "EV-000163",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "cede",
+      "nom": "Biens des saumurés",
+      "provenance": "REN-016",
+      "acces": "Fouille des corps au Beffroi ; tout rendu à la Veille d'Argile le 3 Faîne",
+      "proprietaire": "FAC-005",
+      "objet_ids": [
+        "OBJ-159",
+        "OBJ-160",
+        "OBJ-161",
+        "OBJ-162"
+      ]
+    },
+    {
+      "id": "LOT-113",
+      "source_event": "EV-000185",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "cede",
+      "nom": "Trésor des Saumures",
+      "provenance": "L-035",
+      "acces": "Plongée ; coffre DD 15 ; contenu remis à l'Intendance contre le tiers",
+      "proprietaire": "Couronne (Intendance)",
+      "objet_ids": [
+        "OBJ-163",
+        "OBJ-165",
+        "OBJ-166"
+      ]
     }
   ],
   "comptes": [
@@ -4543,14 +5125,14 @@
       "source": "CREATION/ (consolidation de départ)",
       "statut": "actif",
       "nom": "Bourse Mitza, cuivre équivalent",
-      "solde_pc": 1659,
+      "solde_pc": 7026,
       "proprietaire": "PJ-001",
       "detail": {
-        "po": 16,
-        "pa": 5,
-        "pc": 9
+        "po": 70,
+        "pa": 2,
+        "pc": 6
       },
-      "calcul": "2173 + 50 (essai) − 40 (azurite) − 53 (Broc Fendu, 28 Lin) − 3 − 400 (sac de couchage, 2 rations, grappin) + 200 (lot 1) − 800 (don à Darsen) − 3 (cantine) − 50 (nacre) + 700 (lots 2 à 4, 5 pa retenus) − 56 (soupe, lit, petit déjeuner) − 3 (dîner du 31 Lin) − 56 (lit, deux repas) = 1659 pc",
+      "calcul": "2173 + 50 (essai) − 40 (azurite) − 53 (Broc Fendu, 28 Lin) − 3 − 400 (sac de couchage, 2 rations, grappin) + 200 (lot 1) − 800 (don à Darsen) − 3 (cantine) − 50 (nacre) + 700 (lots 2 à 4, 5 pa retenus) − 56 (soupe, lit, petit déjeuner) − 3 (dîner du 31 Lin) − 56 (lit, deux repas) = 1659 pc | Sauvegarde 9 : 1659 − 3 (soupe, Gords) + 5000 (tiers du découvreur) + 500 (Lassan) − 130 (Grand Mât) = 7026.",
       "dernier_evenement_etat": "EV-000157"
     }
   ],
@@ -5742,6 +6324,215 @@
       "description": "Port des salines à 32 km en aval ; Hubert Lassan rue des Cordiers ; Brumevaux à une quarantaine de km.",
       "visibilite": "public",
       "rp_id": "RP-000075"
+    },
+    {
+      "id": "CAN-110",
+      "source_event": "EV-000161",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "La Veilleuse des Gords",
+      "type": "revelation",
+      "description": "La vieille des Gords (Perrine) allume la lampe de la Lanterne, sur le pont de la Noyée, les nuits où l'eau couvre les bornes. Elle y va seule et met en garde : pas de lumière, ne pas suivre ce qui bouge.",
+      "visibilite": "public",
+      "rp_id": "RP-000076"
+    },
+    {
+      "id": "CAN-111",
+      "source_event": "EV-000164",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le cri gravé du Beffroi",
+      "type": "revelation",
+      "description": "Dans la salle des poids du Beffroi, quelqu'un a gravé au couteau, en commun très ancien, un cri par-dessus la table de mesures du roi.",
+      "visibilite": "public",
+      "rp_id": "RP-000078"
+    },
+    {
+      "id": "CAN-112",
+      "source_event": "EV-000166",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Les nuits de bornes",
+      "type": "revelation",
+      "description": "Selon les Gords, les nuits où l'eau couvre les bornes, les noyés de la Noyée se lèvent et vont à la lumière ; la vieille allume la Lanterne pour les mener au pont. Mitza leur a dit que les neuf reposaient ; Benoît l'a vérifié le soir même.",
+      "visibilite": "public",
+      "rp_id": "RP-000080"
+    },
+    {
+      "id": "CAN-113",
+      "source_event": "EV-000167",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Les deux lumières",
+      "type": "legende",
+      "description": "Selon la vieille des Gords, le conte a mélangé deux lumières : la lampe fixe du pont, qui a mené mille gens à la rive la nuit de la noyade, et une lumière qui bouge et mène à l'eau, apparue avant l'aube au-dessus de la brèche ; un enfant l'a suivie et la Veilleuse a couru après lui. Gildas, son fils, en est mort.",
+      "visibilite": "public",
+      "rp_id": "RP-000081"
+    },
+    {
+      "id": "CAN-114",
+      "source_event": "EV-000168",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "La larme du masque",
+      "type": "objet",
+      "description": "Mitza a peint la larme de son masque rituel aux Gords : azurite, gomme arabique et poudre de nacre ; il reste de quoi faire une retouche.",
+      "visibilite": "public",
+      "rp_id": "RP-000082"
+    },
+    {
+      "id": "CAN-115",
+      "source_event": "EV-000171",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Les chaînes coupées de la vanne",
+      "type": "revelation",
+      "description": "Dans la maison de vanne sans toit, les deux chaînes de la vanne ont été coupées au burin, à la même hauteur : ni la mer ni le temps ne l'ont fait. Une présence froide et invisible s'y tenait.",
+      "visibilite": "public",
+      "rp_id": "RP-000084"
+    },
+    {
+      "id": "CAN-116",
+      "source_event": "EV-000172",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "La lampe et les os de la Fosse",
+      "type": "revelation",
+      "description": "Au fond de la Fosse, au pied de la fente de la vanne : une lanterne de bronze à capote, les os d'un adulte qui tient encore un petit enfant, et un masque d'os lisse sans traits près du crâne de l'adulte.",
+      "visibilite": "public",
+      "rp_id": "RP-000085"
+    },
+    {
+      "id": "CAN-117",
+      "source_event": "EV-000173",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "La lampe rendue à la Veilleuse",
+      "type": "promesse",
+      "description": "Mitza a tenu parole et rendu la lampe de la première Veilleuse à la vieille des Gords, qui l'allumera désormais. Pour elle, le Feu-Menteur ne se tue pas : on ne le suit pas.",
+      "visibilite": "public",
+      "rp_id": "RP-000086"
+    },
+    {
+      "id": "CAN-118",
+      "source_event": "EV-000175",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Les os à la Maison des Veilles",
+      "type": "revelation",
+      "description": "Mère Ombeline a reçu les os de la Fosse dans la chapelle de la Maison des Veilles ; ils seront veillés jusqu'à la Procession des Lampes du 15.",
+      "visibilite": "public",
+      "rp_id": "RP-000088"
+    },
+    {
+      "id": "CAN-119",
+      "source_event": "EV-000178",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le sursis de l'intendante",
+      "type": "engagement",
+      "description": "L'intendante de la Couronne a sursis à la démolition de la Lanterne jusqu'aux Assises du Sel (16 Faîne) et interdit d'arrêter la vieille avant son audition. Mitza est témoin, joignable jusqu'au 16.",
+      "visibilite": "public",
+      "rp_id": "RP-000090"
+    },
+    {
+      "id": "CAN-120",
+      "source_event": "EV-000179",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Maître Quentel",
+      "type": "revelation",
+      "description": "Le fermier des Sels ne paie pas les histoires : pas de nom, pas de prime. La Noyée est fermée par décret ; qui y est pris une nuit de passage est traité en complice. Il offre de payer les renseignements vérifiés.",
+      "visibilite": "public",
+      "rp_id": "RP-000091"
+    },
+    {
+      "id": "CAN-121",
+      "source_event": "EV-000180",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le décret et le Registre du Grand Puits",
+      "type": "revelation",
+      "description": "Chez Lassan : le décret de 431 ne parle pas de la révolte ; un fragment du Registre du Grand Puits parle de galeries de main inconnue sous l'eau douce.",
+      "visibilite": "public",
+      "rp_id": "RP-000092"
+    },
+    {
+      "id": "CAN-122",
+      "source_event": "EV-000181",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "La Compagnie de l'Ancre Rouge",
+      "type": "revelation",
+      "description": "Selon Fulbert : quatre aventuriers logés au Grand Mât, payés par Quentel pour fouiller la Noyée ; la chevalière Isarde Montbrun, frère Aimery, prêtre des Seuils, le gnome Fennec, magicien, et l'archère naine Brunhild Ferhaut.",
+      "visibilite": "public",
+      "rp_id": "RP-000093"
+    },
+    {
+      "id": "CAN-123",
+      "source_event": "EV-000182",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "La légende des Aufroy",
+      "type": "legende",
+      "description": "La légende telle que la famille de Perrine la garde : le sel à payer deux fois, la vanne ouverte par les soldats au sommet de la grande marée, la Veilleuse qui mène plus de mille gens à la rive, ceux des caves de la Halle jamais sortis, puis l'autre lumière et l'enfant.",
+      "visibilite": "public",
+      "rp_id": "RP-000094"
+    },
+    {
+      "id": "CAN-124",
+      "source_event": "EV-000183",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le linteau de la Lanterne",
+      "type": "legende",
+      "description": "Au-dessus de la chapelle de la Lanterne : une silhouette encapuchonnée au visage lisse, lampe à la main, et une devise en vieux commun.",
+      "visibilite": "public",
+      "rp_id": "RP-000095"
+    },
+    {
+      "id": "CAN-125",
+      "source_event": "EV-000185",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Les Saumures et le rôle de 431",
+      "type": "revelation",
+      "description": "Sous la Halle aux Sels, trois voûtes noyées gardent environ 170 morts. Mitza en a remonté un anneau de nage, puis le contenu du coffre des comptes et un rôle de la gabelle de guerre de 431.",
+      "visibilite": "public",
+      "rp_id": "RP-000097"
+    },
+    {
+      "id": "CAN-126",
+      "source_event": "EV-000188",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le tiers du découvreur",
+      "type": "objet",
+      "description": "Mitza a remis à l'Intendance 1 200 sols d'argent d'Argance, 30 écus d'or et le rôle de 431 ; elle a reçu le tiers d'usage, 50 po, et un reçu scellé. La copie des noms ira à mère Ombeline avant la Procession.",
+      "visibilite": "public",
+      "rp_id": "RP-000100"
+    },
+    {
+      "id": "CAN-127",
+      "source_event": "EV-000193",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Frère Aimery",
+      "type": "engagement",
+      "description": "Frère Aimery, prêtre des Seuils, accompagnera Mitza contre le Feu-Menteur, sans paie ; il doit être rentré le 16 au soir.",
+      "visibilite": "public",
+      "rp_id": "RP-000104"
+    },
+    {
+      "id": "CAN-128",
+      "source_event": "EV-000196",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "revele",
+      "nom": "Le Traité des morts sans seuil",
+      "type": "revelation",
+      "description": "Au temple des Seuils, le Traité des morts sans seuil décrit le feu errant : il appelle celui qui marche seul, fuit le nombre, se cache le jour au lieu d'une mort, fuit blessé, ne quitte pas une proie qui se meurt.",
+      "visibilite": "public",
+      "rp_id": "RP-000107"
     }
   ],
   "quetes": [
@@ -5984,6 +6775,94 @@
       "dependance_ids": [],
       "visible": true,
       "dernier_evenement_etat": "EV-000157"
+    },
+    {
+      "id": "Q-013",
+      "source_event": "EV-000162",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "terminee",
+      "titre": "Les morts de la Noyée",
+      "objectif": "Comprendre et arrêter les morts qui marchent les nuits de bornes.",
+      "prochaine_etape": "Neuf saumurés détruits ; biens rendus à la Veille ; Saumures plongées, trésor et rôle remis à l'Intendance ; rites dits par Aimery. Reste : la réclamation des descendants aux Assises (Ombeline).",
+      "canon_ids": [
+        "CAN-111",
+        "CAN-112",
+        "CAN-125",
+        "CAN-126"
+      ],
+      "dependance_ids": [
+        "DEP-009"
+      ],
+      "visible": true,
+      "dernier_evenement_etat": "EV-000197"
+    },
+    {
+      "id": "Q-014",
+      "source_event": "EV-000167",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "terminee",
+      "titre": "La lampe de la première Veilleuse",
+      "objectif": "Remonter la lampe de la Fosse et la rendre à la vieille des Gords (promesse).",
+      "prochaine_etape": "Lampe rendue le 3 Faîne ; os et masque à la Veille.",
+      "canon_ids": [
+        "CAN-113",
+        "CAN-116",
+        "CAN-117"
+      ],
+      "dependance_ids": [],
+      "visible": true,
+      "dernier_evenement_etat": "EV-000197"
+    },
+    {
+      "id": "Q-015",
+      "source_event": "EV-000170",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "active",
+      "titre": "Le Feu-Menteur",
+      "objectif": "Détruire la lumière qui bouge, qui fuit Mitza.",
+      "prochaine_etape": "Avec frère Aimery : appât (bête agonisante) ou Aimery seul de nuit, lune couchée ; repaire diurne connu (maison de vanne). Aimery rentré le 16 au soir.",
+      "canon_ids": [
+        "CAN-115",
+        "CAN-127",
+        "CAN-128"
+      ],
+      "dependance_ids": [],
+      "visible": true,
+      "dernier_evenement_etat": "EV-000197"
+    },
+    {
+      "id": "Q-016",
+      "source_event": "EV-000180",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "terminee",
+      "titre": "Les relevés de Lassan",
+      "objectif": "Quatre relevés exacts de la Noyée contre la pierre porte-bonheur.",
+      "prochaine_etape": "Relevés livrés le 5 Faîne, pierre reçue, 5 po pour le récit du rôle.",
+      "canon_ids": [
+        "CAN-121",
+        "CAN-124"
+      ],
+      "dependance_ids": [
+        "DEP-007"
+      ],
+      "visible": true,
+      "dernier_evenement_etat": "EV-000197"
+    },
+    {
+      "id": "Q-017",
+      "source_event": "EV-000178",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "active",
+      "titre": "Témoin de l'intendante",
+      "objectif": "Rester joignable comme témoin jusqu'aux Assises du 16 ; dire à l'intendante avant de redescendre dans la Noyée.",
+      "prochaine_etape": "Assises le 16 Faîne à 10 h ; Quentel la fait suivre ; audience demandée par Mitza.",
+      "canon_ids": [
+        "CAN-119",
+        "CAN-120"
+      ],
+      "dependance_ids": [],
+      "visible": true,
+      "dernier_evenement_etat": "EV-000197"
     }
   ],
   "dependances": [
@@ -6118,6 +6997,46 @@
         "CAN-066"
       ],
       "prochaine_etape": "Ancien emplacement prouvé et marqué d'un piquet rouge (procès-verbal du 27 Lin) ; la pierre attend la réunion du 30."
+    },
+    {
+      "id": "DEP-007",
+      "source_event": "EV-000183",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "accomplie",
+      "nom": "Grille de la Lanterne",
+      "condition": "Clé de Perrine, ou outils de voleur DD 15",
+      "cible": "Chapelle et plate-forme de la Lanterne",
+      "mode": "autre",
+      "requis_objets": null,
+      "objet_ids": [
+        "OBJ-004"
+      ],
+      "quete_ids": [
+        "Q-016"
+      ],
+      "canon_ids": [
+        "CAN-124"
+      ],
+      "prochaine_etape": "Crochetée deux fois par Mitza (22 et 22) ; Perrine la referme à clé."
+    },
+    {
+      "id": "DEP-009",
+      "source_event": "EV-000185",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "accomplie",
+      "nom": "Les Saumures",
+      "condition": "Plonger depuis l'escalier de la Halle à basse mer, souffle compté (1 + mod. Con minutes) ; coffre DD 15",
+      "cible": "Voûtes et coffre des comptes",
+      "mode": "autre",
+      "requis_objets": null,
+      "objet_ids": [],
+      "quete_ids": [
+        "Q-013"
+      ],
+      "canon_ids": [
+        "CAN-125"
+      ],
+      "prochaine_etape": "Plongées faites ; anneau de nage pris ; coffre vidé."
     }
   ],
   "relations": [
@@ -6764,10 +7683,73 @@
       "id": "ECH-059",
       "source_event": "EV-000157",
       "source": "Sauvegarde 8, journal de séance (SEANCE.md) consolidé",
-      "statut": "prepare",
-      "titre": "Anselme envoie la copie des lettres à Hubert Lassan, à Chante-Quille, par la barge.",
+      "statut": "inconnu",
+      "titre": "Anselme envoie la copie des lettres à Hubert Lassan, à Chante-Quille, par la barge. (non vérifié en jeu : Lassan ne l'a pas mentionné).",
       "responsable": "NPC-046",
       "date_prevue": "avant le 5 Faîne 643"
+    },
+    {
+      "id": "ECH-070",
+      "source_event": null,
+      "source": "Dossier MJ, chapitre 2",
+      "statut": "prepare",
+      "titre": "La Chambre du Sel juge Jory Aufroy et les sauniers.",
+      "responsable": "NPC-096",
+      "date_prevue": "10 Faîne 643"
+    },
+    {
+      "id": "ECH-072",
+      "source_event": null,
+      "source": "Dossier MJ, chapitre 2",
+      "statut": "prepare",
+      "titre": "Fête des Marées : Procession des Lampes ; la Lanterne allumée 22 h 40 – 0 h 40.",
+      "responsable": "NPC-102",
+      "date_prevue": "15 Faîne 643"
+    },
+    {
+      "id": "ECH-073",
+      "source_event": "EV-000188",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "prepare",
+      "titre": "Assises du Sel : décision de l'intendante (Lanterne, rôle, réclamation des descendants) ; Mitza témoin.",
+      "responsable": "NPC-097",
+      "date_prevue": "16 Faîne 643, 10 h – midi"
+    },
+    {
+      "id": "ECH-077",
+      "source_event": "EV-000188",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "prepare",
+      "titre": "Darbon porte à mère Ombeline la copie des noms du rôle de 431.",
+      "responsable": "NPC-110",
+      "date_prevue": "avant le 15 Faîne 643"
+    },
+    {
+      "id": "ECH-078",
+      "source_event": "EV-000193",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "prepare",
+      "titre": "Frère Aimery doit être rentré auprès de l'Ancre Rouge.",
+      "responsable": "NPC-118",
+      "date_prevue": "16 Faîne 643 au soir"
+    },
+    {
+      "id": "ECH-079",
+      "source_event": null,
+      "source": "Dossier MJ, chapitre 2",
+      "statut": "prepare",
+      "titre": "L'Ancre Rouge escorte le navire du chantier Ombreuil.",
+      "responsable": "NPC-105",
+      "date_prevue": "17 Faîne 643"
+    },
+    {
+      "id": "ECH-080",
+      "source_event": null,
+      "source": "Dossier MJ, chapitre 2",
+      "statut": "prepare",
+      "titre": "Réponse de Quentel au message de Mitza (billet au Grand Mât).",
+      "responsable": "NPC-096",
+      "date_prevue": "6 Faîne 643, vers 17 h"
     }
   ],
   "profils": [
@@ -8849,6 +9831,57 @@
         "sens": "PP10",
         "xp": 25
       }
+    },
+    {
+      "id": "PROF-056",
+      "source_event": "EV-000170",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "acteur_id": "NPC-095",
+      "source_bloc": "SRD 5.2.1 p.310 Feu follet",
+      "fiche": {
+        "ca": 19,
+        "pv_max": 27,
+        "pv_actuels": 27,
+        "caracteristiques": {
+          "FOR": 1,
+          "DEX": 28,
+          "CON": 10,
+          "INT": 13,
+          "SAG": 14,
+          "CHA": 11
+        },
+        "js": {
+          "FOR": -5,
+          "DEX": 9,
+          "CON": 0,
+          "INT": 1,
+          "SAG": 2,
+          "CHA": 0
+        },
+        "attaques": [
+          "Décharge +4, 1,5 m, 2d8+2 foudre"
+        ],
+        "actions": [
+          "Décharge",
+          "Disparition (Invisible jusqu'à ce qu'il attaque ou use du Festin)",
+          "Festin d'essence vitale : JS Con DD 10, créature vivante à 0 PV à 1,5 m qu'il voit ; échec : elle meurt, il récupère 3d6 PV"
+        ],
+        "reactions": [],
+        "capacites": [
+          "Déplacement intangible",
+          "Illumination",
+          "Résistances acide, contondants, feu, froid, nécrotiques, perforants, tranchants (pas radiants)",
+          "Immunités foudre, poison"
+        ],
+        "ressources": {
+          "initiative": 9,
+          "note": "Blessé le 3 Faîne puis remis (repos) : 27/27 au 6 Faîne"
+        },
+        "vitesse": "1,5 m, vol 15 m (stationnaire)",
+        "sens": "Vision dans le noir 36 m, PP 12",
+        "xp": 450
+      }
     }
   ],
   "rencontres": [
@@ -9223,6 +10256,44 @@
       "xp": 100,
       "xp_attribues": 100,
       "resultat": "Rime, Vesk et Darsen assommés, Nella rendue ; aucun mort ; 100 PX ; bande libérée sans prime."
+    },
+    {
+      "id": "REN-016",
+      "source_event": "EV-000162",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "resolue",
+      "objectif": "Les saumurés assiègent les gardes-sel au Beffroi",
+      "terrain": "Place noyée et rez du Beffroi (L-033), nuit, eau à la taille",
+      "participant_ids": [
+        "PJ-001",
+        "NPC-074"
+      ],
+      "profil_ids": [],
+      "lot_ids": [
+        "LOT-112"
+      ],
+      "xp": 300,
+      "xp_attribues": 300,
+      "resultat": "Neuf saumurés détruits (six par Mitza, trois par Bastide) ; Royer mort ; 300 PX à Mitza (800/900)."
+    },
+    {
+      "id": "REN-017",
+      "source_event": "EV-000170",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "resolue",
+      "objectif": "Le Feu-Menteur au bord de la Fosse",
+      "terrain": "Bord de la Fosse (L-034), nuit, vase, eau tournante",
+      "participant_ids": [
+        "PJ-001",
+        "NPC-095"
+      ],
+      "profil_ids": [
+        "PROF-056"
+      ],
+      "lot_ids": [],
+      "xp": 450,
+      "xp_attribues": 0,
+      "resultat": "Mitza deux fois à 0 PV, relevée deux fois ; le feu follet blessé fuit, invisible ; aucun PX (créature non vaincue)."
     }
   ],
   "chapitres": [
@@ -9230,7 +10301,7 @@
       "id": "CH-001",
       "source_event": "EV-000001",
       "source": "CREATION/ (consolidation de départ)",
-      "statut": "actif",
+      "statut": "termine",
       "numero": 1,
       "nom": "Sous le ciel des hommes",
       "canon_reutilise": [
@@ -9245,6 +10316,23 @@
       "audit_canon": {
         "statut": "non_applicable",
         "justification": "Nouvelle continuité. Bible, fiche et inventaire CREATION comparés; CAN-003 remplace CAN-002; départ 18 Lin matin, aucun débit rétroactif.",
+        "conflits": []
+      }
+    },
+    {
+      "id": "CH-002",
+      "source_event": "EV-000160",
+      "source": "Sauvegarde 9, journal de séance (SEANCE.md) consolidé",
+      "statut": "actif",
+      "numero": 2,
+      "nom": "Les Grandes Marées de Faîne : la Noyée et Chante-Quille",
+      "canon_reutilise": [
+        "CAN-100",
+        "CAN-109"
+      ],
+      "audit_canon": {
+        "statut": "valide",
+        "justification": "Audit fait à la sauvegarde 9 : le chapitre 2 part du canon de la sauvegarde 8 (masque rituel CAN-100, Chante-Quille et Lassan CAN-109, Veille d'Argile FAC-005) ; argent, objets et PX recalculés depuis la sauvegarde 8 ; aucune contradiction trouvée entre bible, archive et registre.",
         "conflits": []
       }
     }
