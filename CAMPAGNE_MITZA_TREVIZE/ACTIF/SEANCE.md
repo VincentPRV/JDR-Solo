@@ -6,4 +6,5 @@ Format : `- [date en jeu, heure, lieu] TYPE : fait`, où TYPE vaut RÉVÉLATION,
 
 ## Faits en attente
 
-_(vide : consolidé dans la sauvegarde 8)_
+- [1 Faîne 643, 20 h 15 → 22 h 12, chemin de halage L-029] SCÈNE : oracles annoncés et tirés en code : météo d20 = 6 (1–7) : ciel couvert, nuit noire, sans étoiles ; rencontre de route d20 = 12 (16+ requis) : personne. Mitza marche 9 km au pas ordinaire (fin du jusant, vasières). Vers 22 h, les fenêtres d'un hameau à environ 1 km s'éteignent une à une.
+- [1 Faîne 643, 22 h 12, Les Gords L-030] SCÈNE : arrivée au hameau ; une quinzaine de personnes debout sur la levée dans le noir, tournées vers l'aval ; une vieille femme assise en haut des marches du débarcadère, lanterne éteinte, cruche, masque pâle sans traits sur les genoux. Une voix d'homme : « Qui va là, sans lumière ? » En attente de la réponse de Mitza.
