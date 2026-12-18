@@ -666,3 +666,6 @@ Aucun vivant n'y habite. Morts : 9 saumurés marcheurs, environ 170 restes inert
 - §3 Fiches PNJ avant scène : dans ce dossier (§ 6 et 11.4), au format 01 §1 pour les PNJ significatifs de la nuit et de l'arrivée ; les autres auront la leur avant leur première scène significative. Entrée au registre à la prochaine sauvegarde.
 - §4 Profils exacts, tactiques, lumière, fuite, XP : § 6 et 7.
 - §5 Interdits : aucune rencontre ne sera déplacée pour intercepter Mitza ; aucun PV, CA ou butin modifié en cours de jeu ; aucune issue inventée après coup.
+
+### Journal MJ de la nuit du 1 au 2 Faîne (jets cachés)
+- 23 h 25 : les deux barques de la Loutre arrivent au débouché de la Grand-Rue, derrière Mitza qui patauge à 25–30 m devant. Discrétion des barques (Bandit, Dex + 1) tirée en code : d20 = 18 + 1 = 19, contre la Perception passive de Mitza à l'oreille (17) : elle ne les remarque pas. Eux l'entendent patauger (elle ne cherche pas la discrétion) ; la Loutre s'abrite derrière la culée et observe (§ 5).
